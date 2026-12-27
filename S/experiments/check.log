@@ -1,0 +1,24 @@
+n 2
+source (0, 1536) coded (9, 19968) max_move 3428 max_SG 6 mismatch [6, 8] last_values (4, 6)
+probe 445 prefix 830 surviving steps [264]
+n 3
+source (0, 4608) coded (9, 59904) max_move 5924 max_SG 6 mismatch [6, 8] last_values (4, 6)
+probe 637 prefix 1214 surviving steps [456]
+n 4
+source (0, 12288) coded (9, 159744) max_move 8420 max_SG 6 mismatch [6, 8] last_values (4, 6)
+probe 829 prefix 1598 surviving steps [648]
+n 5
+source (0, 30720) coded (9, 399360) max_move 10916 max_SG 6 mismatch [6, 8] last_values (4, 6)
+probe 1021 prefix 1982 surviving steps [840]
+Further examples, direct window tests
+T [2, 3, 4]
+source (0, 6) coded (22, 78) max_move 48 max_SG 6 mismatch [6, 8, 19, 21] last_values (4, 6)
+T [1, 2, 6, 11]
+source (1, 12) coded (26, 156) max_move 139 max_SG 6 mismatch [6, 8, 19, 21, 23, 25] last_values (3, 4)
+T [1, 2, 6, 7, 11]
+source (5, 4) coded (78, 52) max_move 139 max_SG 6 mismatch [6, 8, 10, 12, 19, 21, 23, 25, 58, 60, 62, 64, 71, 73, 75, 77] last_values (4, 3)
+T [1, 3, 4]
+source (0, 7) coded (35, 91) max_move 48 max_SG 6 mismatch [6, 8, 32, 34] last_values (4, 6)
+T [1, 4]
+source (0, 5) coded (9, 65) max_move 48 max_SG 6 mismatch [6, 8] last_values (4, 6)
+PASS

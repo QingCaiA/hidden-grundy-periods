@@ -1,0 +1,7 @@
+shift (27,) 173 [('incomplete', 144), ('long', 29)]
+shift (35,) 173 [('incomplete', 142), ('long', 31)]
+shift (43, 115) 100 [('incomplete', 81), ('long', 19)]
+shift (61, 181) 57 [('incomplete', 50), ('long', 7)]
+shift (69,) 173 [('incomplete', 144), ('long', 29)]
+shift (173,) 173 [('incomplete', 144), ('long', 29)]
+shift (179,) 173 [('incomplete', 143), ('long', 30)]

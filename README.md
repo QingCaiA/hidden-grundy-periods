@@ -1,0 +1,31 @@
+# 固定胜负字的指数级 Grundy 周期与最早起点
+
+**Exponential Grundy periods behind a fixed outcome word**
+
+QingCaiA · 2026-12-27 · 技术报告与可复核材料 / Technical report and verification materials
+
+对 n≥2，普通游戏以 38 个固定步长加一个变步长实现相同的 13 周期胜负字，SG 最大值为 6，最小最终周期为 2496 n · 2ⁿ。首次永久重复始于堆 9，任意增大周期都不能更早。另给出前缀表示代价和一般传递式。
+
+For a family of normal subtraction games with 38 fixed moves and one varying move, we identify all eventual shifts of the bounded Grundy word, including its exact onset. The outcome word stays fixed. We also prove resource bounds for reproducing specified prefixes.
+
+## 阅读顺序
+
+参见 [研究报告](S/研究报告.md) 与 [复现说明](S/验收与复现.md)。[总入口](S/JointProof/Joint.lean) 合并两套源定理。联合日志将个人目录下的解释器调用显示为 python，未改动数学声明或重放结果。
+
+前缀下界以第 0 堆为首项。要求整个表示族时，除每个参数的强制步长前缀外，还需 n=2 的 27,313 项。
+
+## 结论的适用范围
+
+39 步下界针对特定前缀或整个指定表示族。仅固定周期长度的最少步数未定。没有确定源游戏自身的 SG 最早起点，未解决五步问题。
+
+## 来源和相关工作
+
+[源博弈](https://doi.org/10.5281/zenodo.25128189) · [周期编码](https://doi.org/10.5281/zenodo.25117381) · [固定步数指数先例](https://zenodo.org/records/24786705) · [可数与计算构造](https://github.com/karthiksrikumar/Exponential-Periods-in-Finite-Subtraction-Games)
+
+## 复现与归属
+
+此合辑按研究对象收录稿件、证明源码、锁定信息和历史检查记录。Lean 4.36.0。保留了各工程的隔离目录，重复依赖和声明不能累加为新成果。包含相同模块名的工程必须分开构建。依赖不随包分发，按各目录中的清单和说明准备。先按 UTF-8 读取文件，保持原有换行。若须指定工具目录，请把示例中的路径换为当地实际路径。带有原作者授权、归属和历史说明的文件按原样保留。历史说明内相对于旧仓库的链接应在相应旧版本查看。
+
+在本目录运行 \`python -I -B -X utf8 verify_bundle.py\`，仅核对文件内容与目录清单。重新编译和内核检查须另按各工程说明执行。内层摘要随复现路径或文稿的更正重新生成，证明源码与源包逐字节一致。数学结论由各工程的实际声明限定。独立复查者应核对原文和形式声明是否对应。
+
+本工作由 QingCaiA 发起和选择研究方向，OpenAI Codex 参与数学推导、程序、形式化及材料整理。材料经过 AI 辅助审读，未取得独立人类同行评议或全球优先权认证。原文件中的历史状态按其形成时间理解。各子目录已有的许可和归属按其原文适用，本合辑不为其余材料新增授权。

@@ -1,0 +1,16 @@
+Baseline checked 13 states, eligible replacement columns 160
+remove 0 add 1 attempts 160 far conflicts 18 initial fails 141 all passed 0
+remove 0 add 2 attempts 12720 far conflicts 2838 initial fails 9882 all passed 0
+Fits (0, 3, 13, 16, 30, 47, 57, 96, 127) <=32 None
+Fits (0, 3, 13, 16, 30, 47, 57, 83, 96) <=32 None
+remove 1 add 0 attempts 9 far conflicts 0 initial fails 7 all passed 2
+remove 1 add 1 attempts 1440 far conflicts 146 initial fails 1287 all passed 0
+remove 1 add 2 attempts 114480 far conflicts 23278 initial fails 91195 all passed 0
+Fits (0, 3, 13, 16, 30, 47, 83, 96) <=32 None
+Fits (0, 3, 13, 16, 30, 47, 57, 127) <=32 None
+Fits (0, 3, 13, 16, 30, 47, 57, 96) <=32 None
+remove 2 add 0 attempts 36 far conflicts 0 initial fails 32 all passed 3
+Fits (0, 3, 13, 16, 47, 57, 96, 127, 81) <=32 None
+Fits (0, 3, 13, 16, 30, 47, 57, 96, 81) <=32 None
+remove 2 add 1 attempts 5760 far conflicts 520 initial fails 5216 all passed 2
+remove 2 add 2 attempts 457920 far conflicts 83943 initial fails 373938 all passed 0
