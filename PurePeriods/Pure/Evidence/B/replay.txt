@@ -1,0 +1,1298 @@
+$ lean -j1 -DwarningAsError=true --run Replay.lean Main PureGame.Basic Counter.Digits Counter.Game Counter.Layout Counter.Rules Counter.Period Rules Template Block Family Compact SmallFamily PureGame.RigidityTree PureGame.Rigidity Threshold Main
+MODULE	Rules	29
+MODULE	Template	41
+MODULE	PureGame.Basic	11
+MODULE	Block	48
+MODULE	Counter.Digits	65
+MODULE	Counter.Game	15
+MODULE	Counter.Layout	37
+MODULE	Counter.Rules	36
+MODULE	Counter.Period	19
+MODULE	Family	33
+MODULE	PureGame.RigidityTree	69
+MODULE	PureGame.Rigidity	67
+MODULE	Threshold	11
+MODULE	Compact	46
+MODULE	SmallFamily	27
+MODULE	Main	11
+DELTA	565
+COMPANION	Counter.serial._unsafe_rec	Counter.serial
+COMPANION	Counter.loss._unsafe_rec	Counter.loss
+COMPANION	Counter.val._unsafe_rec	Counter.val
+GRAPH nodes=2633 axioms=#[propext, Classical.choice, Quot.sound]
+AX	Rules	R16.Reach	definition	#[]
+REPLAY	Rules	R16.Reach
+AX	Rules	R16.sg_unique	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.sg_unique
+AX	Rules	R16.Tail	definition	#[]
+REPLAY	Rules	R16.Tail
+AX	Rules	R16.Out	definition	#[]
+REPLAY	Rules	R16.Out
+AX	Rules	R16.separated._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.separated._proof_1_1
+AX	Rules	R16.Spec	definition	#[]
+REPLAY	Rules	R16.Spec
+AX	Rules	R16.avoids	theorem	#[]
+REPLAY	Rules	R16.avoids
+AX	Rules	R16.solve.eq_def	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.solve.eq_def
+AX	Rules	R16.coverIdx	theorem	#[propext]
+REPLAY	Rules	R16.coverIdx
+AX	Rules	R16.solved	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.solved
+AX	Rules	R16.solved._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.solved._proof_1_4
+AX	Rules	R16.prefix_unique._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.prefix_unique._proof_1_2
+AX	Rules	R16.SG	definition	#[]
+REPLAY	Rules	R16.SG
+AX	Rules	R16.Rule	definition	#[]
+REPLAY	Rules	R16.Rule
+AX	Rules	R16.prefix_unique._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.prefix_unique._proof_1_1
+AX	Rules	R16.witness	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.witness
+AX	Rules	R16.cut	theorem	#[propext]
+REPLAY	Rules	R16.cut
+AX	Rules	R16.solve._proof_1	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.solve._proof_1
+AX	Rules	R16.solved._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.solved._proof_1_2
+AX	Rules	R16.solved._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.solved._proof_1_3
+AX	Rules	R16.Pos	definition	#[]
+REPLAY	Rules	R16.Pos
+AX	Rules	R16.separated	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.separated
+AX	Rules	R16.Rep	definition	#[]
+REPLAY	Rules	R16.Rep
+AX	Rules	R16.solve.eq_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.solve.eq_1
+AX	Rules	R16.Bits	definition	#[]
+REPLAY	Rules	R16.Bits
+AX	Rules	R16.Hit	definition	#[]
+REPLAY	Rules	R16.Hit
+AX	Rules	R16.sg_unique._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.sg_unique._proof_1_1
+AX	Rules	R16.solve	definition	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.solve
+AX	Rules	R16.prefix_unique	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.prefix_unique
+AX	Template	R16.certify._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_15
+AX	Template	R16.Test.lower	theorem	#[]
+REPLAY	Template	R16.Test.lower
+AX	Template	R16.certify._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_2
+AX	Template	R16.certify._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_3
+AX	Template	R16.Test.fixed	theorem	#[]
+REPLAY	Template	R16.Test.fixed
+AX	Template	R16.aligned._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.aligned._proof_1_1
+AX	Template	R16.Test.recOn	definition	#[]
+REPLAY	Template	R16.Test.recOn
+AX	Template	R16.Test.small	theorem	#[]
+REPLAY	Template	R16.Test.small
+AX	Template	R16.Table	definition	#[]
+REPLAY	Template	R16.Table
+AX	Template	R16.certify._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_13
+AX	Template	R16.certify._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_10
+AX	Template	R16.certify._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_12
+AX	Template	R16.certify._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_16
+AX	Template	R16.Test.rec	recursor	#[]
+REPLAY	Template	R16.Test.rec
+AX	Template	R16.certify._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_9
+AX	Template	R16.Test	inductive	#[]
+REPLAY	Template	R16.Test
+AX	Template	R16.certify._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_11
+AX	Template	R16.certify._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_14
+AX	Template	R16.Test.offset	theorem	#[]
+REPLAY	Template	R16.Test.offset
+AX	Template	R16.certify._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_6
+AX	Template	R16.Test.casesOn	definition	#[]
+REPLAY	Template	R16.Test.casesOn
+AX	Template	R16.certify._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_8
+AX	Template	R16.value_bound	theorem	#[]
+REPLAY	Template	R16.value_bound
+AX	Template	R16.encode	definition	#[]
+REPLAY	Template	R16.encode
+AX	Template	R16.Test.mk._flat_ctor	definition	#[]
+REPLAY	Template	R16.Test.mk._flat_ctor
+AX	Template	R16.valid	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.valid
+AX	Template	R16.Test.shifted	theorem	#[]
+REPLAY	Template	R16.Test.shifted
+AX	Template	R16.certify._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_5
+AX	Template	R16.Test.bound	theorem	#[]
+REPLAY	Template	R16.Test.bound
+AX	Template	R16.Test.width	theorem	#[]
+REPLAY	Template	R16.Test.width
+AX	Template	R16.valid._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.valid._proof_1_1
+AX	Template	R16.aligned._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.aligned._proof_1_2
+AX	Template	R16.aligned._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.aligned._proof_1_3
+AX	Template	R16.aligned	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.aligned
+AX	Template	R16.Test.mk	constructor	#[]
+REPLAY	Template	R16.Test.mk
+AX	Template	R16.certify._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_1
+AX	Template	R16.certify	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Template	R16.certify
+AX	Template	R16.certify._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_4
+AX	Template	R16.moves	definition	#[]
+REPLAY	Template	R16.moves
+AX	Template	R16.certify._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_7
+AX	Template	R16.enc_cell	theorem	#[propext]
+REPLAY	Template	R16.enc_cell
+AX	PureGame.Basic	PureGame.IsSG	definition	#[]
+REPLAY	PureGame.Basic	PureGame.IsSG
+AX	PureGame.Basic	PureGame.Hit	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Hit
+AX	PureGame.Basic	PureGame.unique	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Basic	PureGame.unique
+AX	PureGame.Basic	PureGame.Least	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Least
+AX	PureGame.Basic	PureGame.IsLoss	definition	#[]
+REPLAY	PureGame.Basic	PureGame.IsLoss
+AX	PureGame.Basic	PureGame.unique._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Basic	PureGame.unique._proof_1_1
+AX	PureGame.Basic	PureGame.Positive	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Positive
+AX	PureGame.Basic	PureGame.Bounded	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Bounded
+AX	PureGame.Basic	PureGame.Pure	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Pure
+AX	PureGame.Basic	PureGame.liftMoves	definition	#[]
+REPLAY	PureGame.Basic	PureGame.liftMoves
+AX	PureGame.Basic	PureGame.Tail	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Tail
+AX	Block	PureExp.decode._proof_1_1	theorem	#[]
+REPLAY	Block	PureExp.decode._proof_1_1
+AX	Block	PureExp.period._proof_1_1	theorem	#[]
+REPLAY	Block	PureExp.period._proof_1_1
+AX	Block	PureExp.marker	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.marker
+AX	Block	PureExp.profile	definition	#[]
+REPLAY	Block	PureExp.profile
+AX	Block	PureExp.profile_dvd._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd._proof_1_1
+AX	Block	PureExp.bridge._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.bridge._proof_1_2
+AX	Block	PureExp.bridge._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.bridge._proof_1_3
+AX	Block	PureExp.general._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.general._proof_1_1
+AX	Block	PureExp.certificate._proof_1_5	theorem	#[]
+REPLAY	Block	PureExp.certificate._proof_1_5
+AX	Block	PureExp.zero._proof_1_1	theorem	#[]
+REPLAY	Block	PureExp.zero._proof_1_1
+AX	Block	PureExp.zero	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.zero
+AX	Block	PureExp.pure_profile._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Block	PureExp.pure_profile._proof_1_1
+AX	Block	PureExp.pure_profile	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Block	PureExp.pure_profile
+AX	Block	PureExp.marker._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.marker._proof_1_2
+AX	Block	PureExp.marker._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.marker._proof_1_3
+AX	Block	PureExp.decode	theorem	#[propext]
+REPLAY	Block	PureExp.decode
+AX	Block	PureExp.profile_least	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Block	PureExp.profile_least
+AX	Block	PureExp.period	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.period
+AX	Block	PureExp.certificate._proof_1_1	theorem	#[]
+REPLAY	Block	PureExp.certificate._proof_1_1
+AX	Block	PureExp.certificate._proof_1_2	theorem	#[]
+REPLAY	Block	PureExp.certificate._proof_1_2
+AX	Block	PureExp.certificate._proof_1_3	theorem	#[]
+REPLAY	Block	PureExp.certificate._proof_1_3
+AX	Block	PureExp.block	definition	#[]
+REPLAY	Block	PureExp.block
+AX	Block	PureExp.profile_dvd._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd._proof_1_4
+AX	Block	PureExp.block.match_1	definition	#[]
+REPLAY	Block	PureExp.block.match_1
+AX	Block	PureExp.fixed	definition	#[]
+REPLAY	Block	PureExp.fixed
+AX	Block	PureExp.marker._proof_1_1	theorem	#[]
+REPLAY	Block	PureExp.marker._proof_1_1
+AX	Block	PureExp.at_cell	theorem	#[propext]
+REPLAY	Block	PureExp.at_cell
+AX	Block	PureExp.period._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.period._proof_1_4
+AX	Block	PureExp.zero._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.zero._proof_1_2
+AX	Block	PureExp.zero._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.zero._proof_1_3
+AX	Block	PureExp.certificate	theorem	#[]
+REPLAY	Block	PureExp.certificate
+AX	Block	PureExp.certificate._proof_1_4	theorem	#[]
+REPLAY	Block	PureExp.certificate._proof_1_4
+AX	Block	PureExp.general._proof_1_2	theorem	#[]
+REPLAY	Block	PureExp.general._proof_1_2
+AX	Block	PureExp.profile_dvd._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd._proof_1_3
+AX	Block	PureExp.profile_dvd._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd._proof_1_2
+AX	Block	PureExp.bridge	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Block	PureExp.bridge
+AX	Block	PureExp.bridge._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.bridge._proof_1_1
+AX	Block	PureExp.profile_dvd	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd
+AX	Block	PureExp.code	definition	#[]
+REPLAY	Block	PureExp.code
+AX	Block	PureExp.instDecidableProfile	definition	#[]
+REPLAY	Block	PureExp.instDecidableProfile
+AX	Block	PureExp.period._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.period._proof_1_5
+AX	Block	PureExp.decode._proof_1_2	theorem	#[]
+REPLAY	Block	PureExp.decode._proof_1_2
+AX	Block	PureExp.period._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.period._proof_1_2
+AX	Block	PureExp.period._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.period._proof_1_3
+AX	Block	PureExp.move	definition	#[]
+REPLAY	Block	PureExp.move
+AX	Block	PureExp.general	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Block	PureExp.general
+AX	Block	PureExp.profile_dvd._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd._proof_1_5
+AX	Block	PureExp.lift	definition	#[]
+REPLAY	Block	PureExp.lift
+AX	Counter.Digits	Counter.bit.eq_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.bit.eq_1
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_same	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_same
+AX	Counter.Digits	Counter.carry	definition	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.carry
+AX	Counter.Digits	Counter.serial.eq_def	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.serial.eq_def
+AX	Counter.Digits	Counter.cin	definition	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.cin
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_bound._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_bound._proof_1_6
+AX	Counter.Digits	Counter.pulse	definition	#[propext]
+REPLAY	Counter.Digits	Counter.pulse
+AX	Counter.Digits	Counter.val._f	definition	#[]
+REPLAY	Counter.Digits	Counter.val._f
+AX	Counter.Digits	Counter.words	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.words
+AX	Counter.Digits	Counter.val.match_1	definition	#[]
+REPLAY	Counter.Digits	Counter.val.match_1
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_bound._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_bound._proof_1_5
+AX	Counter.Digits	Counter.carry.eq_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.carry.eq_1
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_succ	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_succ
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.carries	theorem	#[propext]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.carries
+AX	Counter.Digits	Counter.spaced	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.spaced
+AX	Counter.Digits	Counter.pulse.eq_1	theorem	#[propext]
+REPLAY	Counter.Digits	Counter.pulse.eq_1
+AX	Counter.Digits	Counter.cin.eq_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.cin.eq_1
+AX	Counter.Digits	Counter.pulse_spec	theorem	#[propext]
+REPLAY	Counter.Digits	Counter.pulse_spec
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_same._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_same._proof_1_4
+AX	Counter.Digits	Counter.val	definition	#[]
+REPLAY	Counter.Digits	Counter.val
+AX	Counter.Digits	Counter.serial._unsafe_rec	generated-rec	#[propext]
+REPLAY	Counter.Digits	Counter.serial._unsafe_rec
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_zero._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_zero._proof_1_1
+AX	Counter.Digits	Counter.serial._proof_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.serial._proof_1
+AX	Counter.Digits	Counter.pulse_eq	theorem	#[propext]
+REPLAY	Counter.Digits	Counter.pulse_eq
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_bound	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_bound
+AX	Counter.Digits	Counter.serial._proof_2	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.serial._proof_2
+AX	Counter.Digits	Counter.signals_repeat	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.signals_repeat
+AX	Counter.Digits	Counter.val.eq_1	theorem	#[]
+REPLAY	Counter.Digits	Counter.val.eq_1
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_zero	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_zero
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.frames._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.frames._proof_1_1
+AX	Counter.Digits	Counter.old	definition	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.old
+AX	Counter.Digits	Counter.rest_eq	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.rest_eq
+AX	Counter.Digits	Counter.window	definition	#[]
+REPLAY	Counter.Digits	Counter.window
+AX	Counter.Digits	Counter.val.eq_2	theorem	#[]
+REPLAY	Counter.Digits	Counter.val.eq_2
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_zero._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_zero._proof_1_2
+AX	Counter.Digits	Counter.bit	definition	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.bit
+AX	Counter.Digits	Counter.lag	definition	#[]
+REPLAY	Counter.Digits	Counter.lag
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_add._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_add._proof_1_5
+AX	Counter.Digits	Counter.serial_eq._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.serial_eq._proof_1_7
+AX	Counter.Digits	Counter.serial.eq_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.serial.eq_1
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_add	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_add
+AX	Counter.Digits	Counter.rest_eq._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.rest_eq._proof_1_4
+AX	Counter.Digits	Counter.val._sunfold	definition	#[]
+REPLAY	Counter.Digits	Counter.val._sunfold
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_add._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_add._proof_1_7
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_same._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_same._proof_1_5
+AX	Counter.Digits	Counter.serial	definition	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.serial
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_add._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_add._proof_1_6
+AX	Counter.Digits	Counter.old.eq_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.old.eq_1
+AX	Counter.Digits	Counter.window.eq_1	theorem	#[]
+REPLAY	Counter.Digits	Counter.window.eq_1
+AX	Counter.Digits	Counter.val._unsafe_rec	generated-rec	#[]
+REPLAY	Counter.Digits	Counter.val._unsafe_rec
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.inputs._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.inputs._proof_1_1
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.inputs	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.inputs
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.frames	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.frames
+AX	Counter.Digits	Counter.rest.eq_1	theorem	#[propext]
+REPLAY	Counter.Digits	Counter.rest.eq_1
+AX	Counter.Digits	Counter.bits.eq_1	theorem	#[]
+REPLAY	Counter.Digits	Counter.bits.eq_1
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_same._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_same._proof_1_1
+AX	Counter.Digits	Counter.rest_eq._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.rest_eq._proof_1_3
+AX	Counter.Digits	Counter.bits	definition	#[]
+REPLAY	Counter.Digits	Counter.bits
+AX	Counter.Digits	Counter.rest	definition	#[propext]
+REPLAY	Counter.Digits	Counter.rest
+AX	Counter.Digits	Counter.spaced._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.spaced._proof_1_3
+AX	Counter.Digits	Counter.lag.eq_1	theorem	#[]
+REPLAY	Counter.Digits	Counter.lag.eq_1
+AX	Counter.Digits	Counter.serial_eq	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.serial_eq
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_same._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_same._proof_1_3
+AX	Counter.Digits	_private.Counter.Digits.0.Counter.window_same._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	_private.Counter.Digits.0.Counter.window_same._proof_1_2
+AX	Counter.Digits	Counter.rest_eq._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Digits	Counter.rest_eq._proof_1_1
+AX	Counter.Game	Counter.plays	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Game	Counter.plays
+AX	Counter.Game	Counter.Hit	definition	#[]
+REPLAY	Counter.Game	Counter.Hit
+AX	Counter.Game	Counter.loss.eq_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Game	Counter.loss.eq_1
+AX	Counter.Game	Counter.loss._proof_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Game	Counter.loss._proof_1
+AX	Counter.Game	Counter.loss	definition	#[propext, Quot.sound]
+REPLAY	Counter.Game	Counter.loss
+AX	Counter.Game	_private.Counter.Game.0.List.map_unattach.match_1.splitter	definition	#[]
+REPLAY	Counter.Game	_private.Counter.Game.0.List.map_unattach.match_1.splitter
+AX	Counter.Game	Counter.Rules	definition	#[]
+REPLAY	Counter.Game	Counter.Rules
+AX	Counter.Game	Counter.Tail	definition	#[]
+REPLAY	Counter.Game	Counter.Tail
+AX	Counter.Game	Counter.unique	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Game	Counter.unique
+AX	Counter.Game	Counter.loss._unsafe_rec	generated-rec	#[]
+REPLAY	Counter.Game	Counter.loss._unsafe_rec
+AX	Counter.Game	Counter.loss.eq_def	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Game	Counter.loss.eq_def
+AX	Counter.Game	_private.Counter.Game.0.List.map_unattach.match_1.eq_1	theorem	#[]
+REPLAY	Counter.Game	_private.Counter.Game.0.List.map_unattach.match_1.eq_1
+AX	Counter.Game	Counter.unique._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Game	Counter.unique._proof_1_1
+AX	Counter.Game	Counter.Exact	definition	#[]
+REPLAY	Counter.Game	Counter.Exact
+AX	Counter.Game	Counter.plays._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Game	Counter.plays._proof_1_2
+AX	Counter.Layout	Counter.anchors	definition	#[]
+REPLAY	Counter.Layout	Counter.anchors
+AX	Counter.Layout	Counter.extra	definition	#[]
+REPLAY	Counter.Layout	Counter.extra
+AX	Counter.Layout	Counter.positive	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Layout	Counter.positive
+AX	Counter.Layout	Counter.rigid	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Layout	Counter.rigid
+AX	Counter.Layout	Counter.base_spec._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Layout	Counter.base_spec._proof_1_1
+AX	Counter.Layout	Counter.showRow	definition	#[]
+REPLAY	Counter.Layout	Counter.showRow
+AX	Counter.Layout	Counter.row_spec._proof_1_2	theorem	#[]
+REPLAY	Counter.Layout	Counter.row_spec._proof_1_2
+AX	Counter.Layout	Counter.bitCol	definition	#[]
+REPLAY	Counter.Layout	Counter.bitCol
+AX	Counter.Layout	Counter.invCol	definition	#[]
+REPLAY	Counter.Layout	Counter.invCol
+AX	Counter.Layout	Counter.startCol	definition	#[]
+REPLAY	Counter.Layout	Counter.startCol
+AX	Counter.Layout	Counter.table._proof_1_1	theorem	#[]
+REPLAY	Counter.Layout	Counter.table._proof_1_1
+AX	Counter.Layout	Counter.table	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Layout	Counter.table
+AX	Counter.Layout	Counter.negCol	definition	#[]
+REPLAY	Counter.Layout	Counter.negCol
+AX	Counter.Layout	Counter.move_spec._proof_1_3	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Layout	Counter.move_spec._proof_1_3
+AX	Counter.Layout	Counter.shortInput	definition	#[]
+REPLAY	Counter.Layout	Counter.shortInput
+AX	Counter.Layout	Counter.move_spec	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Layout	Counter.move_spec
+AX	Counter.Layout	Counter.moves.eq_1	theorem	#[]
+REPLAY	Counter.Layout	Counter.moves.eq_1
+AX	Counter.Layout	Counter.offset	definition	#[]
+REPLAY	Counter.Layout	Counter.offset
+AX	Counter.Layout	Counter.zeroCol	definition	#[]
+REPLAY	Counter.Layout	Counter.zeroCol
+AX	Counter.Layout	Counter.moves	definition	#[]
+REPLAY	Counter.Layout	Counter.moves
+AX	Counter.Layout	Counter.echoCol	definition	#[]
+REPLAY	Counter.Layout	Counter.echoCol
+AX	Counter.Layout	Counter.carryCol	definition	#[]
+REPLAY	Counter.Layout	Counter.carryCol
+AX	Counter.Layout	Counter.prev	definition	#[]
+REPLAY	Counter.Layout	Counter.prev
+AX	Counter.Layout	Counter.distant	definition	#[]
+REPLAY	Counter.Layout	Counter.distant
+AX	Counter.Layout	Counter.rigid._proof_1_1	theorem	#[]
+REPLAY	Counter.Layout	Counter.rigid._proof_1_1
+AX	Counter.Layout	Counter.move_spec._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Layout	Counter.move_spec._proof_1_1
+AX	Counter.Layout	Counter.longInput	definition	#[]
+REPLAY	Counter.Layout	Counter.longInput
+AX	Counter.Layout	Counter.blocked	definition	#[]
+REPLAY	Counter.Layout	Counter.blocked
+AX	Counter.Layout	Counter.base_spec	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Layout	Counter.base_spec
+AX	Counter.Layout	Counter.live	definition	#[]
+REPLAY	Counter.Layout	Counter.live
+AX	Counter.Layout	Counter.row_spec._proof_1_1	theorem	#[]
+REPLAY	Counter.Layout	Counter.row_spec._proof_1_1
+AX	Counter.Layout	Counter.row_spec	theorem	#[]
+REPLAY	Counter.Layout	Counter.row_spec
+AX	Counter.Layout	Counter.restCol	definition	#[]
+REPLAY	Counter.Layout	Counter.restCol
+AX	Counter.Layout	Counter.q	definition	#[]
+REPLAY	Counter.Layout	Counter.q
+AX	Counter.Layout	Counter.period	definition	#[]
+REPLAY	Counter.Layout	Counter.period
+AX	Counter.Layout	Counter.passCol	definition	#[]
+REPLAY	Counter.Layout	Counter.passCol
+AX	Counter.Layout	Counter.base	definition	#[]
+REPLAY	Counter.Layout	Counter.base
+AX	Counter.Rules	Counter.readAt	definition	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.readAt
+AX	Counter.Rules	Counter.short_ok._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.short_ok._proof_1_8
+AX	Counter.Rules	Counter.distant.eq_1	theorem	#[]
+REPLAY	Counter.Rules	Counter.distant.eq_1
+AX	Counter.Rules	Counter.row	definition	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.row
+AX	Counter.Rules	Counter.far_ok	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Rules	Counter.far_ok
+AX	Counter.Rules	Counter.all_options._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.all_options._proof_1_1
+AX	Counter.Rules	Counter.OptionLoss	definition	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.OptionLoss
+AX	Counter.Rules	Counter.actual	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Rules	Counter.actual
+AX	Counter.Rules	Counter.readAt.eq_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.readAt.eq_1
+AX	Counter.Rules	Counter.long_ok	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Rules	Counter.long_ok
+AX	Counter.Rules	Counter.row.eq_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.row.eq_1
+AX	Counter.Rules	Counter.fields	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.fields
+AX	Counter.Rules	Counter.long_ok._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.long_ok._proof_1_4
+AX	Counter.Rules	Counter.short_ok._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.short_ok._proof_1_1
+AX	Counter.Rules	Counter.short_ok	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Rules	Counter.short_ok
+AX	Counter.Rules	Counter.longInput.eq_1	theorem	#[]
+REPLAY	Counter.Rules	Counter.longInput.eq_1
+AX	Counter.Rules	Counter.blocked.eq_1	theorem	#[]
+REPLAY	Counter.Rules	Counter.blocked.eq_1
+AX	Counter.Rules	Counter.land._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.land._proof_1_1
+AX	Counter.Rules	Counter.short_ok._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.short_ok._proof_1_7
+AX	Counter.Rules	Counter.at_col._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.at_col._proof_1_1
+AX	Counter.Rules	Counter.at_col._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.at_col._proof_1_2
+AX	Counter.Rules	Counter.land._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.land._proof_1_2
+AX	Counter.Rules	Counter.land._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.land._proof_1_3
+AX	Counter.Rules	Counter.land	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.land
+AX	Counter.Rules	Counter.short_ok._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.short_ok._proof_1_2
+AX	Counter.Rules	Counter.at_col	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.at_col
+AX	Counter.Rules	Counter.all_options	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Rules	Counter.all_options
+AX	Counter.Rules	Counter.pattern	definition	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.pattern
+AX	Counter.Rules	Counter.long_ok._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.long_ok._proof_1_5
+AX	Counter.Rules	Counter.shortInput.eq_1	theorem	#[]
+REPLAY	Counter.Rules	Counter.shortInput.eq_1
+AX	Counter.Rules	Counter.prev_ok	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Rules	Counter.prev_ok
+AX	Counter.Rules	Counter.pattern_rules	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Rules	Counter.pattern_rules
+AX	Counter.Rules	Counter.Bracket.eq_1	theorem	#[]
+REPLAY	Counter.Rules	Counter.Bracket.eq_1
+AX	Counter.Rules	Counter.Bracket	definition	#[]
+REPLAY	Counter.Rules	Counter.Bracket
+AX	Counter.Rules	Counter.long_ok._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.long_ok._proof_1_1
+AX	Counter.Rules	Counter.pattern.eq_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Rules	Counter.pattern.eq_1
+AX	Counter.Period	Counter.alignment._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.alignment._proof_1_2
+AX	Counter.Period	Counter.least	theorem	#[propext]
+REPLAY	Counter.Period	Counter.least
+AX	Counter.Period	Counter.wrap	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.wrap
+AX	Counter.Period	Counter.exponential._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.exponential._proof_1_1
+AX	Counter.Period	Counter.restrictTail._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.restrictTail._proof_1_1
+AX	Counter.Period	Counter.outcome	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Period	Counter.outcome
+AX	Counter.Period	Counter.pure_period	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.pure_period
+AX	Counter.Period	Counter.marker	theorem	#[propext]
+REPLAY	Counter.Period	Counter.marker
+AX	Counter.Period	Counter.period.eq_1	theorem	#[]
+REPLAY	Counter.Period	Counter.period.eq_1
+AX	Counter.Period	Counter.exact_of_rules	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Period	Counter.exact_of_rules
+AX	Counter.Period	Counter.exponential	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Period	Counter.exponential
+AX	Counter.Period	Counter.alignment	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.alignment
+AX	Counter.Period	Counter.restrictTail	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.restrictTail
+AX	Counter.Period	Counter.exact_of_rules._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.exact_of_rules._proof_1_1
+AX	Counter.Period	Counter.alignment._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.alignment._proof_1_1
+AX	Counter.Period	Counter.forced._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.forced._proof_1_1
+AX	Counter.Period	Counter.forced	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Counter.Period	Counter.forced
+AX	Counter.Period	Counter.wrap._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.wrap._proof_1_1
+AX	Counter.Period	Counter.wrap._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Counter.Period	Counter.wrap._proof_1_2
+AX	Family	PureExp.from_zero	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Family	PureExp.from_zero
+AX	Family	PureExp.spectrum	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Family	PureExp.spectrum
+AX	Family	PureExp.mem	definition	#[]
+REPLAY	Family	PureExp.mem
+AX	Family	PureExp.move_ok._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Family	PureExp.move_ok._proof_1_2
+AX	Family	PureExp.move_ok._proof_1_3	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Family	PureExp.move_ok._proof_1_3
+AX	Family	PureExp.source_out	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Family	PureExp.source_out
+AX	Family	PureExp.steps	definition	#[]
+REPLAY	Family	PureExp.steps
+AX	Family	PureExp.rule_eq._simp_1_10	theorem	#[propext]
+REPLAY	Family	PureExp.rule_eq._simp_1_10
+AX	Family	PureExp.rate	theorem	#[propext, Quot.sound]
+REPLAY	Family	PureExp.rate
+AX	Family	PureExp.rule_eq._simp_1_7	theorem	#[propext]
+REPLAY	Family	PureExp.rule_eq._simp_1_7
+AX	Family	PureExp.lift.eq_1	theorem	#[]
+REPLAY	Family	PureExp.lift.eq_1
+AX	Family	PureExp.rule_eq	theorem	#[propext, Quot.sound]
+REPLAY	Family	PureExp.rule_eq
+AX	Family	PureExp.rate._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Family	PureExp.rate._proof_1_1
+AX	Family	PureExp.rule_eq._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Family	PureExp.rule_eq._proof_1_3
+AX	Family	PureExp.source_period	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Family	PureExp.source_period
+AX	Family	PureExp.base_ok	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Family	PureExp.base_ok
+AX	Family	PureExp.mem.eq_1	theorem	#[]
+REPLAY	Family	PureExp.mem.eq_1
+AX	Family	PureExp.values	definition	#[propext, Quot.sound]
+REPLAY	Family	PureExp.values
+AX	Family	PureExp.game	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Family	PureExp.game
+AX	Family	R16.moves.eq_1	theorem	#[]
+REPLAY	Family	R16.moves.eq_1
+AX	Family	PureExp.rate._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Family	PureExp.rate._proof_1_2
+AX	Family	PureExp.move_ok	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Family	PureExp.move_ok
+AX	Family	PureExp.rule_eq._simp_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Family	PureExp.rule_eq._simp_1_8
+AX	Family	PureExp.move_ok._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Family	PureExp.move_ok._proof_1_1
+AX	Family	PureExp.source	definition	#[propext, Quot.sound]
+REPLAY	Family	PureExp.source
+AX	Family	PureExp.maxMove	definition	#[]
+REPLAY	Family	PureExp.maxMove
+AX	Family	PureExp.steps.eq_1	theorem	#[]
+REPLAY	Family	PureExp.steps.eq_1
+AX	Family	PureExp.source_out._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Family	PureExp.source_out._proof_1_1
+AX	Family	PureExp.lengthG	definition	#[]
+REPLAY	Family	PureExp.lengthG
+AX	Family	PureExp.common.eq_1	theorem	#[]
+REPLAY	Family	PureExp.common.eq_1
+AX	Family	PureExp.move.eq_1	theorem	#[]
+REPLAY	Family	PureExp.move.eq_1
+AX	Family	PureExp.common	definition	#[]
+REPLAY	Family	PureExp.common
+AX	Family	PureExp.base_ok._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Family	PureExp.base_ok._proof_1_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.seek_step	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.seek_step
+AX	PureGame.RigidityTree	PureGame.Rigidity.small_cases._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.small_cases._proof_1_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.proper	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.proper
+AX	PureGame.RigidityTree	PureGame.Rigidity.zero_mod._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.zero_mod._proof_1_2
+AX	PureGame.RigidityTree	PureGame.Rigidity.checked._proof_1_1	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.checked._proof_1_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.has.eq_1	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.has.eq_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move
+AX	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move._simp_1_2	theorem	#[propext]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move._simp_1_2
+AX	PureGame.RigidityTree	PureGame.Rigidity.cyclic_pure._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.cyclic_pure._proof_1_2
+AX	PureGame.RigidityTree	PureGame.Rigidity.every_spec._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.every_spec._proof_1_2
+AX	PureGame.RigidityTree	PureGame.Rigidity.cyclic_pure._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.cyclic_pure._proof_1_3
+AX	PureGame.RigidityTree	PureGame.Rigidity.every_spec._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.every_spec._proof_1_3
+AX	PureGame.RigidityTree	PureGame.Rigidity.cyclic_separation	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.cyclic_separation
+AX	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_5
+AX	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move._proof_1_4
+AX	PureGame.RigidityTree	PureGame.Rigidity.get_last	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.get_last
+AX	PureGame.RigidityTree	PureGame.Rigidity.computed_mex	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.computed_mex
+AX	PureGame.RigidityTree	PureGame.Rigidity.Moves	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.Moves
+AX	PureGame.RigidityTree	PureGame.Rigidity.opts	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.opts
+AX	PureGame.RigidityTree	PureGame.Rigidity.computed_mex._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.computed_mex._proof_1_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.has	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.has
+AX	PureGame.RigidityTree	PureGame.Rigidity.has_step	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.has_step
+AX	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_8
+AX	PureGame.RigidityTree	PureGame.Rigidity.small_cases	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.small_cases
+AX	PureGame.RigidityTree	PureGame.Rigidity.has_opts._simp_1_3	theorem	#[propext]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.has_opts._simp_1_3
+AX	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_2
+AX	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_3
+AX	PureGame.RigidityTree	PureGame.Rigidity.extract.match_1_6	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.extract.match_1_6
+AX	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_9
+AX	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move._simp_1_1	theorem	#[propext]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move._simp_1_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.checked	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.checked
+AX	PureGame.RigidityTree	PureGame.Rigidity.cyclic_pure	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.cyclic_pure
+AX	PureGame.RigidityTree	PureGame.Rigidity.computed_mex._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.computed_mex._proof_1_2
+AX	PureGame.RigidityTree	PureGame.Rigidity.every_spec	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.every_spec
+AX	PureGame.RigidityTree	PureGame.Rigidity.allMoves.eq_1	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.allMoves.eq_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.seek_min	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.seek_min
+AX	PureGame.RigidityTree	PureGame.Rigidity.exception	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.exception
+AX	PureGame.RigidityTree	PureGame.Rigidity.opts_step	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.opts_step
+AX	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move._simp_1_3	theorem	#[propext]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move._simp_1_3
+AX	PureGame.RigidityTree	PureGame.Rigidity.get_append	theorem	#[propext]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.get_append
+AX	PureGame.RigidityTree	PureGame.Rigidity.criterion.eq_1	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.criterion.eq_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.every_step	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.every_step
+AX	PureGame.RigidityTree	PureGame.Rigidity.cyclic_separation._simp_1_3	theorem	#[propext]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.cyclic_separation._simp_1_3
+AX	PureGame.RigidityTree	PureGame.Rigidity.allMoves_step	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.allMoves_step
+AX	PureGame.RigidityTree	PureGame.Rigidity.criterion	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.criterion
+AX	PureGame.RigidityTree	PureGame.Rigidity.visit	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.visit
+AX	PureGame.RigidityTree	PureGame.Rigidity.extract	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.extract
+AX	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.extract._proof_1_4
+AX	PureGame.RigidityTree	PureGame.Rigidity.seek	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.seek
+AX	PureGame.RigidityTree	PureGame.Rigidity.cyclic_pure._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.cyclic_pure._proof_1_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.every_spec._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.every_spec._proof_1_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.small_cases._simp_1_2	theorem	#[propext]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.small_cases._simp_1_2
+AX	PureGame.RigidityTree	PureGame.Rigidity.opts.eq_1	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.opts.eq_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.get_step	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.get_step
+AX	PureGame.RigidityTree	PureGame.Rigidity.Word	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.Word
+AX	PureGame.RigidityTree	PureGame.Rigidity.zero_mod._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.zero_mod._proof_1_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.safe.eq_1	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.safe.eq_1
+AX	PureGame.RigidityTree	PureGame.Rigidity.small_cases._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.small_cases._proof_1_3
+AX	PureGame.RigidityTree	PureGame.Rigidity.allMoves	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.allMoves
+AX	PureGame.RigidityTree	PureGame.Rigidity.visit_step	theorem	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.visit_step
+AX	PureGame.RigidityTree	PureGame.Rigidity.every	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.every
+AX	PureGame.RigidityTree	PureGame.Rigidity.word_extend	theorem	#[propext]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.word_extend
+AX	PureGame.RigidityTree	PureGame.Rigidity.get	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.get
+AX	PureGame.RigidityTree	PureGame.Rigidity.has_opts._simp_1_4	theorem	#[propext]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.has_opts._simp_1_4
+AX	PureGame.RigidityTree	PureGame.Rigidity.zero_mod	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.zero_mod
+AX	PureGame.RigidityTree	PureGame.Rigidity.has_opts	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.has_opts
+AX	PureGame.RigidityTree	PureGame.Rigidity.safe	definition	#[]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.safe
+AX	PureGame.RigidityTree	PureGame.Rigidity.moves_spec	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.RigidityTree	PureGame.Rigidity.moves_spec
+AX	PureGame.Rigidity	PureGame.Rigidity.prefix_of_moves	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.prefix_of_moves
+AX	PureGame.Rigidity	PureGame.Rigidity.conflicts7._proof_1_1	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.conflicts7._proof_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.conflicts	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.conflicts
+AX	PureGame.Rigidity	PureGame.Rigidity.verify4	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.verify4
+AX	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_mod._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_mod._proof_1_2
+AX	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_7
+AX	PureGame.Rigidity	PureGame.Rigidity.exception_cases._simp_1_8	theorem	#[propext]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.exception_cases._simp_1_8
+AX	PureGame.Rigidity	PureGame.Rigidity.exception_cases._simp_1_9	theorem	#[propext]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.exception_cases._simp_1_9
+AX	PureGame.Rigidity	PureGame.Rigidity.exception_cases._simp_1_3	theorem	#[propext]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.exception_cases._simp_1_3
+AX	PureGame.Rigidity	PureGame.Rigidity.Verifies	definition	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.Verifies
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff
+AX	PureGame.Rigidity	PureGame.rigidity._simp_1_3	theorem	#[propext]
+REPLAY	PureGame.Rigidity	PureGame.rigidity._simp_1_3
+AX	PureGame.Rigidity	PureGame.Rigidity.verify4._proof_1_1	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.verify4._proof_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._proof_1_4
+AX	PureGame.Rigidity	PureGame.boundary13_iff	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.boundary13_iff
+AX	PureGame.Rigidity	PureGame.Rigidity.verify7._proof_1_1	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.verify7._proof_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.verify7	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.verify7
+AX	PureGame.Rigidity	PureGame.boundary13_iff._proof_1_1	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.boundary13_iff._proof_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.choices7	definition	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.choices7
+AX	PureGame.Rigidity	PureGame.classify13._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.classify13._proof_1_2
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_iff._simp_1_1	theorem	#[propext]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_iff._simp_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_6
+AX	PureGame.Rigidity	PureGame.classify13	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.classify13
+AX	PureGame.Rigidity	PureGame.Rigidity.instDecidableVerifies	definition	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.instDecidableVerifies
+AX	PureGame.Rigidity	PureGame.Rigidity.block4.eq_1	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.block4.eq_1
+AX	PureGame.Rigidity	PureGame.Rigidity.exception.eq_1	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.exception.eq_1
+AX	PureGame.Rigidity	PureGame.rigidity	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.rigidity
+AX	PureGame.Rigidity	PureGame.rigidity._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.rigidity._proof_1_1
+AX	PureGame.Rigidity	PureGame.rigidity._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.rigidity._proof_1_4
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._simp_1_3	theorem	#[propext]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._simp_1_3
+AX	PureGame.Rigidity	PureGame.Rigidity.choice4.eq_1	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.choice4.eq_1
+AX	PureGame.Rigidity	PureGame.Rigidity.block7.eq_1	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.block7.eq_1
+AX	PureGame.Rigidity	PureGame.Rigidity.Prefix	definition	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.Prefix
+AX	PureGame.Rigidity	PureGame.Rigidity.conflicts7	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.conflicts7
+AX	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_5
+AX	PureGame.Rigidity	PureGame.Rigidity.block7	definition	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.block7
+AX	PureGame.Rigidity	PureGame.Rigidity.conflicts4._proof_1_1	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.conflicts4._proof_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.choice4	definition	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.choice4
+AX	PureGame.Rigidity	PureGame.Rigidity.choices7.eq_1	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.choices7.eq_1
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._simp_1_1	theorem	#[propext]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._simp_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.avoids_iff	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.avoids_iff
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._proof_1_7
+AX	PureGame.Rigidity	PureGame.Rigidity.block4	definition	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.block4
+AX	PureGame.Rigidity	PureGame.classify13._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.classify13._proof_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_mod	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_mod
+AX	PureGame.Rigidity	PureGame.boundary13_iff._proof_1_2	theorem	#[]
+REPLAY	PureGame.Rigidity	PureGame.boundary13_iff._proof_1_2
+AX	PureGame.Rigidity	PureGame.Rigidity.exception_cases._simp_1_2	theorem	#[propext]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.exception_cases._simp_1_2
+AX	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_2
+AX	PureGame.Rigidity	PureGame.Rigidity.conflicts4	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.conflicts4
+AX	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_3
+AX	PureGame.Rigidity	PureGame.Rigidity.exception_cases	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.exception_cases
+AX	PureGame.Rigidity	PureGame.boundary13	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.boundary13
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._proof_1_5
+AX	PureGame.Rigidity	PureGame.Rigidity.Avoids	definition	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.Avoids
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_mod._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_mod._proof_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_iff._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_iff._proof_1_2
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._simp_1_2	theorem	#[propext]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._simp_1_2
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_iff	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_iff
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._proof_1_6
+AX	PureGame.Rigidity	PureGame.Rigidity.Losses	definition	#[]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.Losses
+AX	PureGame.Rigidity	PureGame.Rigidity.prefix_of_moves._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.prefix_of_moves._proof_1_1
+AX	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff._proof_1_8
+AX	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix._proof_1_4
+AX	PureGame.Rigidity	PureGame.Rigidity.losses_of_word	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.losses_of_word
+AX	PureGame.Rigidity	PureGame.Rigidity.avoids_iff._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Rigidity	PureGame.Rigidity.avoids_iff._proof_1_1
+AX	Threshold	PureExp.lower	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Threshold	PureExp.lower
+AX	Threshold	PureExp.Unbounded	definition	#[]
+REPLAY	Threshold	PureExp.Unbounded
+AX	Threshold	PureExp.upper._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Threshold	PureExp.upper._proof_1_2
+AX	Threshold	PureExp.exponential_unbounded	theorem	#[]
+REPLAY	Threshold	PureExp.exponential_unbounded
+AX	Threshold	PureExp.upper	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Threshold	PureExp.upper
+AX	Threshold	PureExp.upper._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Threshold	PureExp.upper._proof_1_1
+AX	Threshold	PureExp.minimum	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Threshold	PureExp.minimum
+AX	Threshold	PureExp.joint	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Threshold	PureExp.joint
+AX	Threshold	PureExp.lower._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Threshold	PureExp.lower._proof_1_1
+AX	Threshold	PureExp.Hides	definition	#[]
+REPLAY	Threshold	PureExp.Hides
+AX	Threshold	PureExp.lower._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Threshold	PureExp.lower._proof_1_2
+AX	Compact	PureExp.Compact.period._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.period._proof_1_5
+AX	Compact	PureExp.Compact.at_cell	theorem	#[propext]
+REPLAY	Compact	PureExp.Compact.at_cell
+AX	Compact	PureExp.Compact.period._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.period._proof_1_2
+AX	Compact	PureExp.Compact.decode._proof_1_2	theorem	#[]
+REPLAY	Compact	PureExp.Compact.decode._proof_1_2
+AX	Compact	PureExp.Compact.period._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.period._proof_1_3
+AX	Compact	PureExp.Compact.marker._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.marker._proof_1_8
+AX	Compact	PureExp.Compact.fixed	definition	#[]
+REPLAY	Compact	PureExp.Compact.fixed
+AX	Compact	PureExp.Compact.certificate._proof_1_2	theorem	#[]
+REPLAY	Compact	PureExp.Compact.certificate._proof_1_2
+AX	Compact	PureExp.Compact.certificate._proof_1_3	theorem	#[]
+REPLAY	Compact	PureExp.Compact.certificate._proof_1_3
+AX	Compact	PureExp.Compact.period._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.period._proof_1_6
+AX	Compact	PureExp.Compact.zero	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.zero
+AX	Compact	PureExp.Compact.period._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.period._proof_1_7
+AX	Compact	PureExp.Compact.block.match_1	definition	#[]
+REPLAY	Compact	PureExp.Compact.block.match_1
+AX	Compact	PureExp.Compact.marker._proof_1_1	theorem	#[]
+REPLAY	Compact	PureExp.Compact.marker._proof_1_1
+AX	Compact	PureExp.Compact.certificate._proof_1_4	theorem	#[]
+REPLAY	Compact	PureExp.Compact.certificate._proof_1_4
+AX	Compact	PureExp.Compact.lift	definition	#[]
+REPLAY	Compact	PureExp.Compact.lift
+AX	Compact	PureExp.Compact.marker._proof_1_6	theorem	#[]
+REPLAY	Compact	PureExp.Compact.marker._proof_1_6
+AX	Compact	PureExp.Compact.bridge._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.bridge._proof_1_1
+AX	Compact	PureExp.Compact.marker._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.marker._proof_1_9
+AX	Compact	PureExp.Compact.bridge._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.bridge._proof_1_2
+AX	Compact	PureExp.Compact.bridge._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.bridge._proof_1_3
+AX	Compact	PureExp.Compact.move	definition	#[]
+REPLAY	Compact	PureExp.Compact.move
+AX	Compact	PureExp.Compact.general	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compact	PureExp.Compact.general
+AX	Compact	PureExp.Compact.marker._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.marker._proof_1_2
+AX	Compact	PureExp.Compact.marker._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.marker._proof_1_3
+AX	Compact	PureExp.Compact.marker._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.marker._proof_1_5
+AX	Compact	PureExp.Compact.marker	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.marker
+AX	Compact	PureExp.Compact.bridge	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compact	PureExp.Compact.bridge
+AX	Compact	PureExp.Compact.certificate._proof_1_1	theorem	#[]
+REPLAY	Compact	PureExp.Compact.certificate._proof_1_1
+AX	Compact	PureExp.Compact.certificate	theorem	#[]
+REPLAY	Compact	PureExp.Compact.certificate
+AX	Compact	PureExp.Compact.marker._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.marker._proof_1_4
+AX	Compact	PureExp.Compact.marker._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.marker._proof_1_10
+AX	Compact	PureExp.Compact.period._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.period._proof_1_4
+AX	Compact	PureExp.Compact.decode._proof_1_1	theorem	#[]
+REPLAY	Compact	PureExp.Compact.decode._proof_1_1
+AX	Compact	PureExp.Compact.period._proof_1_1	theorem	#[]
+REPLAY	Compact	PureExp.Compact.period._proof_1_1
+AX	Compact	PureExp.Compact.code	definition	#[]
+REPLAY	Compact	PureExp.Compact.code
+AX	Compact	PureExp.Compact.general._proof_1_2	theorem	#[]
+REPLAY	Compact	PureExp.Compact.general._proof_1_2
+AX	Compact	PureExp.Compact.block	definition	#[]
+REPLAY	Compact	PureExp.Compact.block
+AX	Compact	PureExp.Compact.certificate._proof_1_5	theorem	#[]
+REPLAY	Compact	PureExp.Compact.certificate._proof_1_5
+AX	Compact	PureExp.Compact.zero._proof_1_1	theorem	#[]
+REPLAY	Compact	PureExp.Compact.zero._proof_1_1
+AX	Compact	PureExp.Compact.marker._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.marker._proof_1_7
+AX	Compact	PureExp.Compact.decode	theorem	#[propext]
+REPLAY	Compact	PureExp.Compact.decode
+AX	Compact	PureExp.Compact.zero._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.zero._proof_1_3
+AX	Compact	PureExp.Compact.period	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.period
+AX	Compact	PureExp.Compact.zero._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.zero._proof_1_2
+AX	Compact	PureExp.Compact.general._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Compact	PureExp.Compact.general._proof_1_1
+AX	SmallFamily	PureExp.Compact.rule_eq._simp_1_5	theorem	#[propext]
+REPLAY	SmallFamily	PureExp.Compact.rule_eq._simp_1_5
+AX	SmallFamily	PureExp.Compact.move_ok._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.move_ok._proof_1_1
+AX	SmallFamily	PureExp.Compact.from_zero	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.from_zero
+AX	SmallFamily	PureExp.Compact.steps.eq_1	theorem	#[]
+REPLAY	SmallFamily	PureExp.Compact.steps.eq_1
+AX	SmallFamily	PureExp.Compact.base_ok._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.base_ok._proof_1_1
+AX	SmallFamily	PureExp.Compact.rule_eq	theorem	#[propext, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.rule_eq
+AX	SmallFamily	PureExp.Compact.steps	definition	#[]
+REPLAY	SmallFamily	PureExp.Compact.steps
+AX	SmallFamily	PureExp.Compact.rate	theorem	#[propext, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.rate
+AX	SmallFamily	PureExp.Compact.rate._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.rate._proof_1_2
+AX	SmallFamily	PureExp.Compact.lift.eq_1	theorem	#[]
+REPLAY	SmallFamily	PureExp.Compact.lift.eq_1
+AX	SmallFamily	PureExp.Compact.lengthG	definition	#[]
+REPLAY	SmallFamily	PureExp.Compact.lengthG
+AX	SmallFamily	PureExp.Compact.common	definition	#[]
+REPLAY	SmallFamily	PureExp.Compact.common
+AX	SmallFamily	PureExp.Compact.rule_eq._simp_1_6	theorem	#[propext, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.rule_eq._simp_1_6
+AX	SmallFamily	PureExp.Compact.values	definition	#[propext, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.values
+AX	SmallFamily	PureExp.Compact.rate._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.rate._proof_1_1
+AX	SmallFamily	PureExp.Compact.game	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.game
+AX	SmallFamily	PureExp.Compact.rule_eq._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.rule_eq._proof_1_3
+AX	SmallFamily	PureExp.Compact.spectrum	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.spectrum
+AX	SmallFamily	PureExp.Compact.compact	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.compact
+AX	SmallFamily	PureExp.Compact.move_ok	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.move_ok
+AX	SmallFamily	PureExp.Compact.common.eq_1	theorem	#[]
+REPLAY	SmallFamily	PureExp.Compact.common.eq_1
+AX	SmallFamily	PureExp.Compact.move.eq_1	theorem	#[]
+REPLAY	SmallFamily	PureExp.Compact.move.eq_1
+AX	SmallFamily	PureExp.Compact.base_ok	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.base_ok
+AX	SmallFamily	PureExp.Compact.move_ok._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.move_ok._proof_1_2
+AX	SmallFamily	PureExp.Compact.move_ok._proof_1_3	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	SmallFamily	PureExp.Compact.move_ok._proof_1_3
+AX	SmallFamily	PureExp.Compact.maxMove	definition	#[]
+REPLAY	SmallFamily	PureExp.Compact.maxMove
+AX	SmallFamily	PureExp.Compact.rule_eq._simp_1_8	theorem	#[propext]
+REPLAY	SmallFamily	PureExp.Compact.rule_eq._simp_1_8
+AX	Main	PureExp.threshold	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Main	PureExp.threshold
+AX	Main	PureExp.one_fast._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Main	PureExp.one_fast._proof_1_1
+AX	Main	PureExp.one_fast	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Main	PureExp.one_fast
+AX	Main	PureExp.OneVariable	definition	#[]
+REPLAY	Main	PureExp.OneVariable
+AX	Main	PureExp.single_implies	theorem	#[]
+REPLAY	Main	PureExp.single_implies
+AX	Main	PureExp.one_small._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Main	PureExp.one_small._proof_1_1
+AX	Main	PureExp.one_small._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Main	PureExp.one_small._proof_1_2
+AX	Main	PureExp.one_small._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Main	PureExp.one_small._proof_1_3
+AX	Main	PureExp.one_fast._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Main	PureExp.one_fast._proof_1_2
+AX	Main	PureExp.one_fast._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Main	PureExp.one_fast._proof_1_3
+AX	Main	PureExp.one_small	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Main	PureExp.one_small
+PASS modules=16 entries=565 unique=565 copies=0
+internal stderr_bytes=0
+replay exit 0
+SOURCE	public	PureGame.Basic	PureGame.unique	[Quot.sound,propext]
+SOURCE	private	Counter.Digits	_private.Counter.Digits.0.Counter.window_succ	[Quot.sound,propext]
+SOURCE	private	Counter.Digits	_private.Counter.Digits.0.Counter.window_bound	[Quot.sound,propext]
+SOURCE	private	Counter.Digits	_private.Counter.Digits.0.Counter.window_zero	[Quot.sound,propext]
+SOURCE	private	Counter.Digits	_private.Counter.Digits.0.Counter.window_same	[Quot.sound,propext]
+SOURCE	private	Counter.Digits	_private.Counter.Digits.0.Counter.window_add	[Quot.sound,propext]
+SOURCE	private	Counter.Digits	_private.Counter.Digits.0.Counter.frames	[Quot.sound,propext]
+SOURCE	private	Counter.Digits	_private.Counter.Digits.0.Counter.inputs	[Quot.sound,propext]
+SOURCE	private	Counter.Digits	_private.Counter.Digits.0.Counter.carries	[propext]
+SOURCE	public	Counter.Digits	Counter.pulse_spec	[propext]
+SOURCE	public	Counter.Digits	Counter.pulse_eq	[propext]
+SOURCE	public	Counter.Digits	Counter.rest_eq	[Quot.sound,propext]
+SOURCE	public	Counter.Digits	Counter.spaced	[Quot.sound,propext]
+SOURCE	public	Counter.Digits	Counter.serial_eq	[Quot.sound,propext]
+SOURCE	public	Counter.Digits	Counter.words	[Quot.sound,propext]
+SOURCE	public	Counter.Digits	Counter.signals_repeat	[Quot.sound,propext]
+SOURCE	public	Counter.Game	Counter.plays	[Quot.sound,propext]
+SOURCE	public	Counter.Game	Counter.unique	[Quot.sound,propext]
+SOURCE	public	Counter.Layout	Counter.base_spec	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Layout	Counter.move_spec	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Layout	Counter.positive	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Layout	Counter.row_spec	[]
+SOURCE	public	Counter.Layout	Counter.table	[Quot.sound,propext]
+SOURCE	public	Counter.Layout	Counter.rigid	[Quot.sound,propext]
+SOURCE	public	Counter.Rules	Counter.at_col	[Quot.sound,propext]
+SOURCE	public	Counter.Rules	Counter.fields	[Quot.sound,propext]
+SOURCE	public	Counter.Rules	Counter.land	[Quot.sound,propext]
+SOURCE	public	Counter.Rules	Counter.prev_ok	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Rules	Counter.far_ok	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Rules	Counter.short_ok	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Rules	Counter.long_ok	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Rules	Counter.all_options	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Rules	Counter.pattern_rules	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Rules	Counter.actual	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Period	Counter.restrictTail	[Quot.sound,propext]
+SOURCE	public	Counter.Period	Counter.marker	[propext]
+SOURCE	public	Counter.Period	Counter.wrap	[Quot.sound,propext]
+SOURCE	public	Counter.Period	Counter.pure_period	[Quot.sound,propext]
+SOURCE	public	Counter.Period	Counter.alignment	[Quot.sound,propext]
+SOURCE	public	Counter.Period	Counter.forced	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Period	Counter.exact_of_rules	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Period	Counter.outcome	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Counter.Period	Counter.least	[propext]
+SOURCE	public	Counter.Period	Counter.exponential	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rules	R16.witness	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rules	R16.solved	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rules	R16.prefix_unique	[Quot.sound,propext]
+SOURCE	public	Rules	R16.avoids	[]
+SOURCE	public	Rules	R16.sg_unique	[Quot.sound,propext]
+SOURCE	public	Rules	R16.cut	[propext]
+SOURCE	public	Rules	R16.coverIdx	[propext]
+SOURCE	public	Rules	R16.separated	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Template	R16.enc_cell	[propext]
+SOURCE	public	Template	R16.valid	[Quot.sound,propext]
+SOURCE	public	Template	R16.value_bound	[]
+SOURCE	public	Template	R16.certify	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Template	R16.aligned	[Quot.sound,propext]
+SOURCE	public	Block	PureExp.certificate	[]
+SOURCE	public	Block	PureExp.at_cell	[propext]
+SOURCE	public	Block	PureExp.decode	[propext]
+SOURCE	public	Block	PureExp.zero	[Quot.sound,propext]
+SOURCE	public	Block	PureExp.pure_profile	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Block	PureExp.profile_dvd	[Quot.sound,propext]
+SOURCE	public	Block	PureExp.profile_least	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Block	PureExp.marker	[Quot.sound,propext]
+SOURCE	public	Block	PureExp.period	[Quot.sound,propext]
+SOURCE	public	Block	PureExp.bridge	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Block	PureExp.general	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Family	PureExp.base_ok	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Family	PureExp.move_ok	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Family	PureExp.rule_eq	[Quot.sound,propext]
+SOURCE	public	Family	PureExp.source_out	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Family	PureExp.source_period	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Family	PureExp.from_zero	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Family	PureExp.spectrum	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Family	PureExp.rate	[Quot.sound,propext]
+SOURCE	public	Family	PureExp.game	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compact	PureExp.Compact.certificate	[]
+SOURCE	public	Compact	PureExp.Compact.at_cell	[propext]
+SOURCE	public	Compact	PureExp.Compact.decode	[propext]
+SOURCE	public	Compact	PureExp.Compact.zero	[Quot.sound,propext]
+SOURCE	public	Compact	PureExp.Compact.marker	[Quot.sound,propext]
+SOURCE	public	Compact	PureExp.Compact.period	[Quot.sound,propext]
+SOURCE	public	Compact	PureExp.Compact.bridge	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compact	PureExp.Compact.general	[Classical.choice,Quot.sound,propext]
+SOURCE	public	SmallFamily	PureExp.Compact.base_ok	[Classical.choice,Quot.sound,propext]
+SOURCE	public	SmallFamily	PureExp.Compact.move_ok	[Classical.choice,Quot.sound,propext]
+SOURCE	public	SmallFamily	PureExp.Compact.rule_eq	[Quot.sound,propext]
+SOURCE	public	SmallFamily	PureExp.Compact.from_zero	[Classical.choice,Quot.sound,propext]
+SOURCE	public	SmallFamily	PureExp.Compact.spectrum	[Classical.choice,Quot.sound,propext]
+SOURCE	public	SmallFamily	PureExp.Compact.rate	[Quot.sound,propext]
+SOURCE	public	SmallFamily	PureExp.Compact.game	[Classical.choice,Quot.sound,propext]
+SOURCE	public	SmallFamily	PureExp.Compact.compact	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.get_step	[]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.has_step	[]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.opts_step	[]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.seek_step	[]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.every_step	[]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.allMoves_step	[]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.visit_step	[]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.get_append	[propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.get_last	[]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.word_extend	[propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.has_opts	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.seek_min	[]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.computed_mex	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.extract	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.every_spec	[Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.moves_spec	[Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.zero_mod	[Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.safe_of_move	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.cyclic_separation	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.cyclic_pure	[Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.small_cases	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.RigidityTree	PureGame.Rigidity.checked	[]
+SOURCE	public	PureGame.Rigidity	PureGame.rigidity	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.pure_mod	[Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.pure_iff	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.exception_cases	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.prefix_of_moves	[Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.losses_of_word	[Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.conflicts	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.conflicts7	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.conflicts4	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.boundary13_iff	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.boundary13	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.verify7	[]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.verify4	[]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.word_of_prefix	[Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.pure_outcome_iff	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.Rigidity.avoids_iff	[Classical.choice,Quot.sound,propext]
+SOURCE	public	PureGame.Rigidity	PureGame.classify13	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Threshold	PureExp.exponential_unbounded	[]
+SOURCE	public	Threshold	PureExp.lower	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Threshold	PureExp.upper	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Threshold	PureExp.minimum	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Threshold	PureExp.joint	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Main	PureExp.single_implies	[]
+SOURCE	public	Main	PureExp.one_fast	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Main	PureExp.one_small	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Main	PureExp.threshold	[Classical.choice,Quot.sound,propext]
+inventory.tsv sha256 9fcb7c7ec83802e6b8c6efbbab663fb2d1c2b91432091be1baa083571eb06555
+REPLAY PASS modules=16 entries=565 unique=565 copies=0 public=133 private=8 theorem_slots=433 generated_rec=3 axioms=Classical.choice,Quot.sound,propext

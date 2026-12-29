@@ -1,0 +1,384 @@
+{
+  "start": "2026-12-29T01:21:22.180967+00:00",
+  "status": "PASS",
+  "commands": [
+    {
+      "name": "version",
+      "cmd": [
+        "lean.exe",
+        "--version"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 104,
+      "seconds": 0.062
+    },
+    {
+      "name": "PureGame.Basic",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Basic.olean",
+        "PureGame/Basic.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.391
+    },
+    {
+      "name": "Counter.Digits",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Digits.olean",
+        "Counter/Digits.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.844
+    },
+    {
+      "name": "Counter.Game",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Game.olean",
+        "Counter/Game.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.359
+    },
+    {
+      "name": "Counter.Layout",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Layout.olean",
+        "Counter/Layout.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 11.937
+    },
+    {
+      "name": "Counter.Rules",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Rules.olean",
+        "Counter/Rules.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.563
+    },
+    {
+      "name": "Counter.Period",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Period.olean",
+        "Counter/Period.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.687
+    },
+    {
+      "name": "Rules",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Rules.olean",
+        "Rules.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.36
+    },
+    {
+      "name": "Template",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Template.olean",
+        "Template.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.64
+    },
+    {
+      "name": "Block",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Block.olean",
+        "Block.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.375
+    },
+    {
+      "name": "Family",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Family.olean",
+        "Family.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.594
+    },
+    {
+      "name": "Compact",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Compact.olean",
+        "Compact.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.875
+    },
+    {
+      "name": "SmallFamily",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "SmallFamily.olean",
+        "SmallFamily.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.453
+    },
+    {
+      "name": "PureGame.RigidityTree",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/RigidityTree.olean",
+        "PureGame/RigidityTree.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 30.375
+    },
+    {
+      "name": "PureGame.Rigidity",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Rigidity.olean",
+        "PureGame/Rigidity.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.672
+    },
+    {
+      "name": "Threshold",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Threshold.olean",
+        "Threshold.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.328
+    },
+    {
+      "name": "Main",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Main.olean",
+        "Main.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.297
+    },
+    {
+      "name": "audit",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "Audit.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 43054,
+      "seconds": 1.281
+    },
+    {
+      "name": "replay",
+      "cmd": [
+        "python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "check_replay.py",
+        "Main",
+        "PureGame.Basic",
+        "Counter.Digits",
+        "Counter.Game",
+        "Counter.Layout",
+        "Counter.Rules",
+        "Counter.Period",
+        "Rules",
+        "Template",
+        "Block",
+        "Family",
+        "Compact",
+        "SmallFamily",
+        "PureGame.RigidityTree",
+        "PureGame.Rigidity",
+        "Threshold",
+        "Main"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 77085,
+      "seconds": 54.032
+    },
+    {
+      "name": "fresh",
+      "cmd": [
+        "leanchecker.exe",
+        "--fresh",
+        "--verbose",
+        "Main"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 28,
+      "seconds": 109.328
+    }
+  ],
+  "inputs": {
+    "PureGame/Basic.lean": "6066971c6bf95cd8dc249ab89a346611f382d0624ee2e77e6c28fd0dd7d7e5ca",
+    "Counter/Digits.lean": "d1b71c4d4bce0a7733be68c98c7b8817420dba237e509af3948b739dbddf3d42",
+    "Counter/Game.lean": "38900aeaabad5b8fc96a8178a82ac4f160172f3100c8190a6e4fc2bc4f581a26",
+    "Counter/Layout.lean": "3492b8c81a35f14be29bf3cff11011523e3a022e68aeae2183cd4ad794782a12",
+    "Counter/Rules.lean": "91a1b5227d4281c2db9f6dd39097ec3abf3d16266ccf81c7d612cd875c7876e4",
+    "Counter/Period.lean": "3db56a4309c2f36c80450f17af7e1bb0856f2a233c110efc1b4b23a76ea1227b",
+    "Rules.lean": "74d923237847947f32750fdebd1b1395bb7fe7f136ef90f219b654fa0f7636e7",
+    "Template.lean": "c60b18341a9c966251e93a5054c34c06d040bc31fc7f83a16f889d9de2f98618",
+    "Block.lean": "4a79acd22c4bea2c12210658a0adc28a7d1693c2ce707e7430964b625aae65a0",
+    "Family.lean": "e944f2f88117f22920f6356d102c8d4ad0fe4e391cdc5df98d1366d58565757d",
+    "Compact.lean": "e991d0657426572cbbf07baa6b397e770d679fa26bac9d42dae80de2d9cb1fb1",
+    "SmallFamily.lean": "413e3ed07d3d2fc90aae3854452f99463075b9f9915ed54cc8f0ea7bb5d296b1",
+    "PureGame/RigidityTree.lean": "6662761f3aec36a05f7b6c80e62449b7900a163062c16b286955f302694fc936",
+    "PureGame/Rigidity.lean": "81a9eb440dfee35294042924d34e80cea4f460c678b4f10cc1be0a17e8e61bf3",
+    "Threshold.lean": "ef7ffc8c68e343d75fa1f1cd4fa16b621c36690db99ce50a14c6b2eb6578667d",
+    "Main.lean": "5cef277ef2eea132a0846d2fe0a57f4335b50bf68e4f85000571030f2a520bd4",
+    "Replay.lean": "3d3fcb1263c3e2daf4c25bf2bc8d765ee5b53d06251266f5fd1b8f96969714c0",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "check_replay.py": "6a852f55b2add853003b7e5a5676fe450c307092bbe98506c322b5873173949a",
+    "verify.py": "baa622f8817f69d4d1926bdc5ac64fac0782ceb6285b14e8d8993ffae32e79c2"
+  },
+  "order": [
+    "PureGame.Basic",
+    "Counter.Digits",
+    "Counter.Game",
+    "Counter.Layout",
+    "Counter.Rules",
+    "Counter.Period",
+    "Rules",
+    "Template",
+    "Block",
+    "Family",
+    "Compact",
+    "SmallFamily",
+    "PureGame.RigidityTree",
+    "PureGame.Rigidity",
+    "Threshold",
+    "Main"
+  ],
+  "python": "3.11.9",
+  "lean_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "checker_sha256": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853",
+  "objects": {
+    "PureGame.Basic": "36a8951ce1514faa995821b53553f129a48d84e5136918506ba04d050080459a",
+    "Counter.Digits": "fdf9ff192587143ed48aa2c4a0f60572bde7532fc90fdeb8874442ad18a717bc",
+    "Counter.Game": "2d2ed023107bfefea4b5f4119b148f4d97150a8217eb758f8a464828952ad82f",
+    "Counter.Layout": "5a37fa3fc4f28cba8108c52baf71ea11f0b23eebaa30d666161a5a97a92dc216",
+    "Counter.Rules": "d50bac00969a54deea85db90d800eddf47c44ec2a4e65cc818b7ed4b8b79c9b8",
+    "Counter.Period": "dfac8d3dc323109bdc15642f418d31fe916e13a61da2e04dce9e64d43ab6265f",
+    "Rules": "9497d21dad425f18f10c34a480e323ccb9ed5114fcf659daf5a758961eb120ed",
+    "Template": "924d01702ae7c9f69dac58c1f6ef924dbd2b71a4053c460291f15ce0f19317a5",
+    "Block": "6fd3de2c50447d45dcdaf1501431bc78fac6b66f5b0c9c63177934e9cc8c9d6d",
+    "Family": "23159eeeadc4aaa0c853d959735a00d77ed6c718f231c557ce4858e8a6c424f6",
+    "Compact": "bfbc103fbcb6dd8e35d17a7268f3b64644746f4a49444d819847a2d9c6dee12f",
+    "SmallFamily": "c771c2f11b55187543718be4bab0ad9a4826800039d860c6d44e43852d187031",
+    "PureGame.RigidityTree": "ed723e05177e3f366782152c0f8ed03769c2903684ea776bdd3366259a774509",
+    "PureGame.Rigidity": "5f8938086b89a73f93aa87d1603be702c845c1a80445a36e3cc1855f46a4fa26",
+    "Threshold": "0cffc7ff45c09179895e5108a5558a6958ad41d965f2263ef594ee173603cf32",
+    "Main": "48ad1fc5dbed845805e40c64d818f8e4b704cbd8903c389cdd7e90f6ecf6fe4d"
+  },
+  "public": 133,
+  "private": 8,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "summary": "REPLAY PASS modules=16 entries=565 unique=565 copies=0 public=133 private=8 theorem_slots=433 generated_rec=3 axioms=Classical.choice,Quot.sound,propext",
+  "end": "2026-12-29T01:25:14.752275+00:00"
+}

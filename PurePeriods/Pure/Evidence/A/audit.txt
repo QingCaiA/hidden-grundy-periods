@@ -1,0 +1,635 @@
+def PureGame.Positive : (Nat → Prop) → Prop :=
+fun S => ∀ (s : Nat), S s → 0 < s
+def PureGame.IsSG : (Nat → Prop) → (Nat → Nat) → Prop :=
+fun S g =>
+  ∀ (n : Nat), (∀ (s : Nat), S s → s ≤ n → g (n - s) ≠ g n) ∧ ∀ (v : Nat), v < g n → ∃ s, S s ∧ s ≤ n ∧ g (n - s) = v
+def PureGame.Pure.{u} : {α : Sort u} → (Nat → α) → Nat → Prop :=
+fun {α} f d => 0 < d ∧ ∀ (n : Nat), f (n + d) = f n
+def PureGame.Least.{u} : {α : Sort u} → (Nat → α) → Nat → Prop :=
+fun {α} f d => PureGame.Tail f d ∧ ∀ (p : Nat), PureGame.Tail f p → d ≤ p
+def PureGame.Tail.{u} : {α : Sort u} → (Nat → α) → Nat → Prop :=
+fun {α} f d => 0 < d ∧ ∃ N, ∀ (n : Nat), N ≤ n → f (n + d) = f n
+def Counter.Rules : List Nat → (Nat → Bool) → Prop :=
+fun S f => ∀ (h : Nat), f h = true ↔ ¬Counter.Hit S f h
+def Counter.Exact : {α : Type} → (Nat → α) → Nat → Prop :=
+fun {α} f p => 0 < p ∧ (∀ (i : Nat), f (i + p) = f i) ∧ ∀ (d : Nat), Counter.Tail f d → p ∣ d
+def Counter.moves : Nat → List Nat :=
+fun n => Counter.extra n :: Counter.base
+def Counter.base : List Nat :=
+have y :=
+  have y :=
+    have y := [137, 141, 169, 186, 191];
+    118 :: 119 :: 130 :: 133 :: y;
+  have y := 87 :: 104 :: 110 :: 117 :: y;
+  73 :: 75 :: 79 :: 82 :: y;
+have y :=
+  have y := 50 :: 51 :: 63 :: 71 :: y;
+  28 :: 33 :: 37 :: 42 :: y;
+have y := 8 :: 9 :: 15 :: 23 :: y;
+1 :: 2 :: 6 :: 7 :: y
+def R16.Out : R16.Rule → R16.Bits → Prop :=
+fun T p => ∀ (i : Nat), p i = true ↔ ¬R16.Hit T p i
+structure R16.Test (B D H : Nat) (F : List Nat) (w : R16.Table) : Prop
+number of parameters: 5
+fields:
+  R16.Test.width : 0 < B
+  R16.Test.offset : D < B
+  R16.Test.small : ∀ (s : Nat), s ∈ F → 0 < s ∧ s < B
+  R16.Test.bound : ∀ (x : Bool) (r : Fin B), w x ↑r ≤ H
+  R16.Test.fixed : ∀ (x : Bool) (r : Fin B) (s : Nat),
+      s ∈ F → (s ≤ ↑r → w x (↑r - s) ≠ w x ↑r) ∧ (↑r < s → ∀ (y : Bool), w y (B + ↑r - s) ≠ w x ↑r)
+  R16.Test.shifted : ∀ (x y : Bool) (r : Fin B),
+      (↑r + D < B → (x = true → y = false) → w y (↑r + D) ≠ w x ↑r) ∧ (B ≤ ↑r + D → w y (↑r + D - B) ≠ w x ↑r)
+  R16.Test.lower : ∀ (x : Bool) (r : Fin B) (v : Fin H),
+      ↑v < w x ↑r → (∃ s, s ∈ F ∧ s ≤ ↑r ∧ w x (↑r - s) = ↑v) ∨ x = false ∧ ↑r + D < B ∧ w true (↑r + D) = ↑v
+constructor:
+  R16.Test.mk {B D H : Nat} {F : List Nat} {w : R16.Table} (width : 0 < B) (offset : D < B)
+    (small : ∀ (s : Nat), s ∈ F → 0 < s ∧ s < B) (bound : ∀ (x : Bool) (r : Fin B), w x ↑r ≤ H)
+    (fixed :
+      ∀ (x : Bool) (r : Fin B) (s : Nat),
+        s ∈ F → (s ≤ ↑r → w x (↑r - s) ≠ w x ↑r) ∧ (↑r < s → ∀ (y : Bool), w y (B + ↑r - s) ≠ w x ↑r))
+    (shifted :
+      ∀ (x y : Bool) (r : Fin B),
+        (↑r + D < B → (x = true → y = false) → w y (↑r + D) ≠ w x ↑r) ∧ (B ≤ ↑r + D → w y (↑r + D - B) ≠ w x ↑r))
+    (lower :
+      ∀ (x : Bool) (r : Fin B) (v : Fin H),
+        ↑v < w x ↑r → (∃ s, s ∈ F ∧ s ≤ ↑r ∧ w x (↑r - s) = ↑v) ∨ x = false ∧ ↑r + D < B ∧ w true (↑r + D) = ↑v) :
+    R16.Test B D H F w
+def R16.Rep.{u} : {α : Sort u} → (Nat → α) → Nat → Nat → Prop :=
+fun {α} f d N => 0 < d ∧ ∀ (n : Nat), N ≤ n → f (n + d) = f n
+def PureExp.mem : List Nat → Nat → Prop :=
+fun L s => s ∈ L
+def PureExp.fixed : List Nat :=
+[2, 3, 5, 8, 11, 22, 30, 37, 43, 54, 63, 74, 80, 87, 106]
+def PureExp.move : Nat → Nat :=
+fun t => 117 * t - 24
+def PureExp.common : List Nat :=
+List.map PureExp.move Counter.base ++ PureExp.fixed
+def PureExp.values : Nat → Nat → Nat :=
+fun n => PureExp.code (PureExp.source n)
+def PureExp.profile : Nat → Prop :=
+fun n => n % 13 = 0 ∨ n % 13 = 1 ∨ n % 13 = 7
+def PureExp.Compact.fixed : List Nat :=
+[2, 3, 5, 8, 10, 28, 37, 69, 74, 134, 171]
+def PureExp.Compact.move : Nat → Nat :=
+fun t => 208 * t - 15
+def PureExp.Compact.common : List Nat :=
+List.map PureExp.Compact.move Counter.base ++ PureExp.Compact.fixed
+def PureExp.Hides : Nat → Prop :=
+fun d =>
+  ∃ W k c,
+    0 < c ∧
+      PureGame.Pure W d ∧
+        PureGame.Least W d ∧
+          ∀ (N : Nat),
+            ∃ S g M p,
+              N ≤ M ∧
+                M ∈ S ∧
+                  S.Nodup ∧
+                    S.length = k ∧
+                      (∀ (s : Nat), s ∈ S → 0 < s ∧ s ≤ M) ∧
+                        PureGame.IsSG (PureExp.mem S) g ∧
+                          (fun i => g i = 0) = W ∧ PureGame.Pure g p ∧ PureGame.Least g p ∧ 2 ^ M ≤ p ^ c
+def PureExp.Unbounded : Nat → Prop :=
+fun d =>
+  ∀ (B : Nat),
+    ∃ S g p, PureGame.Positive S ∧ PureGame.IsSG S g ∧ PureGame.Pure (fun i => g i = 0) d ∧ PureGame.Least g p ∧ B < p
+def PureExp.OneVariable : Nat → Nat → Nat → Nat → Prop :=
+fun d k H c =>
+  0 < c ∧
+    ∃ W F,
+      PureGame.Pure W d ∧
+        PureGame.Least W d ∧
+          F.Nodup ∧
+            F.length + 1 = k ∧
+              ∀ (N : Nat),
+                ∃ M g p,
+                  N ≤ M ∧
+                    (M :: F).Nodup ∧
+                      (∀ (s : Nat), s ∈ M :: F → 0 < s ∧ s ≤ M) ∧
+                        PureGame.IsSG (PureExp.mem (M :: F)) g ∧
+                          (fun i => g i = 0) = W ∧
+                            (∀ (i : Nat), g i ≤ H) ∧ PureGame.Pure g p ∧ PureGame.Least g p ∧ 2 ^ M ≤ p ^ c
+PureGame.unique {S : Nat → Prop} {g h : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hh : PureGame.IsSG S h) : g = h
+'PureGame.unique' depends on axioms: [propext, Quot.sound]
+Counter.pulse_spec (n t : Nat) : Counter.pulse n t = true ↔ n ∣ t
+'Counter.pulse_spec' depends on axioms: [propext]
+Counter.pulse_eq (n t : Nat) : Counter.pulse n t = !Counter.lag (Counter.rest n) 1 t
+'Counter.pulse_eq' depends on axioms: [propext]
+Counter.rest_eq {n : Nat} (hn : 2 ≤ n) (t : Nat) : Counter.rest n t = !Counter.lag (Counter.pulse n) (n - 1) t
+'Counter.rest_eq' depends on axioms: [propext, Quot.sound]
+Counter.spaced {n : Nat} (hn : 2 ≤ n) (t : Nat) : Counter.pulse n t = true → Counter.rest n t = true
+'Counter.spaced' depends on axioms: [propext, Quot.sound]
+Counter.serial_eq {n : Nat} (hn : 2 ≤ n) (t : Nat) :
+  Counter.bit n t = (Counter.old n t ^^ Counter.cin n t) ∧ Counter.carry n t = (Counter.old n t && Counter.cin n t)
+'Counter.serial_eq' depends on axioms: [propext, Quot.sound]
+Counter.words {n : Nat} (hn : 2 ≤ n) (k : Nat) :
+  Counter.val (Counter.bits n fun j => Counter.bit n (n * k + j)) = (k + 1) % 2 ^ n
+'Counter.words' depends on axioms: [propext, Quot.sound]
+Counter.signals_repeat {n : Nat} (hn : 2 ≤ n) (t : Nat) :
+  Counter.pulse n (t + n * 2 ^ n) = Counter.pulse n t ∧
+    Counter.rest n (t + n * 2 ^ n) = Counter.rest n t ∧
+      Counter.old n (t + n * 2 ^ n) = Counter.old n t ∧ Counter.cin n (t + n * 2 ^ n) = Counter.cin n t
+'Counter.signals_repeat' depends on axioms: [propext, Quot.sound]
+Counter.plays {S : List Nat} (pos : ∀ (s : Nat), s ∈ S → 0 < s) : Counter.Rules S (Counter.loss S)
+'Counter.plays' depends on axioms: [propext, Quot.sound]
+Counter.unique {S : List Nat} (pos : ∀ (s : Nat), s ∈ S → 0 < s) {f g : Nat → Bool} (hf : Counter.Rules S f)
+  (hg : Counter.Rules S g) : f = g
+'Counter.unique' depends on axioms: [propext, Quot.sound]
+Counter.base_spec :
+  Counter.base.Nodup ∧ Counter.base.length = 33 ∧ 191 ∈ Counter.base ∧ ∀ (s : Nat), s ∈ Counter.base → 0 < s ∧ s ≤ 191
+'Counter.base_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.move_spec {n : Nat} (hn : 2 ≤ n) :
+  (Counter.moves n).Nodup ∧
+    (Counter.moves n).length = 34 ∧
+      Counter.extra n ∈ Counter.moves n ∧ ∀ (s : Nat), s ∈ Counter.moves n → 0 < s ∧ s ≤ Counter.extra n
+'Counter.move_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.positive {n : Nat} (hn : 2 ≤ n) (s : Nat) : s ∈ Counter.moves n → 0 < s
+'Counter.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.row_spec (p r x c : Bool) :
+  Counter.showRow p r x c Counter.startCol = p ∧
+    Counter.showRow p r x c Counter.echoCol = p ∧
+      Counter.showRow p r x c Counter.restCol = r ∧
+        Counter.showRow p r x c Counter.bitCol = (x ^^ c) ∧
+          Counter.showRow p r x c Counter.carryCol = (x && c) ∧
+            (∀ (i : Nat), i ∈ Counter.anchors → Counter.showRow p r x c i = true) ∧
+              ∀ (i : Nat), i ∈ List.range Counter.q → Counter.showRow p r x c i = true → Counter.live i = true
+'Counter.row_spec' does not depend on any axioms
+Counter.table (p r x y active upper : Bool) (sp : p = true → r = true)
+  (init : active = false → p = true ∧ r = true ∧ x = false ∧ y = false) (i : Nat) (hi : i < Counter.q) :
+  Counter.blocked p r x y active upper i = !Counter.showRow p r x (p || y) i
+'Counter.table' depends on axioms: [propext, Quot.sound]
+Counter.rigid (i : Nat) (hi : i < Counter.q)
+  (h : ∀ (a : Nat), a ∈ Counter.anchors → Counter.live ((i + a) % Counter.q) = true) : i = 0
+'Counter.rigid' depends on axioms: [propext, Quot.sound]
+Counter.at_col (n t i : Nat) (hi : i < Counter.q) : Counter.pattern n (Counter.q * t + i) = Counter.row n t i
+'Counter.at_col' depends on axioms: [propext, Quot.sound]
+Counter.fields {n : Nat} (hn : 2 ≤ n) (t : Nat) :
+  Counter.row n t Counter.startCol = Counter.pulse n t ∧
+    Counter.row n t Counter.echoCol = Counter.pulse n t ∧
+      Counter.row n t Counter.restCol = Counter.rest n t ∧
+        Counter.row n t Counter.bitCol = Counter.bit n t ∧
+          Counter.row n t Counter.carryCol = Counter.carry n t ∧
+            (∀ (i : Nat), i ∈ Counter.anchors → Counter.row n t i = true) ∧
+              ∀ (i : Nat), i < Counter.q → Counter.row n t i = true → Counter.live i = true
+'Counter.fields' depends on axioms: [propext, Quot.sound]
+Counter.land {n t d i j s : Nat} (hj : j < Counter.q) (eq : s + j = Counter.q * d + i) :
+  Counter.OptionLoss n (Counter.q * t + i) s ↔ Counter.readAt n t d j = true
+'Counter.land' depends on axioms: [propext, Quot.sound]
+Counter.prev_ok {n : Nat} (hn : 2 ≤ n) (t j : Nat) (hj : j < Counter.q) :
+  Counter.Bracket (fun u => Counter.prev u (decide (1 ≤ t)) (Counter.pulse n t) (Counter.lag (Counter.carry n) 1 t) j)
+    (Counter.readAt n t 1 j = true)
+'Counter.prev_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.far_ok {n : Nat} (hn : 2 ≤ n) (t d j port : Nat) (hj : j < Counter.q) (v : Bool)
+  (e : Counter.readAt n t d port = v) :
+  Counter.Bracket (fun u => Counter.distant u port v j) (Counter.readAt n t d j = true)
+'Counter.far_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.short_ok {n : Nat} (hn : 2 ≤ n) (t i : Nat) (hi : i < Counter.q) (s : Nat) (hs : s ∈ Counter.base) :
+  Counter.Bracket
+    (fun u =>
+      Counter.shortInput (Counter.pulse n t) (Counter.rest n t) (Counter.old n t) (Counter.lag (Counter.carry n) 1 t)
+        (decide (1 ≤ t)) u i s)
+    (Counter.OptionLoss n (Counter.q * t + i) s)
+'Counter.short_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.long_ok {n : Nat} (hn : 2 ≤ n) (t i : Nat) (hi : i < Counter.q) :
+  Counter.Bracket (fun u => Counter.longInput (Counter.rest n t) (Counter.old n t) u i)
+    (Counter.OptionLoss n (Counter.q * t + i) (Counter.extra n))
+'Counter.long_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.all_options {n : Nat} (hn : 2 ≤ n) (t i : Nat) (hi : i < Counter.q) :
+  Counter.Hit (Counter.moves n) (Counter.pattern n) (Counter.q * t + i) ↔ (!Counter.row n t i) = true
+'Counter.all_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.pattern_rules {n : Nat} (hn : 2 ≤ n) : Counter.Rules (Counter.moves n) (Counter.pattern n)
+'Counter.pattern_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.actual {n : Nat} (hn : 2 ≤ n) : Counter.loss (Counter.moves n) = Counter.pattern n
+'Counter.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.restrictTail {α β : Type} {f : Nat → α} {w p : Nat} (hw : 0 < w) (h : Counter.Tail f (w * p))
+  (read : (Nat → α) → β) : Counter.Tail (fun t => read fun i => f (w * t + i)) p
+'Counter.restrictTail' depends on axioms: [propext, Quot.sound]
+Counter.marker {f : Nat → Bool} {w d : Nat} (hw : 0 < w) (hm : ∀ (t : Nat), f t = true ↔ w ∣ t) (h : Counter.Tail f d) :
+  w ∣ d
+'Counter.marker' depends on axioms: [propext]
+Counter.wrap {f : Nat → Nat} {b p : Nat} (hb : 0 < b) (hv : ∀ (t : Nat), f t = (t + 1) % b) (h : Counter.Tail f p) :
+  b ∣ p
+'Counter.wrap' depends on axioms: [propext, Quot.sound]
+Counter.pure_period {n : Nat} (hn : 2 ≤ n) (i : Nat) : Counter.pattern n (i + Counter.period n) = Counter.pattern n i
+'Counter.pure_period' depends on axioms: [propext, Quot.sound]
+Counter.alignment {n d : Nat} (hn : 2 ≤ n) (h : Counter.Tail (Counter.pattern n) d) : Counter.q ∣ d
+'Counter.alignment' depends on axioms: [propext, Quot.sound]
+Counter.forced {n d : Nat} {f : Nat → Bool} (hn : 2 ≤ n) (hf : Counter.Rules (Counter.moves n) f)
+  (h : Counter.Tail f d) : Counter.period n ∣ d
+'Counter.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.exact_of_rules {n : Nat} {f : Nat → Bool} (hn : 2 ≤ n) (hf : Counter.Rules (Counter.moves n) f) :
+  Counter.Exact f (Counter.period n)
+'Counter.exact_of_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.outcome {n : Nat} (hn : 2 ≤ n) : Counter.Exact (Counter.loss (Counter.moves n)) (Counter.period n)
+'Counter.outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counter.least {α : Type} {f : Nat → α} {p : Nat} (he : Counter.Exact f p) :
+  Counter.Tail f p ∧ ∀ (d : Nat), 0 < d → Counter.Tail f d → p ≤ d
+'Counter.least' depends on axioms: [propext]
+Counter.exponential :
+  ∃ S,
+    S.Nodup ∧
+      S.length = 33 ∧
+        191 ∈ S ∧
+          (∀ (s : Nat), s ∈ S → 0 < s ∧ s ≤ 191) ∧
+            ∀ (n : Nat),
+              2 ≤ n →
+                have M := 192 * n - 120;
+                have L := M :: S;
+                have p := 192 * n * 2 ^ n;
+                L.Nodup ∧
+                  L.length = 34 ∧
+                    M ∈ L ∧
+                      (∀ (s : Nat), s ∈ L → 0 < s ∧ s ≤ M) ∧
+                        Counter.Rules L (Counter.loss L) ∧
+                          Counter.loss L 0 = true ∧
+                            0 < p ∧
+                              (∀ (i : Nat), Counter.loss L (i + p) = Counter.loss L i) ∧
+                                ∀ (d : Nat),
+                                  (∃ N, ∀ (i : Nat), N ≤ i → Counter.loss L (i + d) = Counter.loss L i) → p ∣ d
+'Counter.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+R16.witness {T : R16.Rule} {p : R16.Bits} {i : Nat} (h : R16.Out T p) (hn : p i = false) : R16.Hit T p i
+'R16.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+R16.solved {T : R16.Rule} (h : R16.Pos T) : R16.Out T (R16.solve T)
+'R16.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+R16.prefix_unique {T : R16.Rule} {p q : R16.Bits} {L : Nat} (ht : R16.Pos T)
+  (a : ∀ (i : Nat), i < L → (p i = true ↔ ¬R16.Hit T p i)) (b : ∀ (i : Nat), i < L → (q i = true ↔ ¬R16.Hit T q i))
+  (i : Nat) : i < L → p i = q i
+'R16.prefix_unique' depends on axioms: [propext, Quot.sound]
+R16.avoids {S : R16.Rule} {g : Nat → Nat} (h : R16.SG S g) {s j i : Nat} (hs : S s) (e : s + j = i) : g j ≠ g i
+'R16.avoids' does not depend on any axioms
+R16.sg_unique {S : R16.Rule} {g h : Nat → Nat} (hs : R16.Pos S) (a : R16.SG S g) (b : R16.SG S h) : g = h
+'R16.sg_unique' depends on axioms: [propext, Quot.sound]
+R16.cut {B r : Nat} (hb : 0 < B) (hr : r < B) (i : Nat) : (B * i + r) / B = i ∧ (B * i + r) % B = r
+'R16.cut' depends on axioms: [propext]
+R16.coverIdx (B n : Nat) : B * (n / B) + n % B = n
+'R16.coverIdx' depends on axioms: [propext]
+R16.separated {B : Nat} {p : Nat → Prop} {g : Nat → Nat} {d N : Nat} (hb : 0 < B)
+  (hg : ∀ (n : Nat), g n = 0 ↔ p (n % B)) (rotate : ∀ (k : Fin B), ↑k ≠ 0 → ∃ r, p ↑r ∧ ¬p ((↑r + ↑k) % B))
+  (rep : R16.Rep g d N) : B ∣ d
+'R16.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+R16.enc_cell {B : Nat} {w : R16.Table} {p : R16.Bits} (hb : 0 < B) (i r : Nat) (hr : r < B) :
+  R16.encode B w p (B * i + r) = w (p i) r
+'R16.enc_cell' depends on axioms: [propext]
+R16.valid {B D H : Nat} {w : R16.Table} {F : List Nat} {T : R16.Rule} (c : R16.Test B D H F w) (ht : R16.Pos T) :
+  R16.Pos (R16.moves B D F T)
+'R16.valid' depends on axioms: [propext, Quot.sound]
+R16.value_bound {B D H : Nat} {w : R16.Table} {F : List Nat} (c : R16.Test B D H F w) (p : R16.Bits) (n : Nat) :
+  R16.encode B w p n ≤ H
+'R16.value_bound' does not depend on any axioms
+R16.certify {B D H : Nat} {w : R16.Table} {F : List Nat} {T : R16.Rule} {p : R16.Bits} (c : R16.Test B D H F w)
+  (ht : R16.Pos T) (hp : R16.Out T p) : R16.SG (R16.moves B D F T) (R16.encode B w p)
+'R16.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+R16.aligned {B : Nat} {w : R16.Table} (hb : 0 < B) (last : ∀ (x y : Bool), w x (B - 1) = w y (B - 1) → x = y)
+  (p : R16.Bits) (q N : Nat) : R16.Rep (R16.encode B w p) (B * q) N ↔ R16.Rep p q (N / B)
+'R16.aligned' depends on axioms: [propext, Quot.sound]
+PureExp.certificate : R16.Test 117 24 10 PureExp.fixed PureExp.block
+'PureExp.certificate' does not depend on any axioms
+PureExp.at_cell (p : R16.Bits) (i r : Nat) (hr : r < 117) : PureExp.code p (117 * i + r) = PureExp.block (p i) r
+'PureExp.at_cell' depends on axioms: [propext]
+PureExp.decode (p : R16.Bits) (i : Nat) :
+  (PureExp.code p (117 * i + 90) = 7 ↔ p i = true) ∧ (PureExp.code p (117 * i + 116) = 8 ↔ p i = true)
+'PureExp.decode' depends on axioms: [propext]
+PureExp.zero (p : R16.Bits) (n : Nat) : PureExp.code p n = 0 ↔ PureExp.profile n
+'PureExp.zero' depends on axioms: [propext, Quot.sound]
+PureExp.pure_profile : PureGame.Pure PureExp.profile 13
+'PureExp.pure_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.profile_dvd {d : Nat} (h : PureGame.Tail PureExp.profile d) : 13 ∣ d
+'PureExp.profile_dvd' depends on axioms: [propext, Quot.sound]
+PureExp.profile_least : PureGame.Least PureExp.profile 13
+'PureExp.profile_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.marker (p : R16.Bits) (n : Nat) : n % 13 = 6 ∧ PureExp.code p n = 9 ↔ n % 117 = 110
+'PureExp.marker' depends on axioms: [propext, Quot.sound]
+PureExp.period (p : R16.Bits) (d N : Nat) : R16.Rep (PureExp.code p) d N ↔ ∃ q, d = 117 * q ∧ R16.Rep p q (N / 117)
+'PureExp.period' depends on axioms: [propext, Quot.sound]
+PureExp.bridge {T : R16.Rule} {p : R16.Bits} (ht : R16.Pos T) (hp : R16.Out T p) :
+  PureGame.IsSG (PureExp.lift T) (PureExp.code p)
+'PureExp.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.general {T : R16.Rule} {p : R16.Bits} (ht : R16.Pos T) (hp : R16.Out T p) :
+  PureGame.Positive (PureExp.lift T) ∧
+    PureGame.IsSG (PureExp.lift T) (PureExp.code p) ∧
+      (∀ (g : Nat → Nat), PureGame.IsSG (PureExp.lift T) g → g = PureExp.code p) ∧
+        (fun n => PureExp.code p n = 0) = PureExp.profile ∧
+          (∀ (n : Nat), PureExp.code p n ≤ 10) ∧
+            PureExp.code p 112 = 10 ∧
+              (∀ (i : Nat), PureExp.code p (117 * i + 90) = 7 ↔ p i = true) ∧
+                ∀ (d N : Nat), R16.Rep (PureExp.code p) d N ↔ ∃ q, d = 117 * q ∧ R16.Rep p q (N / 117)
+'PureExp.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.base_ok :
+  PureExp.common.length = 48 ∧
+    PureExp.common.Nodup ∧ 22323 ∈ PureExp.common ∧ ∀ (t : Nat), t ∈ PureExp.common → 0 < t ∧ t ≤ 22323
+'PureExp.base_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.move_ok {n : Nat} (hn : 2 ≤ n) :
+  (PureExp.steps n).Nodup ∧
+    (PureExp.steps n).length = 49 ∧
+      PureExp.maxMove n ∈ PureExp.steps n ∧ ∀ (s : Nat), s ∈ PureExp.steps n → 0 < s ∧ s ≤ PureExp.maxMove n
+'PureExp.move_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.rule_eq (n : Nat) : PureExp.mem (PureExp.steps n) = PureExp.lift (PureExp.mem (Counter.moves n))
+'PureExp.rule_eq' depends on axioms: [propext, Quot.sound]
+PureExp.source_out {n : Nat} (hn : 2 ≤ n) : R16.Out (PureExp.mem (Counter.moves n)) (PureExp.source n)
+'PureExp.source_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.source_period {n : Nat} (hn : 2 ≤ n) : Counter.Exact (PureExp.source n) (192 * n * 2 ^ n)
+'PureExp.source_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.from_zero {n : Nat} (hn : 2 ≤ n) :
+  PureGame.Pure (PureExp.values n) (PureExp.lengthG n) ∧
+    ∀ (d : Nat), PureGame.Tail (PureExp.values n) d → PureExp.lengthG n ∣ d
+'PureExp.from_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.spectrum {n : Nat} (hn : 2 ≤ n) : R16.Spec (PureExp.values n) (22464 * n * 2 ^ n) 0
+'PureExp.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.rate {n : Nat} (hn : 2 ≤ n) : 2 ^ PureExp.maxMove n ≤ PureExp.lengthG n ^ 22464
+'PureExp.rate' depends on axioms: [propext, Quot.sound]
+PureExp.game {n : Nat} (hn : 2 ≤ n) :
+  PureGame.Positive (PureExp.mem (PureExp.steps n)) ∧
+    PureGame.IsSG (PureExp.mem (PureExp.steps n)) (PureExp.values n) ∧
+      (∀ (g : Nat → Nat), PureGame.IsSG (PureExp.mem (PureExp.steps n)) g → g = PureExp.values n) ∧
+        (fun i => PureExp.values n i = 0) = PureExp.profile ∧
+          (∀ (i : Nat), PureExp.values n i ≤ 10) ∧
+            PureExp.values n 112 = 10 ∧ ∀ (i : Nat), PureExp.values n (117 * i + 90) = 7 ↔ PureExp.source n i = true
+'PureExp.game' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.Compact.certificate : R16.Test 208 15 7 PureExp.Compact.fixed PureExp.Compact.block
+'PureExp.Compact.certificate' does not depend on any axioms
+PureExp.Compact.at_cell (p : R16.Bits) (i r : Nat) (hr : r < 208) :
+  PureExp.Compact.code p (208 * i + r) = PureExp.Compact.block (p i) r
+'PureExp.Compact.at_cell' depends on axioms: [propext]
+PureExp.Compact.decode (p : R16.Bits) (i : Nat) :
+  (PureExp.Compact.code p (208 * i + 177) = 5 ↔ p i = true) ∧ (PureExp.Compact.code p (208 * i + 207) = 5 ↔ p i = true)
+'PureExp.Compact.decode' depends on axioms: [propext]
+PureExp.Compact.zero (p : R16.Bits) (n : Nat) : PureExp.Compact.code p n = 0 ↔ PureExp.profile n
+'PureExp.Compact.zero' depends on axioms: [propext, Quot.sound]
+PureExp.Compact.marker (p : R16.Bits) (n : Nat) :
+  n % 13 = 6 ∧ PureExp.Compact.code p n = 4 ∧ PureExp.Compact.code p (n + 13) = 5 ↔ n % 208 = 175
+'PureExp.Compact.marker' depends on axioms: [propext, Quot.sound]
+PureExp.Compact.period (p : R16.Bits) (d N : Nat) :
+  R16.Rep (PureExp.Compact.code p) d N ↔ ∃ q, d = 208 * q ∧ R16.Rep p q (N / 208)
+'PureExp.Compact.period' depends on axioms: [propext, Quot.sound]
+PureExp.Compact.bridge {T : R16.Rule} {p : R16.Bits} (ht : R16.Pos T) (hp : R16.Out T p) :
+  PureGame.IsSG (PureExp.Compact.lift T) (PureExp.Compact.code p)
+'PureExp.Compact.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.Compact.general {T : R16.Rule} {p : R16.Bits} (ht : R16.Pos T) (hp : R16.Out T p) :
+  PureGame.Positive (PureExp.Compact.lift T) ∧
+    PureGame.IsSG (PureExp.Compact.lift T) (PureExp.Compact.code p) ∧
+      (∀ (g : Nat → Nat), PureGame.IsSG (PureExp.Compact.lift T) g → g = PureExp.Compact.code p) ∧
+        (fun n => PureExp.Compact.code p n = 0) = PureExp.profile ∧
+          (∀ (n : Nat), PureExp.Compact.code p n ≤ 7) ∧
+            PureExp.Compact.code p 205 = 7 ∧
+              (∀ (i : Nat), PureExp.Compact.code p (208 * i + 177) = 5 ↔ p i = true) ∧
+                ∀ (d N : Nat), R16.Rep (PureExp.Compact.code p) d N ↔ ∃ q, d = 208 * q ∧ R16.Rep p q (N / 208)
+'PureExp.Compact.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.Compact.base_ok :
+  PureExp.Compact.common.length = 44 ∧
+    PureExp.Compact.common.Nodup ∧
+      39713 ∈ PureExp.Compact.common ∧ ∀ (t : Nat), t ∈ PureExp.Compact.common → 0 < t ∧ t ≤ 39713
+'PureExp.Compact.base_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.Compact.move_ok {n : Nat} (hn : 2 ≤ n) :
+  (PureExp.Compact.steps n).Nodup ∧
+    (PureExp.Compact.steps n).length = 45 ∧
+      PureExp.Compact.maxMove n ∈ PureExp.Compact.steps n ∧
+        ∀ (s : Nat), s ∈ PureExp.Compact.steps n → 0 < s ∧ s ≤ PureExp.Compact.maxMove n
+'PureExp.Compact.move_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.Compact.rule_eq (n : Nat) :
+  PureExp.mem (PureExp.Compact.steps n) = PureExp.Compact.lift (PureExp.mem (Counter.moves n))
+'PureExp.Compact.rule_eq' depends on axioms: [propext, Quot.sound]
+PureExp.Compact.from_zero {n : Nat} (hn : 2 ≤ n) :
+  PureGame.Pure (PureExp.Compact.values n) (PureExp.Compact.lengthG n) ∧
+    ∀ (d : Nat), PureGame.Tail (PureExp.Compact.values n) d → PureExp.Compact.lengthG n ∣ d
+'PureExp.Compact.from_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.Compact.spectrum {n : Nat} (hn : 2 ≤ n) : R16.Spec (PureExp.Compact.values n) (39936 * n * 2 ^ n) 0
+'PureExp.Compact.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.Compact.rate {n : Nat} (hn : 2 ≤ n) : 2 ^ PureExp.Compact.maxMove n ≤ PureExp.Compact.lengthG n ^ 39936
+'PureExp.Compact.rate' depends on axioms: [propext, Quot.sound]
+PureExp.Compact.game {n : Nat} (hn : 2 ≤ n) :
+  PureGame.Positive (PureExp.mem (PureExp.Compact.steps n)) ∧
+    PureGame.IsSG (PureExp.mem (PureExp.Compact.steps n)) (PureExp.Compact.values n) ∧
+      (∀ (g : Nat → Nat), PureGame.IsSG (PureExp.mem (PureExp.Compact.steps n)) g → g = PureExp.Compact.values n) ∧
+        (fun i => PureExp.Compact.values n i = 0) = PureExp.profile ∧
+          (∀ (i : Nat), PureExp.Compact.values n i ≤ 7) ∧
+            PureExp.Compact.values n 205 = 7 ∧
+              ∀ (i : Nat), PureExp.Compact.values n (208 * i + 177) = 5 ↔ PureExp.source n i = true
+'PureExp.Compact.game' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.Compact.compact :
+  PureExp.Compact.common.Nodup ∧
+    PureExp.Compact.common.length = 44 ∧
+      ∀ (n : Nat),
+        2 ≤ n →
+          have M := 39936 * n - 24975;
+          have S := M :: PureExp.Compact.common;
+          have G := PureExp.Compact.values n;
+          have P := 39936 * n * 2 ^ n;
+          S.Nodup ∧
+            S.length = 45 ∧
+              M ∈ S ∧
+                (∀ (s : Nat), s ∈ S → 0 < s ∧ s ≤ M) ∧
+                  PureGame.IsSG (PureExp.mem S) G ∧
+                    (∀ (g : Nat → Nat), PureGame.IsSG (PureExp.mem S) g → g = G) ∧
+                      (fun i => G i = 0) = PureExp.profile ∧
+                        (∀ (i : Nat), G i ≤ 7) ∧
+                          G 205 = 7 ∧
+                            PureGame.Pure G P ∧
+                              PureGame.Least G P ∧ (∀ (d N : Nat), R16.Rep G d N ↔ 0 < d ∧ P ∣ d) ∧ 2 ^ M ≤ P ^ 39936
+'PureExp.Compact.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.get_step (x j : Nat) (w : List Nat) :
+  PureGame.Rigidity.get (x :: w) (j + 1) = PureGame.Rigidity.get w j
+'PureGame.Rigidity.get_step' does not depend on any axioms
+PureGame.Rigidity.has_step (x y : Nat) (xs : List Nat) :
+  PureGame.Rigidity.has x (y :: xs) = (x == y || PureGame.Rigidity.has x xs)
+'PureGame.Rigidity.has_step' does not depend on any axioms
+PureGame.Rigidity.opts_step (n s : Nat) (w ss : List Nat) :
+  PureGame.Rigidity.opts n w (s :: ss) = PureGame.Rigidity.get w (n - s) :: PureGame.Rigidity.opts n w ss
+'PureGame.Rigidity.opts_step' does not depend on any axioms
+PureGame.Rigidity.seek_step (xs : List Nat) (k v : Nat) :
+  PureGame.Rigidity.seek xs (k + 1) v =
+    if PureGame.Rigidity.has v xs = true then PureGame.Rigidity.seek xs k (v + 1) else v
+'PureGame.Rigidity.seek_step' does not depend on any axioms
+PureGame.Rigidity.every_step (f : Nat → Bool) (k : Nat) :
+  PureGame.Rigidity.every f (k + 1) = (f k && PureGame.Rigidity.every f k)
+'PureGame.Rigidity.every_step' does not depend on any axioms
+PureGame.Rigidity.allMoves_step (f : Nat → Bool) (s : Nat) (ss : List Nat) :
+  PureGame.Rigidity.allMoves f (s :: ss) = (f s && PureGame.Rigidity.allMoves f ss)
+'PureGame.Rigidity.allMoves_step' does not depend on any axioms
+PureGame.Rigidity.visit_step (k n : Nat) (w A : List Nat) :
+  PureGame.Rigidity.visit (k + 1) n w A =
+    have xs := PureGame.Rigidity.opts n w A;
+    have m := PureGame.Rigidity.seek xs 13 0;
+    have u := w ++ [m];
+    !PureGame.Rigidity.has m xs &&
+          (PureGame.Rigidity.criterion (n + 1) u A || PureGame.Rigidity.exception (n + 1) u A) &&
+        PureGame.Rigidity.visit k (n + 1) u ((n + 1) :: A) &&
+      PureGame.Rigidity.visit k (n + 1) u A
+'PureGame.Rigidity.visit_step' does not depend on any axioms
+PureGame.Rigidity.get_append {w : List Nat} (v i : Nat) (h : i < w.length) :
+  PureGame.Rigidity.get (w ++ [v]) i = PureGame.Rigidity.get w i
+'PureGame.Rigidity.get_append' depends on axioms: [propext]
+PureGame.Rigidity.get_last (w : List Nat) (v : Nat) : PureGame.Rigidity.get (w ++ [v]) w.length = v
+'PureGame.Rigidity.get_last' does not depend on any axioms
+PureGame.Rigidity.word_extend {w : List Nat} {g : Nat → Nat} {n v : Nat} (hw : PureGame.Rigidity.Word w g n)
+  (hv : v = g n) : PureGame.Rigidity.Word (w ++ [v]) g (n + 1)
+'PureGame.Rigidity.word_extend' depends on axioms: [propext]
+PureGame.Rigidity.has_opts {n : Nat} {w A : List Nat} {v : Nat} :
+  PureGame.Rigidity.has v (PureGame.Rigidity.opts n w A) = true ↔ ∃ s, s ∈ A ∧ PureGame.Rigidity.get w (n - s) = v
+'PureGame.Rigidity.has_opts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.seek_min {xs : List Nat} {k v y : Nat} (hv : v ≤ y) (hy : PureGame.Rigidity.has y xs = false) :
+  PureGame.Rigidity.seek xs k v ≤ y
+'PureGame.Rigidity.seek_min' does not depend on any axioms
+PureGame.Rigidity.computed_mex {S : Nat → Prop} {g : Nat → Nat} {n : Nat} {w A : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hw : PureGame.Rigidity.Word w g n) (ha : PureGame.Rigidity.Moves A S n)
+  (hm :
+    PureGame.Rigidity.has (PureGame.Rigidity.seek (PureGame.Rigidity.opts n w A) 13 0) (PureGame.Rigidity.opts n w A) =
+      false) :
+  PureGame.Rigidity.seek (PureGame.Rigidity.opts n w A) 13 0 = g n
+'PureGame.Rigidity.computed_mex' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.extract {S : Nat → Prop} {g : Nat → Nat} {d k n : Nat} {w A : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hw : PureGame.Rigidity.Word w g n) (ha : PureGame.Rigidity.Moves A S n) (lo : n < d)
+  (hi : d ≤ n + k) (h : PureGame.Rigidity.visit k n w A = true) :
+  ∃ u B,
+    PureGame.Rigidity.Word u g d ∧
+      PureGame.Rigidity.Moves B S (d - 1) ∧
+        (PureGame.Rigidity.criterion d u B = true ∨ PureGame.Rigidity.exception d u B = true)
+'PureGame.Rigidity.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.every_spec {f : Nat → Bool} {k : Nat} :
+  PureGame.Rigidity.every f k = true ↔ ∀ (i : Nat), i < k → f i = true
+'PureGame.Rigidity.every_spec' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.moves_spec {f : Nat → Bool} {A : List Nat} :
+  PureGame.Rigidity.allMoves f A = true ↔ ∀ (s : Nat), s ∈ A → f s = true
+'PureGame.Rigidity.moves_spec' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.zero_mod {g : Nat → Nat} {d : Nat} (hp : PureGame.Pure (fun i => g i = 0) d) (n : Nat) :
+  g (n % d) = 0 ↔ g n = 0
+'PureGame.Rigidity.zero_mod' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.safe_of_move {S : Nat → Prop} {g : Nat → Nat} {d : Nat} {w : List Nat} {s : Nat}
+  (hg : PureGame.IsSG S g) (hp : PureGame.Pure (fun i => g i = 0) d) (hw : PureGame.Rigidity.Word w g d) (ss : S s) :
+  PureGame.Rigidity.safe d w s = true
+'PureGame.Rigidity.safe_of_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.cyclic_separation {S : Nat → Prop} {g : Nat → Nat} {d : Nat} {w A : List Nat} (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun i => g i = 0) d) (hw : PureGame.Rigidity.Word w g d)
+  (ha : PureGame.Rigidity.Moves A S (d - 1)) (hc : PureGame.Rigidity.criterion d w A = true) (i s : Nat) (ss : S s) :
+  g (i % d) ≠ g ((i + s) % d)
+'PureGame.Rigidity.cyclic_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.cyclic_pure {S : Nat → Prop} {g : Nat → Nat} {d : Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hd : 0 < d) (he : ∀ (i s : Nat), S s → g (i % d) ≠ g ((i + s) % d)) : PureGame.Pure g d
+'PureGame.Rigidity.cyclic_pure' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.small_cases {S : Nat → Prop} {g : Nat → Nat} {d : Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hp : PureGame.Pure (fun i => g i = 0) d) (hd : d ≤ 13)
+  (checked : PureGame.Rigidity.visit 13 0 [] [] = true) :
+  PureGame.Pure g d ∨
+    ∃ w A, PureGame.Rigidity.Word w g d ∧ PureGame.Rigidity.Moves A S (d - 1) ∧ PureGame.Rigidity.exception d w A = true
+'PureGame.Rigidity.small_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.checked : PureGame.Rigidity.visit 13 0 [] [] = true
+'PureGame.Rigidity.checked' does not depend on any axioms
+PureGame.rigidity {S : Nat → Prop} {g : Nat → Nat} {d : Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) d) (hd : d ≤ 12) : PureGame.Pure g d
+'PureGame.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.pure_mod {g : Nat → Nat} {d : Nat} (hp : PureGame.Pure g d) (n : Nat) : g (n % d) = g n
+'PureGame.Rigidity.pure_mod' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.pure_iff {S : Nat → Prop} {g : Nat → Nat} {d : Nat} {w : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hd : 0 < d) (hw : PureGame.Rigidity.Word w g d) :
+  PureGame.Pure g d ↔ ∀ (s : Nat), S s → PureGame.Rigidity.proper d w (s % d) = true
+'PureGame.Rigidity.pure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.exception_cases {w A : List Nat} (he : PureGame.Rigidity.exception 13 w A = true) :
+  w = PureGame.Rigidity.block7 ∧ A ∈ PureGame.Rigidity.choices7 ∨
+    w = PureGame.Rigidity.block4 ∧ A = PureGame.Rigidity.choice4
+'PureGame.Rigidity.exception_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.prefix_of_moves {S : Nat → Prop} {A : List Nat} (ha : PureGame.Rigidity.Moves A S (13 - 1)) :
+  PureGame.Rigidity.Prefix S A
+'PureGame.Rigidity.prefix_of_moves' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.losses_of_word {g : Nat → Nat} {w : List Nat} {j : Nat} (hp : PureGame.Pure (fun n => g n = 0) 13)
+  (hw : PureGame.Rigidity.Word w g 13)
+  (hz : ∀ (i : Fin 13), PureGame.Rigidity.get w ↑i = 0 ↔ ↑i = 0 ∨ ↑i = 1 ∨ ↑i = j) : PureGame.Rigidity.Losses g j
+'PureGame.Rigidity.losses_of_word' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.conflicts {S : Nat → Prop} {g : Nat → Nat} {w : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hp : PureGame.Pure (fun n => g n = 0) 13) (hw : PureGame.Rigidity.Word w g 13)
+  (P : Nat → Prop)
+  (hc : ∀ (r : Fin 13), PureGame.Rigidity.safe 13 w ↑r = true → (PureGame.Rigidity.proper 13 w ↑r = false ↔ P ↑r)) :
+  ¬PureGame.Pure g 13 ↔ ∃ s, S s ∧ P (s % 13)
+'PureGame.Rigidity.conflicts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.conflicts7 {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) 13) (hw : PureGame.Rigidity.Word PureGame.Rigidity.block7 g 13) :
+  ¬PureGame.Pure g 13 ↔ ∃ s, S s ∧ (s % 13 = 4 ∨ s % 13 = 9)
+'PureGame.Rigidity.conflicts7' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.conflicts4 {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) 13) (hw : PureGame.Rigidity.Word PureGame.Rigidity.block4 g 13) :
+  ¬PureGame.Pure g 13 ↔ ∃ s, S s ∧ (s % 13 = 6 ∨ s % 13 = 7)
+'PureGame.Rigidity.conflicts4' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.boundary13_iff {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) 13) :
+  ¬PureGame.Pure g 13 ↔
+    (PureGame.Rigidity.Losses g 7 ∧
+        PureGame.Rigidity.Word PureGame.Rigidity.block7 g 13 ∧
+          (∃ A, A ∈ PureGame.Rigidity.choices7 ∧ PureGame.Rigidity.Prefix S A) ∧ ∃ s, S s ∧ (s % 13 = 4 ∨ s % 13 = 9)) ∨
+      PureGame.Rigidity.Losses g 4 ∧
+        PureGame.Rigidity.Word PureGame.Rigidity.block4 g 13 ∧ PureGame.Rigidity.Prefix S PureGame.Rigidity.choice4
+'PureGame.boundary13_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.boundary13 {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) 13) (hne : ¬PureGame.Pure g 13) :
+  ((∀ (n : Nat), g n = 0 ↔ n % 13 = 0 ∨ n % 13 = 1 ∨ n % 13 = 7) ∧
+      ∃ A, A ∈ PureGame.Rigidity.choices7 ∧ ∀ (s : Nat), s < 13 → (S s ↔ s ∈ A)) ∨
+    (∀ (n : Nat), g n = 0 ↔ n % 13 = 0 ∨ n % 13 = 1 ∨ n % 13 = 4) ∧ ∀ (s : Nat), s < 13 → (S s ↔ s ∈ [11, 8, 6, 5, 2])
+'PureGame.boundary13' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.verify7 (A : List Nat) :
+  A ∈ PureGame.Rigidity.choices7 → PureGame.Rigidity.Verifies A PureGame.Rigidity.block7
+'PureGame.Rigidity.verify7' does not depend on any axioms
+PureGame.Rigidity.verify4 : PureGame.Rigidity.Verifies PureGame.Rigidity.choice4 PureGame.Rigidity.block4
+'PureGame.Rigidity.verify4' does not depend on any axioms
+PureGame.Rigidity.word_of_prefix {S : Nat → Prop} {g : Nat → Nat} {A w : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (ha : PureGame.Rigidity.Prefix S A) (hv : PureGame.Rigidity.Verifies A w) :
+  PureGame.Rigidity.Word w g 13
+'PureGame.Rigidity.word_of_prefix' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.pure_outcome_iff {S : Nat → Prop} {g : Nat → Nat} {w : List Nat} {d : Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hd : 0 < d) (hw : PureGame.Rigidity.Word w g d) :
+  PureGame.Pure (fun n => g n = 0) d ↔ ∀ (s : Nat), S s → PureGame.Rigidity.safe d w (s % d) = true
+'PureGame.Rigidity.pure_outcome_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.avoids_iff {S : Nat → Prop} {g : Nat → Nat} {w F : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hw : PureGame.Rigidity.Word w g 13)
+  (hf : ∀ (i : Fin 13), PureGame.Rigidity.safe 13 w ↑i = true ↔ ¬↑i ∈ F) :
+  PureGame.Pure (fun n => g n = 0) 13 ↔ PureGame.Rigidity.Avoids S F
+'PureGame.Rigidity.avoids_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.classify13 {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g) :
+  PureGame.Pure (fun n => g n = 0) 13 ∧ ¬PureGame.Pure g 13 ↔
+    ((∃ A, A ∈ PureGame.Rigidity.choices7 ∧ PureGame.Rigidity.Prefix S A) ∧
+        PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12] ∧ ∃ s, S s ∧ (s % 13 = 4 ∨ s % 13 = 9)) ∨
+      PureGame.Rigidity.Prefix S PureGame.Rigidity.choice4 ∧ PureGame.Rigidity.Avoids S [0, 1, 3, 4, 9, 10, 12]
+'PureGame.classify13' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.exponential_unbounded {d : Nat} (h : PureExp.Hides d) : PureExp.Unbounded d
+'PureExp.exponential_unbounded' does not depend on any axioms
+PureExp.lower {d : Nat} (h : PureExp.Unbounded d) : 13 ≤ d
+'PureExp.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.upper : PureExp.Hides 13
+'PureExp.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.minimum : PureExp.Hides 13 ∧ ∀ (d : Nat), PureExp.Hides d → 13 ≤ d
+'PureExp.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.joint :
+  (PureExp.Hides 13 ∧ ∀ (d : Nat), PureExp.Hides d → 13 ≤ d) ∧
+    PureGame.Pure PureExp.profile 13 ∧
+      PureGame.Least PureExp.profile 13 ∧
+        PureExp.common.Nodup ∧
+          PureExp.common.length = 48 ∧
+            ∀ (n : Nat),
+              2 ≤ n →
+                have M := 22464 * n - 14064;
+                have S := M :: PureExp.common;
+                have G := PureExp.values n;
+                have P := 22464 * n * 2 ^ n;
+                S.Nodup ∧
+                  S.length = 49 ∧
+                    M ∈ S ∧
+                      (∀ (s : Nat), s ∈ S → 0 < s ∧ s ≤ M) ∧
+                        PureGame.IsSG (PureExp.mem S) G ∧
+                          (∀ (g : Nat → Nat), PureGame.IsSG (PureExp.mem S) g → g = G) ∧
+                            (∀ (i : Nat), G i = 0 ↔ i % 13 = 0 ∨ i % 13 = 1 ∨ i % 13 = 7) ∧
+                              (∀ (i : Nat), G i ≤ 10) ∧
+                                G 112 = 10 ∧
+                                  PureGame.Pure G P ∧
+                                    PureGame.Least G P ∧
+                                      (∀ (d N : Nat), R16.Rep G d N ↔ 0 < d ∧ P ∣ d) ∧ 2 ^ M ≤ P ^ 22464
+'PureExp.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.single_implies {d k H c : Nat} (h : PureExp.OneVariable d k H c) : PureExp.Hides d
+'PureExp.single_implies' does not depend on any axioms
+PureExp.one_fast : PureExp.OneVariable 13 49 10 22464
+'PureExp.one_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.one_small : PureExp.OneVariable 13 45 7 39936
+'PureExp.one_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.threshold :
+  (PureExp.Hides 13 ∧ ∀ (d : Nat), PureExp.Hides d → 13 ≤ d) ∧
+    PureExp.OneVariable 13 45 7 39936 ∧
+      PureExp.OneVariable 13 49 10 22464 ∧
+        (∀ (d k H c : Nat), PureExp.OneVariable d k H c → 13 ≤ d) ∧ ∀ (d : Nat), PureExp.Unbounded d → 13 ≤ d
+'PureExp.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

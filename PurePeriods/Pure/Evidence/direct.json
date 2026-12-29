@@ -1,0 +1,209 @@
+{
+  "status": "PASS",
+  "small": {
+    "prefix_candidates": 4095,
+    "viable_prefixes": 729
+  },
+  "tables": [
+    {
+      "width": 117,
+      "short_comparisons": 4760,
+      "long_comparisons": 468,
+      "AA_coincidences": [
+        [
+          90,
+          7
+        ]
+      ],
+      "missing_in_B": [
+        [
+          90,
+          7
+        ]
+      ]
+    },
+    {
+      "width": 208,
+      "short_comparisons": 5658,
+      "long_comparisons": 832,
+      "AA_coincidences": [
+        [
+          177,
+          5
+        ],
+        [
+          179,
+          6
+        ],
+        [
+          192,
+          5
+        ]
+      ],
+      "missing_in_B": [
+        [
+          177,
+          5
+        ],
+        [
+          192,
+          5
+        ]
+      ]
+    }
+  ],
+  "subset_cases": 128,
+  "examples": [
+    {
+      "width": 117,
+      "n": 2,
+      "cardinality": 49,
+      "max_step": 30864,
+      "period": 179712,
+      "heaps": 210576,
+      "max_sg": 10,
+      "first_sg": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        0,
+        4,
+        1,
+        3,
+        2,
+        4
+      ],
+      "sha256": "037750553af50b858cee4349b9b302d29cfb679057c1e77e42e110c67aa5bd35"
+    },
+    {
+      "width": 117,
+      "n": 3,
+      "cardinality": 49,
+      "max_step": 53328,
+      "period": 539136,
+      "heaps": 592464,
+      "max_sg": 10,
+      "first_sg": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        0,
+        4,
+        1,
+        3,
+        2,
+        4
+      ],
+      "sha256": "6f241ac8e781267505d5eb220ec9124547f40dd4070164d195e62d41b03ed1f3"
+    },
+    {
+      "width": 117,
+      "n": 4,
+      "cardinality": 49,
+      "max_step": 75792,
+      "period": 1437696,
+      "heaps": 1513488,
+      "max_sg": 10,
+      "first_sg": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        0,
+        4,
+        1,
+        3,
+        2,
+        4
+      ],
+      "sha256": "7d87922812a5756ae2d93a7f4efeecaccb9b814ecee83fd10568be36a3919c6a"
+    },
+    {
+      "width": 208,
+      "n": 2,
+      "cardinality": 45,
+      "max_step": 54897,
+      "period": 319488,
+      "heaps": 374385,
+      "max_sg": 7,
+      "first_sg": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        0,
+        4,
+        1,
+        3,
+        2,
+        4
+      ],
+      "sha256": "3d0236bbd02b5ca57fef24dfa393b19fb91b4eeab67aa74ad9bf93329a4a603d"
+    },
+    {
+      "width": 208,
+      "n": 3,
+      "cardinality": 45,
+      "max_step": 94833,
+      "period": 958464,
+      "heaps": 1053297,
+      "max_sg": 7,
+      "first_sg": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        0,
+        4,
+        1,
+        3,
+        2,
+        4
+      ],
+      "sha256": "ca5ec7782716edba3b97fb560544610f6be5b81de38bd38cf78940573eaa66c7"
+    },
+    {
+      "width": 208,
+      "n": 4,
+      "cardinality": 45,
+      "max_step": 134769,
+      "period": 2555904,
+      "heaps": 2690673,
+      "max_sg": 7,
+      "first_sg": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        0,
+        4,
+        1,
+        3,
+        2,
+        4
+      ],
+      "sha256": "3f4f33f4ff20487332c5773e8634c6e2447f2c560db276cd148ce40523af7ee7"
+    }
+  ],
+  "total_family_heaps": 6434883
+}

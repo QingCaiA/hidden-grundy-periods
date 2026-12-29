@@ -1,0 +1,8 @@
+d0cb8a5bf6e28435fc2b46997145de96c68a1cb3  PureGame/RigidityTree.lean
+9866d55d8e869db765b17e073c7c24be369fa694  PureGame/Rigidity.lean
+fe88ce372aeafac9dc5f88fecc7e76651ade1a38  PureGame/Basic.lean
+d92b29f726b66d5953db9571cf8d37a2fe9ae442  Counter/Digits.lean
+a0529ba0dad4f91be56927bcc7fb9b757667e2e3  Counter/Game.lean
+26b85543a32fbc0fa812b3ef3d39dda6ac1d7669  Counter/Layout.lean
+610299b91c8c5564291cf004bd01a750bfd2bd6d  Counter/Rules.lean
+2ccbb16b01dfa145a723ff5ccffa931e5052c131  Counter/Period.lean

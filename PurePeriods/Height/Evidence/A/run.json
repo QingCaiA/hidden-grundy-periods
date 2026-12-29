@@ -1,0 +1,751 @@
+{
+  "external": {
+    "Init.olean": "e619b6b24a1bf6a1b961271e047545ebe2c15a5e642f3c08033cb2f9a7accafd",
+    "Std.olean": "01fc63642199164e1130e6867823dffe0615999951681094917158c263a42c1e",
+    "Lean.olean": "43a7f55f4bec7d36995b192458dcec538d6cdb76dd915b3c39ebce74219dacf2",
+    "Lean/Replay.olean": "6684ade78c4b3446374ba853d754893e3097c6c3b1e66645ee81ee35b93b1761"
+  },
+  "start": "2026-12-29T07:34:18.343250+00:00",
+  "status": "PASS",
+  "commands": [
+    {
+      "name": "version",
+      "cmd": [
+        "lean.exe",
+        "--version"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 104,
+      "seconds": 0.063
+    },
+    {
+      "name": "PureGame.Basic",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Basic.olean",
+        "PureGame/Basic.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.437
+    },
+    {
+      "name": "Counter.Digits",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Digits.olean",
+        "Counter/Digits.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.688
+    },
+    {
+      "name": "Counter.Game",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Game.olean",
+        "Counter/Game.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.437
+    },
+    {
+      "name": "Counter.Layout",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Layout.olean",
+        "Counter/Layout.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 13.766
+    },
+    {
+      "name": "Counter.Rules",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Rules.olean",
+        "Counter/Rules.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.156
+    },
+    {
+      "name": "Counter.Period",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Period.olean",
+        "Counter/Period.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.891
+    },
+    {
+      "name": "Rules",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Rules.olean",
+        "Rules.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.156
+    },
+    {
+      "name": "Template",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Template.olean",
+        "Template.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.391
+    },
+    {
+      "name": "Block",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Block.olean",
+        "Block.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 4.344
+    },
+    {
+      "name": "Family",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Family.olean",
+        "Family.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.625
+    },
+    {
+      "name": "PureGame.RigidityTree",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/RigidityTree.olean",
+        "PureGame/RigidityTree.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 42.296
+    },
+    {
+      "name": "PureGame.Rigidity",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Rigidity.olean",
+        "PureGame/Rigidity.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.594
+    },
+    {
+      "name": "PureGame.Other",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Other.olean",
+        "PureGame/Other.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.906
+    },
+    {
+      "name": "PureGame.Five",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Five.olean",
+        "PureGame/Five.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.407
+    },
+    {
+      "name": "Palette",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Palette.olean",
+        "Palette.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.39
+    },
+    {
+      "name": "Profiles",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Profiles.olean",
+        "Profiles.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.172
+    },
+    {
+      "name": "Height",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Height.olean",
+        "Height.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.25
+    },
+    {
+      "name": "Stretch",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Stretch.olean",
+        "Stretch.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.453
+    },
+    {
+      "name": "Local",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Local.olean",
+        "Local.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.141
+    },
+    {
+      "name": "Thirteen",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Thirteen.olean",
+        "Thirteen.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.125
+    },
+    {
+      "name": "Spectrum",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Spectrum.olean",
+        "Spectrum.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.89
+    },
+    {
+      "name": "Six",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Six.olean",
+        "Six.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.25
+    },
+    {
+      "name": "Growth",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Growth.olean",
+        "Growth.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.281
+    },
+    {
+      "name": "Ports",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Ports.olean",
+        "Ports.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.125
+    },
+    {
+      "name": "Low",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Low.olean",
+        "Low.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 4.36
+    },
+    {
+      "name": "Few",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Few.olean",
+        "Few.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.578
+    },
+    {
+      "name": "Solo",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Solo.olean",
+        "Solo.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 4.406
+    },
+    {
+      "name": "Four",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Four.olean",
+        "Four.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 4.391
+    },
+    {
+      "name": "Instances",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Instances.olean",
+        "Instances.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.39
+    },
+    {
+      "name": "Reflect",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Reflect.olean",
+        "Reflect.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.985
+    },
+    {
+      "name": "Exclusions",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Exclusions.olean",
+        "Exclusions.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.89
+    },
+    {
+      "name": "SevenFour",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "SevenFour.olean",
+        "SevenFour.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.188
+    },
+    {
+      "name": "Sharp",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Sharp.olean",
+        "Sharp.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 12.406
+    },
+    {
+      "name": "SharpFamily",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "SharpFamily.olean",
+        "SharpFamily.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.64
+    },
+    {
+      "name": "Main",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Main.olean",
+        "Main.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.11
+    },
+    {
+      "name": "audit",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "Audit.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 85675,
+      "seconds": 1.937
+    },
+    {
+      "name": "replay",
+      "cmd": [
+        "python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "check_replay.py",
+        "Main",
+        "PureGame.Basic",
+        "Counter.Digits",
+        "Counter.Game",
+        "Counter.Layout",
+        "Counter.Rules",
+        "Counter.Period",
+        "Rules",
+        "Template",
+        "Block",
+        "Family",
+        "PureGame.RigidityTree",
+        "PureGame.Rigidity",
+        "PureGame.Other",
+        "PureGame.Five",
+        "Palette",
+        "Profiles",
+        "Height",
+        "Stretch",
+        "Local",
+        "Thirteen",
+        "Spectrum",
+        "Six",
+        "Growth",
+        "Ports",
+        "Low",
+        "Few",
+        "Solo",
+        "Four",
+        "Instances",
+        "Reflect",
+        "Exclusions",
+        "SevenFour",
+        "Sharp",
+        "SharpFamily",
+        "Main"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 176497,
+      "seconds": 100.531
+    },
+    {
+      "name": "fresh",
+      "cmd": [
+        "leanchecker.exe",
+        "--fresh",
+        "--verbose",
+        "Main"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 28,
+      "seconds": 142.281
+    }
+  ],
+  "inputs": {
+    "PureGame/Basic.lean": "6066971c6bf95cd8dc249ab89a346611f382d0624ee2e77e6c28fd0dd7d7e5ca",
+    "Counter/Digits.lean": "d1b71c4d4bce0a7733be68c98c7b8817420dba237e509af3948b739dbddf3d42",
+    "Counter/Game.lean": "38900aeaabad5b8fc96a8178a82ac4f160172f3100c8190a6e4fc2bc4f581a26",
+    "Counter/Layout.lean": "3492b8c81a35f14be29bf3cff11011523e3a022e68aeae2183cd4ad794782a12",
+    "Counter/Rules.lean": "91a1b5227d4281c2db9f6dd39097ec3abf3d16266ccf81c7d612cd875c7876e4",
+    "Counter/Period.lean": "3db56a4309c2f36c80450f17af7e1bb0856f2a233c110efc1b4b23a76ea1227b",
+    "Rules.lean": "74d923237847947f32750fdebd1b1395bb7fe7f136ef90f219b654fa0f7636e7",
+    "Template.lean": "c60b18341a9c966251e93a5054c34c06d040bc31fc7f83a16f889d9de2f98618",
+    "Block.lean": "4a79acd22c4bea2c12210658a0adc28a7d1693c2ce707e7430964b625aae65a0",
+    "Family.lean": "e944f2f88117f22920f6356d102c8d4ad0fe4e391cdc5df98d1366d58565757d",
+    "PureGame/RigidityTree.lean": "6662761f3aec36a05f7b6c80e62449b7900a163062c16b286955f302694fc936",
+    "PureGame/Rigidity.lean": "81a9eb440dfee35294042924d34e80cea4f460c678b4f10cc1be0a17e8e61bf3",
+    "PureGame/Other.lean": "5c5b1a8ad3b018ab9291418cc79fb0e40c23afee2c89dcd892a7a5e793400e05",
+    "PureGame/Five.lean": "9fab44a54ccf7a1b8a8f4fc4b0dcf739cd06fe4694da85fea2107de8b038ef9e",
+    "Palette.lean": "c48d3c3809fffa72994f364df83870ab5b11beefb76677c4983f626916a570b2",
+    "Profiles.lean": "381986ccbd9d93e2c1d579a2525216ee1ae74adf78a8c26c9d3870d6dab79bd3",
+    "Height.lean": "7f5ab35ca7e9f39d25729ac8850c2a04199a884d1f7cb5e6d168e1f3b64f1e3b",
+    "Stretch.lean": "973545ab6fa90744533dcea75effbbc03c62af886446cb6fb619c3612d4cae9d",
+    "Local.lean": "b74c60323aeedbcdd38a473cdf51fbb1cfc9401eb03d0ce915c8344675a1aacb",
+    "Thirteen.lean": "14dcc4c13456065eaf22a56f89fbcadd1b9e66ca2dcacd7a2836ebe58815dde0",
+    "Spectrum.lean": "bb1e801485bca3ed03e8d9f60a84891275c8e0a6fbfcb4be73b30f600dfdce38",
+    "Six.lean": "c1533221100fe82ed273ae91dfdd964f0fe530f75f9b9cc0594f9c31c3792b4a",
+    "Growth.lean": "3e2489798e50e2f0566024f5b7eab5c81545b7443c52663147b7e87c904bf9f3",
+    "Ports.lean": "dba5bcec65e9dd674cff1571af82469f2818f4acca01758cfbc15c1a0bd4989d",
+    "Low.lean": "2034f5fd008a5c543f93857c356309c701d3ad23de9d551d6ce7802dc6f77e85",
+    "Few.lean": "a032646435b3a5aeca86ef985614c6b3cd6a692d6493f2b4009a241209b39cf0",
+    "Solo.lean": "4ed336282b52b78eaa988ed14de85099c99b4f63047bd5202ebd0503a6681071",
+    "Four.lean": "7310fbdba677b3e037febbde766e3f8c1fe67e70047f21dca32af8d080a46ab0",
+    "Instances.lean": "d03bc2b371cc485d46430172920ae72abce897d187044f70184e717e2385efcc",
+    "Reflect.lean": "a52d814f912ca48fb7f30298bd66e6d3ff0c1d3ce58b5a6447336b0bd5a41204",
+    "Exclusions.lean": "b076ebfebb36adef644a0cdca1ec580628a220ba46a9e02e80a65295c47b2613",
+    "SevenFour.lean": "db501ed18429f58ac0cafb45574d536d19914778c9cb755fc693d35f3d01a6d7",
+    "Sharp.lean": "df803e4e9ae644b598a95be38ee11f8277e41b854c952ae7a03cf866b1dd21b0",
+    "SharpFamily.lean": "baeb03b62569c439f84f7277b4fbe477972bd472c6d62a50643632c5cd57aa85",
+    "Main.lean": "2e585f2c34a1fee110bc5b0aec0b6e8946dc5d285335f2df950a84abf69b269d",
+    "Replay.lean": "3d3fcb1263c3e2daf4c25bf2bc8d765ee5b53d06251266f5fd1b8f96969714c0",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "check_replay.py": "6a852f55b2add853003b7e5a5676fe450c307092bbe98506c322b5873173949a",
+    "verify.py": "3de0706abd308724b68e439acc02a435ff9058dbcdf3d0733be783b13fed427a"
+  },
+  "order": [
+    "PureGame.Basic",
+    "Counter.Digits",
+    "Counter.Game",
+    "Counter.Layout",
+    "Counter.Rules",
+    "Counter.Period",
+    "Rules",
+    "Template",
+    "Block",
+    "Family",
+    "PureGame.RigidityTree",
+    "PureGame.Rigidity",
+    "PureGame.Other",
+    "PureGame.Five",
+    "Palette",
+    "Profiles",
+    "Height",
+    "Stretch",
+    "Local",
+    "Thirteen",
+    "Spectrum",
+    "Six",
+    "Growth",
+    "Ports",
+    "Low",
+    "Few",
+    "Solo",
+    "Four",
+    "Instances",
+    "Reflect",
+    "Exclusions",
+    "SevenFour",
+    "Sharp",
+    "SharpFamily",
+    "Main"
+  ],
+  "python": "3.11.9",
+  "lean_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "checker_sha256": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853",
+  "objects": {
+    "PureGame.Basic": "36a8951ce1514faa995821b53553f129a48d84e5136918506ba04d050080459a",
+    "Counter.Digits": "fdf9ff192587143ed48aa2c4a0f60572bde7532fc90fdeb8874442ad18a717bc",
+    "Counter.Game": "2d2ed023107bfefea4b5f4119b148f4d97150a8217eb758f8a464828952ad82f",
+    "Counter.Layout": "5a37fa3fc4f28cba8108c52baf71ea11f0b23eebaa30d666161a5a97a92dc216",
+    "Counter.Rules": "d50bac00969a54deea85db90d800eddf47c44ec2a4e65cc818b7ed4b8b79c9b8",
+    "Counter.Period": "dfac8d3dc323109bdc15642f418d31fe916e13a61da2e04dce9e64d43ab6265f",
+    "Rules": "9497d21dad425f18f10c34a480e323ccb9ed5114fcf659daf5a758961eb120ed",
+    "Template": "924d01702ae7c9f69dac58c1f6ef924dbd2b71a4053c460291f15ce0f19317a5",
+    "Block": "6fd3de2c50447d45dcdaf1501431bc78fac6b66f5b0c9c63177934e9cc8c9d6d",
+    "Family": "23159eeeadc4aaa0c853d959735a00d77ed6c718f231c557ce4858e8a6c424f6",
+    "PureGame.RigidityTree": "ed723e05177e3f366782152c0f8ed03769c2903684ea776bdd3366259a774509",
+    "PureGame.Rigidity": "5f8938086b89a73f93aa87d1603be702c845c1a80445a36e3cc1855f46a4fa26",
+    "PureGame.Other": "a66a27e95a75f2e051fa861298a30c4f016cff6268b0cd832c61926c5323162d",
+    "PureGame.Five": "929c6c63c4552acce4afd18263b66f7c7947f600a1d480077bb413ab258e69eb",
+    "Palette": "876feaf2d2960fe0c3ab2eecba67fc75682263cd08c036867e4ae9a79976f03a",
+    "Profiles": "c8ac84b8bc6bee43a99b41045a67a972785826cb6b02554ca698ec3f1a1eee17",
+    "Height": "ee5ad192ae3af6c77294f5e5a1af871c89f6c1945bd464af3294e70246feb0e9",
+    "Stretch": "3fdd7bb26b86907df189ca57f195bfbc79d8b35434f5ac8dda0d785ebc698bb3",
+    "Local": "160e7df54fd166597c3f7e2e3e2a66cfbf263db15eff0e5f7cd430042b381468",
+    "Thirteen": "4e3be9f39d2ce115185c72da1e8af5ae1f9946dfe56ace0a24cf590addf1b924",
+    "Spectrum": "4b08bdc61912d782472b162d81343193731673df22ba457a38f6884d48c5ed83",
+    "Six": "430e2b5044732cd2eb350ecb551fecbb4e3f6807b5b082041f0856c3f1cac362",
+    "Growth": "658da928b0566766ed959110f09cd1eb92dfb39d8947798b14aa9e26b3a77e46",
+    "Ports": "bd3be604b12b6973413a14d1bc3c574992134bde402347209e6646527d1a60c2",
+    "Low": "dd7dc09fbd84d2aef7b4a2ae16c4c389be2470afbe9b13d8bbd492705e77a46a",
+    "Few": "f623dcc8cc3ff1d57542d645f8848bea2e5f1a5fee91e37e4ac70f7a880bc3ac",
+    "Solo": "27dbb95f37c9b422c6033822b73e23c39ff9281fb2763c6e71eba4aa56b281c5",
+    "Four": "43949f8924449e2719213a18aa075c9764106ae6e143a760297b296246a2e858",
+    "Instances": "e2af506490ee57c614a9c77901b3b07560bb2bef0b21b8298b5ff602747975a7",
+    "Reflect": "f02be23c818dfbad6d0ae604d57d8ba367cd79a8f95d1dc917656e567f4323ef",
+    "Exclusions": "777db2d789a3f0c1f067c9eb8300684f5d21c7990b7898c660dbee139137051e",
+    "SevenFour": "50f900ddac8988ed232078696613dd76f6654cdbacb99a56cc0e65de61792052",
+    "Sharp": "ee0f9ad41f60cb1c962352bea91c7f6730ea6904834c9fc150014ab3fbe19922",
+    "SharpFamily": "3f89b0f74d0c8552aca5dd8fbb835e651a2b0afce8de8e19b59b6ac5f27e7edc",
+    "Main": "708f751f3d5e58301ecab5b651504fb66b81273dc07450ac6249614e8501d6df"
+  },
+  "public": 262,
+  "private": 18,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "summary": "REPLAY PASS modules=35 entries=1379 unique=1379 copies=0 public=262 private=18 theorem_slots=1141 generated_rec=3 axioms=Classical.choice,Quot.sound,propext",
+  "end": "2026-12-29T07:41:00.912626+00:00"
+}

@@ -1,3 +1,15 @@
+## [Exponentially long Grundy periods starting at heap zero with a fixed outcome sequence](PurePeriods/README.md)
+
+固定胜负序列下从零起的指数级 Grundy 周期，最小胜负周期 13 与最小可达统一值上界 5
+
+Consider families of normal-play one-heap subtraction games with a fixed purely periodic outcome sequence, a fixed move count and a fixed integer c ≥ 1. Require arbitrarily large maximum moves M and a least eventual Grundy period p valid from heap zero with 2^M ≤ p^c. Across such families the minimum outcome period is 13. At period 13 the smallest uniform upper bound on Grundy values achievable by such a family is five. Lean proofs cover both minima. The height-five construction varies two moves and fixes the other 83. The minimum move count at period 13 remains open.
+
+OpenAI Codex generated mathematical arguments, Lean code and documentation. Gemini Helium assisted with literature searches and static review of drafts. This software release includes a technical report. It has not undergone human peer review and makes no claim of priority.
+
+[Report and source](PurePeriods/README.md) · [Previous snapshot](https://github.com/QingCaiA/hidden-grundy-periods/tree/5df2c31fda6caaaf17a025fba1388c12053f125d)
+
+---
+
 # 固定胜负字的指数级 Grundy 周期与最早起点
 
 **Exponential Grundy periods behind a fixed outcome word**
