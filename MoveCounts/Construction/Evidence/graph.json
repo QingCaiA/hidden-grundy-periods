@@ -1,0 +1,5460 @@
+{
+ "nodes": 1129,
+ "edges": 3450,
+ "targets": {
+  "T1.main": {
+   "count": 775,
+   "named": [
+    "BinaryCut.dichotomy",
+    "BinaryCut.transfer",
+    "Counter.Inverse.lower",
+    "Counter.words",
+    "FewCost.budget",
+    "FewCost.full_budget",
+    "FewCost.reverse_prefix",
+    "Ports.bridge",
+    "Ports.shifted_cut",
+    "Twin.Inverse.lower",
+    "Twin.long_ok",
+    "Twin.outcome"
+   ]
+  },
+  "Twin.certify": {
+   "count": 264,
+   "named": [
+    "BinaryCut.dichotomy",
+    "BinaryCut.transfer",
+    "Counter.words",
+    "Ports.bridge",
+    "Ports.shifted_cut",
+    "Twin.long_ok",
+    "Twin.outcome"
+   ]
+  },
+  "Twin.ToFew.family": {
+   "count": 312,
+   "named": [
+    "BinaryCut.dichotomy",
+    "BinaryCut.transfer",
+    "Counter.words",
+    "Ports.bridge",
+    "Ports.shifted_cut",
+    "Twin.long_ok",
+    "Twin.outcome"
+   ]
+  },
+  "Twin.ToSharp.family": {
+   "count": 324,
+   "named": [
+    "BinaryCut.dichotomy",
+    "BinaryCut.transfer",
+    "Counter.words",
+    "Ports.bridge",
+    "Ports.shifted_cut",
+    "Twin.long_ok",
+    "Twin.outcome"
+   ]
+  },
+  "FewCost.old_exact": {
+   "count": 337,
+   "named": [
+    "Counter.Inverse.lower",
+    "FewCost.budget",
+    "FewCost.full_budget",
+    "FewCost.reverse_prefix"
+   ]
+  },
+  "FewCost.new_exact": {
+   "count": 339,
+   "named": [
+    "FewCost.budget",
+    "FewCost.full_budget",
+    "FewCost.reverse_prefix",
+    "Twin.Inverse.lower",
+    "Twin.long_ok"
+   ]
+  },
+  "Rank.four": {
+   "count": 90,
+   "named": [
+    "Rank.stabilize"
+   ]
+  },
+  "Rank.seven": {
+   "count": 87,
+   "named": [
+    "Rank.stabilize"
+   ]
+  }
+ },
+ "dependencies": {
+  "BinaryCut.dichotomy": [
+   "BinaryCut.dichotomy._proof_1_1",
+   "BinaryCut.dichotomy._proof_1_2",
+   "BinaryCut.earlier",
+   "BinaryCut.obstruction",
+   "Ports.shifted_cut",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "BinaryCut.dichotomy._proof_1_1": [],
+  "BinaryCut.dichotomy._proof_1_2": [],
+  "BinaryCut.earlier": [
+   "BinaryCut.earlier._proof_1_1",
+   "BinaryCut.earlier._proof_1_2",
+   "BinaryCut.earlier._proof_1_3",
+   "R16.Rep"
+  ],
+  "BinaryCut.earlier._proof_1_1": [],
+  "BinaryCut.earlier._proof_1_2": [],
+  "BinaryCut.earlier._proof_1_3": [],
+  "BinaryCut.exception": [
+   "BinaryCut.exception._proof_1_1",
+   "BinaryCut.exception._proof_1_2",
+   "BinaryCut.exception._proof_1_3",
+   "BinaryCut.exception._proof_1_4",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "BinaryCut.exception._proof_1_1": [],
+  "BinaryCut.exception._proof_1_2": [],
+  "BinaryCut.exception._proof_1_3": [],
+  "BinaryCut.exception._proof_1_4": [],
+  "BinaryCut.obstruction": [
+   "BinaryCut.obstruction._proof_1_1",
+   "BinaryCut.obstruction._proof_1_10",
+   "BinaryCut.obstruction._proof_1_11",
+   "BinaryCut.obstruction._proof_1_12",
+   "BinaryCut.obstruction._proof_1_13",
+   "BinaryCut.obstruction._proof_1_14",
+   "BinaryCut.obstruction._proof_1_15",
+   "BinaryCut.obstruction._proof_1_2",
+   "BinaryCut.obstruction._proof_1_3",
+   "BinaryCut.obstruction._proof_1_4",
+   "BinaryCut.obstruction._proof_1_5",
+   "BinaryCut.obstruction._proof_1_6",
+   "BinaryCut.obstruction._proof_1_7",
+   "BinaryCut.obstruction._proof_1_8",
+   "BinaryCut.obstruction._proof_1_9",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.Table",
+   "R16.coverIdx",
+   "R16.enc_cell",
+   "R16.encode",
+   "_private.BinaryCut.0.BinaryCut.first",
+   "_private.BinaryCut.0.BinaryCut.overlap"
+  ],
+  "BinaryCut.obstruction._proof_1_1": [],
+  "BinaryCut.obstruction._proof_1_10": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "BinaryCut.obstruction._proof_1_11": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "BinaryCut.obstruction._proof_1_12": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "BinaryCut.obstruction._proof_1_13": [],
+  "BinaryCut.obstruction._proof_1_14": [],
+  "BinaryCut.obstruction._proof_1_15": [],
+  "BinaryCut.obstruction._proof_1_2": [],
+  "BinaryCut.obstruction._proof_1_3": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "BinaryCut.obstruction._proof_1_4": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "BinaryCut.obstruction._proof_1_5": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "BinaryCut.obstruction._proof_1_6": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "BinaryCut.obstruction._proof_1_7": [],
+  "BinaryCut.obstruction._proof_1_8": [],
+  "BinaryCut.obstruction._proof_1_9": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "BinaryCut.transfer": [
+   "BinaryCut.dichotomy",
+   "Ports.shifted_cut",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Counter.Bracket": [],
+  "Counter.Bracket.eq_1": [
+   "Counter.Bracket"
+  ],
+  "Counter.Exact": [
+   "Counter.Tail"
+  ],
+  "Counter.Hit": [],
+  "Counter.Inverse.Hits": [
+   "Counter.Inverse.options"
+  ],
+  "Counter.Inverse.bad": [
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.diff"
+  ],
+  "Counter.Inverse.bitmap": [],
+  "Counter.Inverse.bits_eq": [
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.bits_eq._proof_1_1",
+   "Counter.actual",
+   "Counter.loss",
+   "Counter.moves",
+   "Counter.pattern"
+  ],
+  "Counter.Inverse.bits_eq._proof_1_1": [
+   "Counter.Inverse.bitmap",
+   "Counter.pattern"
+  ],
+  "Counter.Inverse.bits_ok": [
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.bits_eq",
+   "Counter.Inverse.bits_ok._proof_1_1",
+   "Counter.loss",
+   "Counter.moves"
+  ],
+  "Counter.Inverse.bits_ok._proof_1_1": [
+   "Counter.Inverse.bitmap"
+  ],
+  "Counter.Inverse.check": [
+   "Counter.Inverse.check._f"
+  ],
+  "Counter.Inverse.check._f": [
+   "Counter.Inverse.check.match_1",
+   "Counter.Inverse.freshRow",
+   "Counter.Inverse.options",
+   "Counter.Inverse.plan"
+  ],
+  "Counter.Inverse.check._sunfold": [
+   "Counter.Inverse.check",
+   "Counter.Inverse.check.match_1",
+   "Counter.Inverse.freshRow",
+   "Counter.Inverse.freshRow._proof_1",
+   "Counter.Inverse.options",
+   "Counter.Inverse.plan"
+  ],
+  "Counter.Inverse.check._unsafe_rec": [
+   "Counter.Inverse.check._unsafe_rec",
+   "Counter.Inverse.check.match_1",
+   "Counter.Inverse.freshRow",
+   "Counter.Inverse.options",
+   "Counter.Inverse.plan"
+  ],
+  "Counter.Inverse.check.eq_1": [
+   "Counter.Inverse.check"
+  ],
+  "Counter.Inverse.check.eq_2": [
+   "Counter.Inverse.check",
+   "Counter.Inverse.freshRow",
+   "Counter.Inverse.freshRow._proof_1",
+   "Counter.Inverse.options",
+   "Counter.Inverse.plan"
+  ],
+  "Counter.Inverse.check.match_1": [],
+  "Counter.Inverse.demands": [
+   "Counter.Inverse.bad",
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.demands._proof_1_1",
+   "Counter.Inverse.options",
+   "Counter.Inverse.rows"
+  ],
+  "Counter.Inverse.demands._proof_1_1": [
+   "Counter.Inverse.bad",
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.options",
+   "Counter.Inverse.rows"
+  ],
+  "Counter.Inverse.diff": [
+   "Counter.Inverse.diff._f"
+  ],
+  "Counter.Inverse.diff._f": [
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.diff.match_1"
+  ],
+  "Counter.Inverse.diff._sunfold": [
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.diff",
+   "Counter.Inverse.diff.match_1"
+  ],
+  "Counter.Inverse.diff._unsafe_rec": [
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.diff._unsafe_rec",
+   "Counter.Inverse.diff.match_1"
+  ],
+  "Counter.Inverse.diff.eq_1": [
+   "Counter.Inverse.diff"
+  ],
+  "Counter.Inverse.diff.eq_2": [
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.diff"
+  ],
+  "Counter.Inverse.diff.match_1": [],
+  "Counter.Inverse.diff_ok": [
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.diff"
+  ],
+  "Counter.Inverse.forcedRows": [],
+  "Counter.Inverse.freshRow": [
+   "Counter.Inverse.freshRow._proof_1",
+   "Counter.Inverse.options",
+   "Counter.Inverse.rows"
+  ],
+  "Counter.Inverse.freshRow._proof_1": [],
+  "Counter.Inverse.freshRow.eq_1": [
+   "Counter.Inverse.freshRow",
+   "Counter.Inverse.freshRow._proof_1",
+   "Counter.Inverse.options",
+   "Counter.Inverse.rows"
+  ],
+  "Counter.Inverse.lower": [
+   "Counter.Inverse.freshRow",
+   "Counter.Inverse.freshRow._proof_1",
+   "Counter.Inverse.necessary",
+   "Counter.Inverse.options",
+   "Counter.Inverse.rows",
+   "Counter.Inverse.sound",
+   "Counter.Inverse.verified",
+   "Counter.Rules",
+   "Counter.loss",
+   "Counter.moves"
+  ],
+  "Counter.Inverse.minimum": [
+   "Counter.Inverse.lower",
+   "Counter.extra",
+   "Counter.loss",
+   "Counter.move_spec",
+   "Counter.moves",
+   "Counter.plays",
+   "Counter.positive"
+  ],
+  "Counter.Inverse.necessary": [
+   "Counter.Hit",
+   "Counter.Inverse.Hits",
+   "Counter.Inverse.bad",
+   "Counter.Inverse.bitmap",
+   "Counter.Inverse.bits_eq",
+   "Counter.Inverse.bits_ok",
+   "Counter.Inverse.demands",
+   "Counter.Inverse.diff",
+   "Counter.Inverse.diff_ok",
+   "Counter.Inverse.necessary._proof_1_1",
+   "Counter.Inverse.necessary._proof_1_2",
+   "Counter.Inverse.necessary._proof_1_3",
+   "Counter.Inverse.options",
+   "Counter.Inverse.rows",
+   "Counter.Rules",
+   "Counter.loss",
+   "Counter.moves"
+  ],
+  "Counter.Inverse.necessary._proof_1_1": [],
+  "Counter.Inverse.necessary._proof_1_2": [],
+  "Counter.Inverse.necessary._proof_1_3": [],
+  "Counter.Inverse.options": [
+   "Counter.Inverse.options.match_1"
+  ],
+  "Counter.Inverse.options.match_1": [],
+  "Counter.Inverse.pack": [
+   "Counter.Inverse.Hits",
+   "Counter.Inverse.options",
+   "Counter.Inverse.pack._proof_1_1"
+  ],
+  "Counter.Inverse.pack._proof_1_1": [],
+  "Counter.Inverse.plan": [
+   "Counter.Inverse.forcedRows"
+  ],
+  "Counter.Inverse.rows": [
+   "Counter.Inverse.forcedRows"
+  ],
+  "Counter.Inverse.sound": [
+   "Counter.Inverse.Hits",
+   "Counter.Inverse.check",
+   "Counter.Inverse.check.eq_2",
+   "Counter.Inverse.freshRow",
+   "Counter.Inverse.freshRow._proof_1",
+   "Counter.Inverse.options",
+   "Counter.Inverse.pack",
+   "Counter.Inverse.plan",
+   "Counter.Inverse.rows",
+   "Counter.Inverse.sound._proof_1_1",
+   "Counter.Inverse.sound._proof_1_6",
+   "Counter.Inverse.sound._simp_1_5"
+  ],
+  "Counter.Inverse.sound._proof_1_1": [],
+  "Counter.Inverse.sound._proof_1_6": [
+   "Counter.Inverse.plan"
+  ],
+  "Counter.Inverse.sound._simp_1_5": [],
+  "Counter.Inverse.verified": [
+   "Counter.Inverse.check",
+   "Counter.Inverse.verified._proof_1_1"
+  ],
+  "Counter.Inverse.verified._proof_1_1": [
+   "Counter.Inverse.check"
+  ],
+  "Counter.OptionLoss": [
+   "Counter.pattern"
+  ],
+  "Counter.Rules": [
+   "Counter.Hit"
+  ],
+  "Counter.Tail": [],
+  "Counter.actual": [
+   "Counter.loss",
+   "Counter.moves",
+   "Counter.pattern",
+   "Counter.pattern_rules",
+   "Counter.plays",
+   "Counter.positive",
+   "Counter.unique"
+  ],
+  "Counter.alignment": [
+   "Counter.Tail",
+   "Counter.alignment._proof_1_1",
+   "Counter.alignment._proof_1_2",
+   "Counter.anchors",
+   "Counter.at_col",
+   "Counter.bit",
+   "Counter.bitCol",
+   "Counter.carry",
+   "Counter.carryCol",
+   "Counter.echoCol",
+   "Counter.fields",
+   "Counter.live",
+   "Counter.pattern",
+   "Counter.pulse",
+   "Counter.q",
+   "Counter.rest",
+   "Counter.restCol",
+   "Counter.rigid",
+   "Counter.row",
+   "Counter.startCol"
+  ],
+  "Counter.alignment._proof_1_1": [],
+  "Counter.alignment._proof_1_2": [],
+  "Counter.all_options": [
+   "Counter.Bracket",
+   "Counter.Hit",
+   "Counter.OptionLoss",
+   "Counter.all_options._proof_1_1",
+   "Counter.base",
+   "Counter.bit",
+   "Counter.blocked",
+   "Counter.blocked.eq_1",
+   "Counter.carry",
+   "Counter.cin",
+   "Counter.cin.eq_1",
+   "Counter.extra",
+   "Counter.lag",
+   "Counter.longInput",
+   "Counter.long_ok",
+   "Counter.moves",
+   "Counter.old",
+   "Counter.pattern",
+   "Counter.pulse",
+   "Counter.pulse_spec",
+   "Counter.q",
+   "Counter.rest",
+   "Counter.row",
+   "Counter.row.eq_1",
+   "Counter.shortInput",
+   "Counter.short_ok",
+   "Counter.showRow",
+   "Counter.spaced",
+   "Counter.table"
+  ],
+  "Counter.all_options._proof_1_1": [
+   "Counter.q"
+  ],
+  "Counter.anchors": [],
+  "Counter.at_col": [
+   "Counter.at_col._proof_1_1",
+   "Counter.at_col._proof_1_2",
+   "Counter.pattern",
+   "Counter.q",
+   "Counter.row"
+  ],
+  "Counter.at_col._proof_1_1": [],
+  "Counter.at_col._proof_1_2": [],
+  "Counter.base": [],
+  "Counter.base_spec": [
+   "Counter.base",
+   "Counter.base_spec._proof_1_1"
+  ],
+  "Counter.base_spec._proof_1_1": [
+   "Counter.base"
+  ],
+  "Counter.bit": [
+   "Counter.serial"
+  ],
+  "Counter.bit.eq_1": [
+   "Counter.bit",
+   "Counter.serial"
+  ],
+  "Counter.bitCol": [],
+  "Counter.bits": [],
+  "Counter.bits.eq_1": [
+   "Counter.bits"
+  ],
+  "Counter.blocked": [
+   "Counter.base",
+   "Counter.longInput",
+   "Counter.shortInput"
+  ],
+  "Counter.blocked.eq_1": [
+   "Counter.base",
+   "Counter.blocked",
+   "Counter.longInput",
+   "Counter.shortInput"
+  ],
+  "Counter.carry": [
+   "Counter.serial"
+  ],
+  "Counter.carry.eq_1": [
+   "Counter.carry",
+   "Counter.serial"
+  ],
+  "Counter.carryCol": [],
+  "Counter.cin": [
+   "Counter.carry",
+   "Counter.lag",
+   "Counter.pulse"
+  ],
+  "Counter.cin.eq_1": [
+   "Counter.carry",
+   "Counter.cin",
+   "Counter.lag",
+   "Counter.pulse"
+  ],
+  "Counter.distant": [
+   "Counter.live"
+  ],
+  "Counter.distant.eq_1": [
+   "Counter.distant",
+   "Counter.live"
+  ],
+  "Counter.echoCol": [],
+  "Counter.exact_of_rules": [
+   "Counter.Exact",
+   "Counter.Rules",
+   "Counter.Tail",
+   "Counter.exact_of_rules._proof_1_1",
+   "Counter.forced",
+   "Counter.moves",
+   "Counter.pattern",
+   "Counter.pattern_rules",
+   "Counter.period",
+   "Counter.positive",
+   "Counter.pure_period",
+   "Counter.q",
+   "Counter.unique"
+  ],
+  "Counter.exact_of_rules._proof_1_1": [],
+  "Counter.exponential": [
+   "Counter.Hit",
+   "Counter.Rules",
+   "Counter.base",
+   "Counter.base_spec",
+   "Counter.exponential._proof_1_1",
+   "Counter.extra",
+   "Counter.loss",
+   "Counter.move_spec",
+   "Counter.moves",
+   "Counter.outcome",
+   "Counter.plays",
+   "Counter.positive"
+  ],
+  "Counter.exponential._proof_1_1": [
+   "Counter.base",
+   "Counter.moves"
+  ],
+  "Counter.extra": [
+   "Counter.offset",
+   "Counter.q"
+  ],
+  "Counter.far_ok": [
+   "Counter.Bracket",
+   "Counter.anchors",
+   "Counter.bit",
+   "Counter.bitCol",
+   "Counter.carry",
+   "Counter.carryCol",
+   "Counter.distant",
+   "Counter.echoCol",
+   "Counter.fields",
+   "Counter.lag",
+   "Counter.live",
+   "Counter.pulse",
+   "Counter.q",
+   "Counter.readAt",
+   "Counter.rest",
+   "Counter.restCol",
+   "Counter.row",
+   "Counter.startCol"
+  ],
+  "Counter.fields": [
+   "Counter.anchors",
+   "Counter.bit",
+   "Counter.bitCol",
+   "Counter.carry",
+   "Counter.carryCol",
+   "Counter.cin",
+   "Counter.echoCol",
+   "Counter.live",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.q",
+   "Counter.rest",
+   "Counter.restCol",
+   "Counter.row",
+   "Counter.row_spec",
+   "Counter.serial_eq",
+   "Counter.showRow",
+   "Counter.startCol"
+  ],
+  "Counter.forced": [
+   "Counter.Rules",
+   "Counter.Tail",
+   "Counter.alignment",
+   "Counter.anchors",
+   "Counter.at_col",
+   "Counter.bit",
+   "Counter.bitCol",
+   "Counter.bits",
+   "Counter.carry",
+   "Counter.carryCol",
+   "Counter.echoCol",
+   "Counter.fields",
+   "Counter.forced._proof_1_1",
+   "Counter.live",
+   "Counter.marker",
+   "Counter.moves",
+   "Counter.pattern",
+   "Counter.pattern_rules",
+   "Counter.period",
+   "Counter.positive",
+   "Counter.pulse",
+   "Counter.pulse_spec",
+   "Counter.q",
+   "Counter.rest",
+   "Counter.restCol",
+   "Counter.restrictTail",
+   "Counter.row",
+   "Counter.startCol",
+   "Counter.unique",
+   "Counter.val",
+   "Counter.words",
+   "Counter.wrap"
+  ],
+  "Counter.forced._proof_1_1": [
+   "Counter.q"
+  ],
+  "Counter.invCol": [],
+  "Counter.lag": [],
+  "Counter.lag.eq_1": [
+   "Counter.lag"
+  ],
+  "Counter.land": [
+   "Counter.OptionLoss",
+   "Counter.at_col",
+   "Counter.lag",
+   "Counter.land._proof_1_1",
+   "Counter.land._proof_1_2",
+   "Counter.land._proof_1_3",
+   "Counter.pattern",
+   "Counter.q",
+   "Counter.readAt",
+   "Counter.row"
+  ],
+  "Counter.land._proof_1_1": [],
+  "Counter.land._proof_1_2": [],
+  "Counter.land._proof_1_3": [],
+  "Counter.least": [
+   "Counter.Exact",
+   "Counter.Tail"
+  ],
+  "Counter.live": [
+   "Counter.anchors",
+   "Counter.bitCol",
+   "Counter.carryCol",
+   "Counter.echoCol",
+   "Counter.invCol",
+   "Counter.negCol",
+   "Counter.passCol",
+   "Counter.restCol",
+   "Counter.startCol",
+   "Counter.zeroCol"
+  ],
+  "Counter.longInput": [
+   "Counter.bitCol",
+   "Counter.distant",
+   "Counter.echoCol",
+   "Counter.offset",
+   "Counter.q"
+  ],
+  "Counter.longInput.eq_1": [
+   "Counter.bitCol",
+   "Counter.distant",
+   "Counter.echoCol",
+   "Counter.longInput",
+   "Counter.offset",
+   "Counter.q"
+  ],
+  "Counter.long_ok": [
+   "Counter.Bracket",
+   "Counter.OptionLoss",
+   "Counter.anchors",
+   "Counter.bit",
+   "Counter.bitCol",
+   "Counter.carry",
+   "Counter.carryCol",
+   "Counter.distant",
+   "Counter.echoCol",
+   "Counter.extra",
+   "Counter.far_ok",
+   "Counter.fields",
+   "Counter.lag",
+   "Counter.land",
+   "Counter.live",
+   "Counter.longInput",
+   "Counter.long_ok._proof_1_1",
+   "Counter.long_ok._proof_1_4",
+   "Counter.long_ok._proof_1_5",
+   "Counter.offset",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.q",
+   "Counter.readAt",
+   "Counter.readAt.eq_1",
+   "Counter.rest",
+   "Counter.restCol",
+   "Counter.rest_eq",
+   "Counter.row",
+   "Counter.startCol"
+  ],
+  "Counter.long_ok._proof_1_1": [
+   "Counter.offset",
+   "Counter.q"
+  ],
+  "Counter.long_ok._proof_1_4": [],
+  "Counter.long_ok._proof_1_5": [],
+  "Counter.loss": [
+   "Counter.loss._proof_1"
+  ],
+  "Counter.loss._proof_1": [],
+  "Counter.loss._unsafe_rec": [
+   "Counter.loss._unsafe_rec"
+  ],
+  "Counter.loss.eq_1": [
+   "Counter.loss",
+   "Counter.loss.eq_def"
+  ],
+  "Counter.loss.eq_def": [
+   "Counter.loss",
+   "Counter.loss._proof_1"
+  ],
+  "Counter.marker": [
+   "Counter.Tail"
+  ],
+  "Counter.move_spec": [
+   "Counter.base",
+   "Counter.base_spec",
+   "Counter.extra",
+   "Counter.move_spec._proof_1_1",
+   "Counter.move_spec._proof_1_3",
+   "Counter.moves",
+   "Counter.moves.eq_1",
+   "Counter.offset",
+   "Counter.q"
+  ],
+  "Counter.move_spec._proof_1_1": [
+   "Counter.base"
+  ],
+  "Counter.move_spec._proof_1_3": [
+   "Counter.base",
+   "Counter.extra"
+  ],
+  "Counter.moves": [
+   "Counter.base",
+   "Counter.extra"
+  ],
+  "Counter.moves.eq_1": [
+   "Counter.base",
+   "Counter.extra",
+   "Counter.moves"
+  ],
+  "Counter.negCol": [],
+  "Counter.offset": [],
+  "Counter.old": [
+   "Counter.bit",
+   "Counter.lag"
+  ],
+  "Counter.old.eq_1": [
+   "Counter.bit",
+   "Counter.lag",
+   "Counter.old"
+  ],
+  "Counter.outcome": [
+   "Counter.Exact",
+   "Counter.exact_of_rules",
+   "Counter.loss",
+   "Counter.moves",
+   "Counter.period",
+   "Counter.plays",
+   "Counter.positive"
+  ],
+  "Counter.passCol": [],
+  "Counter.pattern": [
+   "Counter.q",
+   "Counter.row"
+  ],
+  "Counter.pattern.eq_1": [
+   "Counter.pattern",
+   "Counter.q",
+   "Counter.row"
+  ],
+  "Counter.pattern_rules": [
+   "Counter.Hit",
+   "Counter.Rules",
+   "Counter.all_options",
+   "Counter.moves",
+   "Counter.pattern",
+   "Counter.pattern.eq_1",
+   "Counter.q",
+   "Counter.row"
+  ],
+  "Counter.period": [
+   "Counter.q"
+  ],
+  "Counter.period.eq_1": [
+   "Counter.period",
+   "Counter.q"
+  ],
+  "Counter.plays": [
+   "Counter.Hit",
+   "Counter.Rules",
+   "Counter.loss",
+   "Counter.loss.eq_1",
+   "Counter.plays._proof_1_2"
+  ],
+  "Counter.plays._proof_1_2": [],
+  "Counter.positive": [
+   "Counter.extra",
+   "Counter.move_spec",
+   "Counter.moves"
+  ],
+  "Counter.prev": [
+   "Counter.anchors",
+   "Counter.carryCol",
+   "Counter.live",
+   "Counter.restCol"
+  ],
+  "Counter.prev_ok": [
+   "Counter.Bracket",
+   "Counter.anchors",
+   "Counter.bit",
+   "Counter.bitCol",
+   "Counter.carry",
+   "Counter.carryCol",
+   "Counter.echoCol",
+   "Counter.fields",
+   "Counter.lag",
+   "Counter.live",
+   "Counter.prev",
+   "Counter.pulse",
+   "Counter.pulse_eq",
+   "Counter.q",
+   "Counter.readAt",
+   "Counter.rest",
+   "Counter.restCol",
+   "Counter.row",
+   "Counter.startCol"
+  ],
+  "Counter.pulse": [],
+  "Counter.pulse.eq_1": [
+   "Counter.pulse"
+  ],
+  "Counter.pulse_eq": [
+   "Counter.lag",
+   "Counter.pulse",
+   "Counter.rest"
+  ],
+  "Counter.pulse_spec": [
+   "Counter.pulse"
+  ],
+  "Counter.pure_period": [
+   "Counter.at_col",
+   "Counter.cin",
+   "Counter.old",
+   "Counter.pattern",
+   "Counter.period",
+   "Counter.period.eq_1",
+   "Counter.pulse",
+   "Counter.q",
+   "Counter.rest",
+   "Counter.row",
+   "Counter.showRow",
+   "Counter.signals_repeat"
+  ],
+  "Counter.q": [],
+  "Counter.readAt": [
+   "Counter.lag",
+   "Counter.row"
+  ],
+  "Counter.readAt.eq_1": [
+   "Counter.lag",
+   "Counter.readAt",
+   "Counter.row"
+  ],
+  "Counter.rest": [
+   "Counter.pulse"
+  ],
+  "Counter.rest.eq_1": [
+   "Counter.pulse",
+   "Counter.rest"
+  ],
+  "Counter.restCol": [],
+  "Counter.rest_eq": [
+   "Counter.lag",
+   "Counter.pulse",
+   "Counter.pulse_spec",
+   "Counter.rest",
+   "Counter.rest_eq._proof_1_1",
+   "Counter.rest_eq._proof_1_3",
+   "Counter.rest_eq._proof_1_4"
+  ],
+  "Counter.rest_eq._proof_1_1": [],
+  "Counter.rest_eq._proof_1_3": [],
+  "Counter.rest_eq._proof_1_4": [],
+  "Counter.restrictTail": [
+   "Counter.Tail",
+   "Counter.restrictTail._proof_1_1"
+  ],
+  "Counter.restrictTail._proof_1_1": [],
+  "Counter.rigid": [
+   "Counter.anchors",
+   "Counter.live",
+   "Counter.q",
+   "Counter.rigid._proof_1_1"
+  ],
+  "Counter.rigid._proof_1_1": [
+   "Counter.anchors",
+   "Counter.live",
+   "Counter.q"
+  ],
+  "Counter.row": [
+   "Counter.cin",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.rest",
+   "Counter.showRow"
+  ],
+  "Counter.row.eq_1": [
+   "Counter.cin",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.rest",
+   "Counter.row",
+   "Counter.showRow"
+  ],
+  "Counter.row_spec": [
+   "Counter.anchors",
+   "Counter.bitCol",
+   "Counter.carryCol",
+   "Counter.echoCol",
+   "Counter.live",
+   "Counter.q",
+   "Counter.restCol",
+   "Counter.row_spec._proof_1_1",
+   "Counter.row_spec._proof_1_2",
+   "Counter.showRow",
+   "Counter.startCol"
+  ],
+  "Counter.row_spec._proof_1_1": [
+   "Counter.live",
+   "Counter.q",
+   "Counter.showRow"
+  ],
+  "Counter.row_spec._proof_1_2": [
+   "Counter.anchors",
+   "Counter.showRow"
+  ],
+  "Counter.serial": [
+   "Counter.pulse",
+   "Counter.serial._proof_1",
+   "Counter.serial._proof_2"
+  ],
+  "Counter.serial._proof_1": [],
+  "Counter.serial._proof_2": [],
+  "Counter.serial._unsafe_rec": [
+   "Counter.pulse",
+   "Counter.serial._unsafe_rec"
+  ],
+  "Counter.serial.eq_1": [
+   "Counter.pulse",
+   "Counter.serial",
+   "Counter.serial.eq_def"
+  ],
+  "Counter.serial.eq_def": [
+   "Counter.pulse",
+   "Counter.serial",
+   "Counter.serial._proof_1",
+   "Counter.serial._proof_2"
+  ],
+  "Counter.serial_eq": [
+   "Counter.bit",
+   "Counter.carry",
+   "Counter.cin",
+   "Counter.lag",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.serial",
+   "Counter.serial.eq_1",
+   "Counter.serial_eq._proof_1_7"
+  ],
+  "Counter.serial_eq._proof_1_7": [],
+  "Counter.shortInput": [
+   "Counter.prev",
+   "Counter.q",
+   "Counter.showRow"
+  ],
+  "Counter.shortInput.eq_1": [
+   "Counter.prev",
+   "Counter.q",
+   "Counter.shortInput",
+   "Counter.showRow"
+  ],
+  "Counter.short_ok": [
+   "Counter.Bracket",
+   "Counter.OptionLoss",
+   "Counter.base",
+   "Counter.base_spec",
+   "Counter.carry",
+   "Counter.cin",
+   "Counter.lag",
+   "Counter.land",
+   "Counter.old",
+   "Counter.prev",
+   "Counter.prev_ok",
+   "Counter.pulse",
+   "Counter.q",
+   "Counter.readAt",
+   "Counter.rest",
+   "Counter.row",
+   "Counter.shortInput",
+   "Counter.short_ok._proof_1_1",
+   "Counter.short_ok._proof_1_2",
+   "Counter.short_ok._proof_1_7",
+   "Counter.short_ok._proof_1_8",
+   "Counter.showRow"
+  ],
+  "Counter.short_ok._proof_1_1": [
+   "Counter.q"
+  ],
+  "Counter.short_ok._proof_1_2": [
+   "Counter.q"
+  ],
+  "Counter.short_ok._proof_1_7": [],
+  "Counter.short_ok._proof_1_8": [],
+  "Counter.showRow": [
+   "Counter.anchors",
+   "Counter.bitCol",
+   "Counter.carryCol",
+   "Counter.echoCol",
+   "Counter.invCol",
+   "Counter.negCol",
+   "Counter.passCol",
+   "Counter.restCol",
+   "Counter.startCol",
+   "Counter.zeroCol"
+  ],
+  "Counter.signals_repeat": [
+   "Counter.bit",
+   "Counter.carry",
+   "Counter.cin",
+   "Counter.lag",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.pulse_spec",
+   "Counter.rest",
+   "Counter.rest.eq_1",
+   "Counter.serial_eq",
+   "Counter.window",
+   "_private.Counter.Digits.0.Counter.carries",
+   "_private.Counter.Digits.0.Counter.frames",
+   "_private.Counter.Digits.0.Counter.inputs"
+  ],
+  "Counter.spaced": [
+   "Counter.pulse",
+   "Counter.pulse_spec",
+   "Counter.rest",
+   "Counter.spaced._proof_1_3"
+  ],
+  "Counter.spaced._proof_1_3": [],
+  "Counter.startCol": [],
+  "Counter.table": [
+   "Counter.blocked",
+   "Counter.q",
+   "Counter.showRow",
+   "Counter.table._proof_1_1"
+  ],
+  "Counter.table._proof_1_1": [
+   "Counter.blocked",
+   "Counter.q",
+   "Counter.showRow"
+  ],
+  "Counter.unique": [
+   "Counter.Hit",
+   "Counter.Rules",
+   "Counter.unique._proof_1_1"
+  ],
+  "Counter.unique._proof_1_1": [],
+  "Counter.val": [
+   "Counter.val._f"
+  ],
+  "Counter.val._f": [
+   "Counter.val.match_1"
+  ],
+  "Counter.val._sunfold": [
+   "Counter.val",
+   "Counter.val.match_1"
+  ],
+  "Counter.val._unsafe_rec": [
+   "Counter.val._unsafe_rec",
+   "Counter.val.match_1"
+  ],
+  "Counter.val.eq_1": [
+   "Counter.val"
+  ],
+  "Counter.val.eq_2": [
+   "Counter.val"
+  ],
+  "Counter.val.match_1": [],
+  "Counter.window": [
+   "Counter.bits",
+   "Counter.val"
+  ],
+  "Counter.window.eq_1": [
+   "Counter.bits",
+   "Counter.val",
+   "Counter.window"
+  ],
+  "Counter.words": [
+   "Counter.bit",
+   "Counter.bits",
+   "Counter.carry",
+   "Counter.cin",
+   "Counter.lag",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.pulse_spec",
+   "Counter.serial_eq",
+   "Counter.val",
+   "Counter.window",
+   "_private.Counter.Digits.0.Counter.frames"
+  ],
+  "Counter.wrap": [
+   "Counter.Tail",
+   "Counter.wrap._proof_1_1",
+   "Counter.wrap._proof_1_2"
+  ],
+  "Counter.wrap._proof_1_1": [],
+  "Counter.wrap._proof_1_2": [],
+  "Counter.zeroCol": [],
+  "FewCost.Dst": [
+   "FewCost.Match",
+   "FewCost.size",
+   "R16.Bits",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.SG"
+  ],
+  "FewCost.ExactPrefix": [
+   "Counter.Rules",
+   "Counter.loss",
+   "R16.Bits"
+  ],
+  "FewCost.FullDst": [
+   "FewCost.size",
+   "Height13.Few.code",
+   "R16.Bits",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.SG"
+  ],
+  "FewCost.FullSrc": [
+   "FewCost.size",
+   "R16.Bits",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rule"
+  ],
+  "FewCost.Match": [
+   "Height13.Few.code",
+   "R16.Bits"
+  ],
+  "FewCost.Src": [
+   "FewCost.size",
+   "R16.Bits",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.solve"
+  ],
+  "FewCost.basis": [],
+  "FewCost.basis.eq_1": [
+   "FewCost.basis"
+  ],
+  "FewCost.behind": [
+   "FewCost.Match",
+   "FewCost.behind._proof_1_1",
+   "FewCost.clear",
+   "Height13.Few.block",
+   "Height13.Few.block.match_1",
+   "Height13.Few.block.match_3",
+   "R16.Bits",
+   "R16.Rule",
+   "R16.SG",
+   "_private.Pullback.0.Height13.Few.block.match_1.eq_3",
+   "_private.Pullback.0.Height13.Few.block.match_1.eq_7",
+   "_private.Pullback.0.Height13.Few.block.match_3.eq_10",
+   "_private.Pullback.0.Height13.Few.block.match_3.eq_12"
+  ],
+  "FewCost.behind._proof_1_1": [],
+  "FewCost.budget": [
+   "FewCost.Dst",
+   "FewCost.Match",
+   "FewCost.Src",
+   "FewCost.forward_prefix",
+   "FewCost.forward_size",
+   "FewCost.pins",
+   "FewCost.project",
+   "FewCost.pull",
+   "FewCost.reverse_size",
+   "FewCost.size",
+   "Height13.Few.block",
+   "Height13.Few.certificate",
+   "Height13.Few.code",
+   "Height13.Few.fixed",
+   "Height13.Few.lift",
+   "Height13.Few.offsets",
+   "Ports.certify",
+   "Ports.valid",
+   "R16.Bits",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.SG",
+   "R16.solve",
+   "R16.solved"
+  ],
+  "FewCost.canonical": [
+   "FewCost.pins",
+   "FewCost.pull",
+   "FewCost.whole",
+   "Height13.Few.block",
+   "Height13.Few.certificate",
+   "Height13.Few.code",
+   "Height13.Few.fixed",
+   "Height13.Few.lift",
+   "Height13.Few.offsets",
+   "Ports.certify",
+   "R16.Bits",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.SG"
+  ],
+  "FewCost.clear": [
+   "FewCost.Match",
+   "FewCost.clear._proof_1_1",
+   "FewCost.matched",
+   "Height13.Few.block",
+   "R16.Bits",
+   "R16.Rule",
+   "R16.SG",
+   "R16.avoids"
+  ],
+  "FewCost.clear._proof_1_1": [],
+  "FewCost.cost_filter": [
+   "FewCost.cost_filter._proof_1_1",
+   "FewCost.selected"
+  ],
+  "FewCost.cost_filter._proof_1_1": [
+   "FewCost.selected"
+  ],
+  "FewCost.cost_transfer": [
+   "Counter.Hit",
+   "Counter.Rules",
+   "Counter.loss",
+   "Counter.plays",
+   "FewCost.Dst",
+   "FewCost.ExactPrefix",
+   "FewCost.FullDst",
+   "FewCost.FullSrc",
+   "FewCost.Match",
+   "FewCost.Src",
+   "FewCost.budget",
+   "FewCost.cost_transfer._proof_1_1",
+   "FewCost.cost_transfer._proof_1_2",
+   "FewCost.cost_transfer._proof_1_3",
+   "FewCost.cost_transfer._proof_1_4",
+   "FewCost.cost_transfer._proof_1_5",
+   "FewCost.cost_transfer._proof_1_6",
+   "FewCost.cost_transfer._proof_1_7",
+   "FewCost.from_rules",
+   "FewCost.full_budget",
+   "FewCost.size",
+   "FewCost.to_rules",
+   "Height13.Few.code",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.SG",
+   "R16.solve",
+   "R16.solved"
+  ],
+  "FewCost.cost_transfer._proof_1_1": [],
+  "FewCost.cost_transfer._proof_1_2": [],
+  "FewCost.cost_transfer._proof_1_3": [],
+  "FewCost.cost_transfer._proof_1_4": [],
+  "FewCost.cost_transfer._proof_1_5": [],
+  "FewCost.cost_transfer._proof_1_6": [],
+  "FewCost.cost_transfer._proof_1_7": [],
+  "FewCost.extracted": [
+   "FewCost.extracted._proof_1_5",
+   "FewCost.extracted._proof_1_6",
+   "FewCost.extracted._proof_1_7",
+   "FewCost.extracted._proof_1_8",
+   "FewCost.extracted._simp_1_2",
+   "FewCost.extracted._simp_1_3",
+   "FewCost.getList",
+   "FewCost.pull",
+   "FewCost.selected",
+   "R16.Rule"
+  ],
+  "FewCost.extracted._proof_1_5": [],
+  "FewCost.extracted._proof_1_6": [],
+  "FewCost.extracted._proof_1_7": [],
+  "FewCost.extracted._proof_1_8": [],
+  "FewCost.extracted._simp_1_2": [],
+  "FewCost.extracted._simp_1_3": [],
+  "FewCost.forward_prefix": [
+   "FewCost.Match",
+   "FewCost.forward_prefix._proof_1_1",
+   "FewCost.forward_prefix._proof_1_2",
+   "Height13.Few.block",
+   "Height13.Few.code",
+   "R16.Bits",
+   "R16.encode"
+  ],
+  "FewCost.forward_prefix._proof_1_1": [
+   "Height13.Few.block"
+  ],
+  "FewCost.forward_prefix._proof_1_2": [],
+  "FewCost.forward_size": [
+   "FewCost.forward_size._proof_1_1",
+   "FewCost.forward_size._proof_1_10",
+   "FewCost.forward_size._proof_1_11",
+   "FewCost.forward_size._simp_1_5",
+   "FewCost.forward_size._simp_1_6",
+   "FewCost.forward_size._simp_1_7",
+   "FewCost.forward_size._simp_1_8",
+   "FewCost.forward_size._simp_1_9",
+   "FewCost.size",
+   "Height13.Few.fixed",
+   "Height13.Few.lift",
+   "Height13.Few.offsets",
+   "R16.Rule"
+  ],
+  "FewCost.forward_size._proof_1_1": [],
+  "FewCost.forward_size._proof_1_10": [
+   "Height13.Few.fixed"
+  ],
+  "FewCost.forward_size._proof_1_11": [],
+  "FewCost.forward_size._simp_1_5": [],
+  "FewCost.forward_size._simp_1_6": [],
+  "FewCost.forward_size._simp_1_7": [],
+  "FewCost.forward_size._simp_1_8": [],
+  "FewCost.forward_size._simp_1_9": [],
+  "FewCost.from_rules": [
+   "Counter.Hit",
+   "Counter.Rules",
+   "FewCost.from_rules._proof_1_1",
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Out"
+  ],
+  "FewCost.from_rules._proof_1_1": [],
+  "FewCost.front_forces": [
+   "FewCost.front_forces._proof_1_1",
+   "FewCost.front_forces._proof_1_2",
+   "FewCost.front_forces._proof_1_3",
+   "FewCost.front_forces._proof_1_4",
+   "FewCost.wanted",
+   "Height13.Few.block",
+   "R16.Reach",
+   "R16.Rule",
+   "R16.SG",
+   "R16.avoids"
+  ],
+  "FewCost.front_forces._proof_1_1": [],
+  "FewCost.front_forces._proof_1_2": [
+   "Height13.Few.block"
+  ],
+  "FewCost.front_forces._proof_1_3": [
+   "Height13.Few.block"
+  ],
+  "FewCost.front_forces._proof_1_4": [
+   "Height13.Few.block"
+  ],
+  "FewCost.full_budget": [
+   "FewCost.FullDst",
+   "FewCost.FullSrc",
+   "FewCost.canonical",
+   "FewCost.forward_size",
+   "FewCost.pull",
+   "FewCost.reverse_size",
+   "FewCost.size",
+   "Height13.Few.block",
+   "Height13.Few.certificate",
+   "Height13.Few.code",
+   "Height13.Few.fixed",
+   "Height13.Few.lift",
+   "Height13.Few.offsets",
+   "Ports.certify",
+   "Ports.valid",
+   "R16.Bits",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.SG"
+  ],
+  "FewCost.getList": [
+   "FewCost.selected"
+  ],
+  "FewCost.getList.eq_1": [
+   "FewCost.getList",
+   "FewCost.selected"
+  ],
+  "FewCost.instDecidableWanted": [
+   "FewCost.instDecidableWanted._proof_1",
+   "FewCost.wanted",
+   "Height13.Few.block"
+  ],
+  "FewCost.instDecidableWanted._proof_1": [],
+  "FewCost.matched": [
+   "FewCost.Match",
+   "Height13.Few.block",
+   "Height13.Few.code",
+   "R16.Bits",
+   "R16.enc_cell"
+  ],
+  "FewCost.new_bound": [
+   "Counter.Rules",
+   "Counter.loss",
+   "FewCost.ExactPrefix",
+   "R16.Bits",
+   "Twin.Inverse.lower",
+   "Twin.Inverse.max_lower",
+   "Twin.moves"
+  ],
+  "FewCost.new_exact": [
+   "Counter.loss",
+   "FewCost.Dst",
+   "FewCost.FullDst",
+   "FewCost.cost_transfer",
+   "FewCost.new_bound",
+   "FewCost.new_exact._proof_1_1",
+   "FewCost.new_exact._proof_1_2",
+   "Twin.extra",
+   "Twin.move_spec",
+   "Twin.moves"
+  ],
+  "FewCost.new_exact._proof_1_1": [
+   "Twin.moves"
+  ],
+  "FewCost.new_exact._proof_1_2": [
+   "Twin.moves"
+  ],
+  "FewCost.old_bound": [
+   "Counter.Inverse.Hits",
+   "Counter.Inverse.lower",
+   "Counter.Inverse.necessary",
+   "Counter.Inverse.options",
+   "Counter.Rules",
+   "Counter.loss",
+   "Counter.moves",
+   "FewCost.ExactPrefix",
+   "FewCost.old_bound._proof_1_1",
+   "FewCost.old_bound._proof_1_2",
+   "R16.Bits"
+  ],
+  "FewCost.old_bound._proof_1_1": [
+   "Counter.Inverse.rows"
+  ],
+  "FewCost.old_bound._proof_1_2": [
+   "Counter.Inverse.options"
+  ],
+  "FewCost.old_exact": [
+   "Counter.extra",
+   "Counter.loss",
+   "Counter.move_spec",
+   "Counter.moves",
+   "FewCost.Dst",
+   "FewCost.FullDst",
+   "FewCost.cost_transfer",
+   "FewCost.old_bound",
+   "FewCost.old_exact._proof_1_1",
+   "FewCost.old_exact._proof_1_2"
+  ],
+  "FewCost.old_exact._proof_1_1": [
+   "Counter.moves"
+  ],
+  "FewCost.old_exact._proof_1_2": [
+   "Counter.moves"
+  ],
+  "FewCost.pins": [
+   "FewCost.Match",
+   "FewCost.basis",
+   "FewCost.matched",
+   "FewCost.pins._proof_1_1",
+   "FewCost.pins._proof_1_2",
+   "FewCost.pull",
+   "FewCost.required",
+   "Height13.Few.block",
+   "Height13.Few.fixed",
+   "R16.Bits",
+   "R16.Rule",
+   "R16.SG"
+  ],
+  "FewCost.pins._proof_1_1": [],
+  "FewCost.pins._proof_1_2": [
+   "FewCost.basis",
+   "Height13.Few.fixed"
+  ],
+  "FewCost.project": [
+   "FewCost.Match",
+   "FewCost.pull",
+   "FewCost.reverse_prefix",
+   "R16.Bits",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.SG",
+   "R16.prefix_unique",
+   "R16.solve",
+   "R16.solved"
+  ],
+  "FewCost.pull": [
+   "R16.Rule"
+  ],
+  "FewCost.required": [
+   "FewCost.basis",
+   "FewCost.front_forces",
+   "FewCost.required._proof_1_10",
+   "FewCost.required._proof_1_11",
+   "FewCost.required._proof_1_12",
+   "FewCost.required._proof_1_13",
+   "FewCost.required._proof_1_14",
+   "FewCost.required._proof_1_15",
+   "FewCost.required._proof_1_16",
+   "FewCost.required._proof_1_17",
+   "FewCost.required._proof_1_18",
+   "FewCost.required._proof_1_19",
+   "FewCost.required._proof_1_20",
+   "FewCost.required._proof_1_21",
+   "FewCost.required._proof_1_22",
+   "FewCost.required._proof_1_23",
+   "FewCost.required._proof_1_4",
+   "FewCost.required._proof_1_5",
+   "FewCost.required._proof_1_6",
+   "FewCost.required._proof_1_7",
+   "FewCost.required._proof_1_8",
+   "FewCost.required._proof_1_9",
+   "FewCost.required._simp_1_2",
+   "FewCost.required._simp_1_3",
+   "FewCost.wanted",
+   "Height13.Few.block",
+   "R16.Rule",
+   "R16.SG"
+  ],
+  "FewCost.required._proof_1_10": [
+   "Height13.Few.block"
+  ],
+  "FewCost.required._proof_1_11": [
+   "FewCost.instDecidableWanted",
+   "FewCost.wanted"
+  ],
+  "FewCost.required._proof_1_12": [
+   "Height13.Few.block"
+  ],
+  "FewCost.required._proof_1_13": [
+   "FewCost.instDecidableWanted",
+   "FewCost.wanted"
+  ],
+  "FewCost.required._proof_1_14": [
+   "Height13.Few.block"
+  ],
+  "FewCost.required._proof_1_15": [
+   "FewCost.instDecidableWanted",
+   "FewCost.wanted"
+  ],
+  "FewCost.required._proof_1_16": [
+   "Height13.Few.block"
+  ],
+  "FewCost.required._proof_1_17": [
+   "FewCost.instDecidableWanted",
+   "FewCost.wanted"
+  ],
+  "FewCost.required._proof_1_18": [
+   "Height13.Few.block"
+  ],
+  "FewCost.required._proof_1_19": [
+   "FewCost.instDecidableWanted",
+   "FewCost.wanted"
+  ],
+  "FewCost.required._proof_1_20": [
+   "Height13.Few.block"
+  ],
+  "FewCost.required._proof_1_21": [
+   "FewCost.instDecidableWanted",
+   "FewCost.wanted"
+  ],
+  "FewCost.required._proof_1_22": [
+   "Height13.Few.block"
+  ],
+  "FewCost.required._proof_1_23": [
+   "FewCost.instDecidableWanted",
+   "FewCost.wanted"
+  ],
+  "FewCost.required._proof_1_4": [
+   "Height13.Few.block"
+  ],
+  "FewCost.required._proof_1_5": [
+   "FewCost.instDecidableWanted",
+   "FewCost.wanted"
+  ],
+  "FewCost.required._proof_1_6": [
+   "Height13.Few.block"
+  ],
+  "FewCost.required._proof_1_7": [
+   "FewCost.instDecidableWanted",
+   "FewCost.wanted"
+  ],
+  "FewCost.required._proof_1_8": [
+   "Height13.Few.block"
+  ],
+  "FewCost.required._proof_1_9": [
+   "FewCost.instDecidableWanted",
+   "FewCost.wanted"
+  ],
+  "FewCost.required._simp_1_2": [],
+  "FewCost.required._simp_1_3": [],
+  "FewCost.reverse_prefix": [
+   "FewCost.Match",
+   "FewCost.behind",
+   "FewCost.clear",
+   "FewCost.matched",
+   "FewCost.pull",
+   "FewCost.reverse_prefix._proof_1_1",
+   "FewCost.reverse_prefix._proof_1_10",
+   "FewCost.reverse_prefix._proof_1_11",
+   "FewCost.reverse_prefix._proof_1_12",
+   "FewCost.reverse_prefix._proof_1_13",
+   "FewCost.reverse_prefix._proof_1_14",
+   "FewCost.reverse_prefix._proof_1_15",
+   "FewCost.reverse_prefix._proof_1_16",
+   "FewCost.reverse_prefix._proof_1_17",
+   "FewCost.reverse_prefix._proof_1_18",
+   "FewCost.reverse_prefix._proof_1_19",
+   "FewCost.reverse_prefix._proof_1_2",
+   "FewCost.reverse_prefix._proof_1_20",
+   "FewCost.reverse_prefix._proof_1_6",
+   "FewCost.reverse_prefix._proof_1_7",
+   "FewCost.reverse_prefix._proof_1_8",
+   "FewCost.reverse_prefix._proof_1_9",
+   "Height13.Few.block",
+   "Height13.Few.block.match_1",
+   "Height13.Few.block.match_3",
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Pos",
+   "R16.Reach",
+   "R16.Rule",
+   "R16.SG",
+   "R16.coverIdx",
+   "_private.Pullback.0.Height13.Few.block.match_1.eq_3",
+   "_private.Pullback.0.Height13.Few.block.match_1.eq_7",
+   "_private.Pullback.0.Height13.Few.block.match_3.eq_11",
+   "_private.Pullback.0.Height13.Few.block.match_3.eq_12"
+  ],
+  "FewCost.reverse_prefix._proof_1_1": [],
+  "FewCost.reverse_prefix._proof_1_10": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_11": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_12": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_13": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_14": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_15": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_16": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_17": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_18": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_19": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_2": [],
+  "FewCost.reverse_prefix._proof_1_20": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_prefix._proof_1_6": [],
+  "FewCost.reverse_prefix._proof_1_7": [],
+  "FewCost.reverse_prefix._proof_1_8": [
+   "Height13.Few.block"
+  ],
+  "FewCost.reverse_prefix._proof_1_9": [
+   "Height13.Few.block",
+   "R16.Bits"
+  ],
+  "FewCost.reverse_size": [
+   "FewCost.Match",
+   "FewCost.cost_filter",
+   "FewCost.extracted",
+   "FewCost.getList",
+   "FewCost.pins",
+   "FewCost.pull",
+   "FewCost.reverse_size._proof_1_1",
+   "FewCost.reverse_size._proof_1_2",
+   "FewCost.reverse_size._proof_1_4",
+   "FewCost.reverse_size._proof_1_5",
+   "FewCost.selected",
+   "FewCost.size",
+   "Height13.Few.fixed",
+   "R16.Bits",
+   "R16.Rule",
+   "R16.SG"
+  ],
+  "FewCost.reverse_size._proof_1_1": [
+   "FewCost.selected",
+   "Height13.Few.fixed"
+  ],
+  "FewCost.reverse_size._proof_1_2": [
+   "FewCost.selected"
+  ],
+  "FewCost.reverse_size._proof_1_4": [
+   "FewCost.selected"
+  ],
+  "FewCost.reverse_size._proof_1_5": [
+   "FewCost.selected"
+  ],
+  "FewCost.selected": [],
+  "FewCost.selected.eq_1": [
+   "FewCost.selected"
+  ],
+  "FewCost.size": [
+   "R16.Rule"
+  ],
+  "FewCost.to_rules": [
+   "Counter.Hit",
+   "Counter.Rules",
+   "FewCost.to_rules._proof_1_1",
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Out",
+   "R16.Rule"
+  ],
+  "FewCost.to_rules._proof_1_1": [],
+  "FewCost.wanted": [
+   "Height13.Few.block"
+  ],
+  "FewCost.whole": [
+   "FewCost.pull",
+   "FewCost.reverse_prefix",
+   "FewCost.whole._proof_1_1",
+   "Height13.Few.code",
+   "R16.Bits",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.SG"
+  ],
+  "FewCost.whole._proof_1_1": [],
+  "Height13.Feasible": [
+   "PureExp.mem",
+   "PureGame.IsSG",
+   "PureGame.Least",
+   "PureGame.Pure"
+  ],
+  "Height13.Few.block": [
+   "Height13.Few.block.match_1",
+   "Height13.Few.block.match_3"
+  ],
+  "Height13.Few.block.eq_1": [
+   "Height13.Few.block",
+   "Height13.Few.block.match_1",
+   "Height13.Few.block.match_3"
+  ],
+  "Height13.Few.block.match_1": [],
+  "Height13.Few.block.match_3": [],
+  "Height13.Few.certificate": [
+   "Height13.Few.block",
+   "Height13.Few.certificate._proof_1_1",
+   "Height13.Few.certificate._proof_1_2",
+   "Height13.Few.certificate._proof_1_3",
+   "Height13.Few.certificate._proof_1_4",
+   "Height13.Few.certificate._proof_1_5",
+   "Height13.Few.certificate._proof_1_6",
+   "Height13.Few.fixed",
+   "Height13.Few.offsets",
+   "Ports.Test",
+   "Ports.Test.mk"
+  ],
+  "Height13.Few.certificate._proof_1_1": [
+   "Height13.Few.offsets"
+  ],
+  "Height13.Few.certificate._proof_1_2": [
+   "Height13.Few.fixed"
+  ],
+  "Height13.Few.certificate._proof_1_3": [
+   "Height13.Few.block"
+  ],
+  "Height13.Few.certificate._proof_1_4": [
+   "Height13.Few.block",
+   "Height13.Few.fixed"
+  ],
+  "Height13.Few.certificate._proof_1_5": [
+   "Height13.Few.block",
+   "Height13.Few.offsets"
+  ],
+  "Height13.Few.certificate._proof_1_6": [
+   "Height13.Few.block",
+   "Height13.Few.fixed",
+   "Height13.Few.offsets"
+  ],
+  "Height13.Few.code": [
+   "Height13.Few.block",
+   "R16.Bits",
+   "R16.encode"
+  ],
+  "Height13.Few.decode": [
+   "Height13.Few.block",
+   "Height13.Few.code",
+   "Height13.Few.decode._proof_1_1",
+   "Height13.Few.decode._proof_1_2",
+   "R16.Bits",
+   "R16.enc_cell",
+   "R16.encode"
+  ],
+  "Height13.Few.decode._proof_1_1": [
+   "Height13.Few.block"
+  ],
+  "Height13.Few.decode._proof_1_2": [
+   "Height13.Few.block"
+  ],
+  "Height13.Few.fixed": [],
+  "Height13.Few.general": [
+   "Height13.Few.block",
+   "Height13.Few.certificate",
+   "Height13.Few.code",
+   "Height13.Few.decode",
+   "Height13.Few.fixed",
+   "Height13.Few.general._proof_1_1",
+   "Height13.Few.general._proof_1_2",
+   "Height13.Few.lift",
+   "Height13.Few.offsets",
+   "Height13.Few.period",
+   "Height13.Few.zero",
+   "Ports.bridge",
+   "Ports.moves",
+   "Ports.valid",
+   "Ports.value_bound",
+   "PureExp.profile",
+   "PureGame.IsSG",
+   "PureGame.Positive",
+   "PureGame.unique",
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rep",
+   "R16.Rule",
+   "R16.encode"
+  ],
+  "Height13.Few.general._proof_1_1": [],
+  "Height13.Few.general._proof_1_2": [
+   "Height13.Few.block"
+  ],
+  "Height13.Few.lift": [
+   "Height13.Few.fixed",
+   "Height13.Few.offsets",
+   "Ports.moves",
+   "R16.Rule"
+  ],
+  "Height13.Few.lift.eq_1": [
+   "Height13.Few.fixed",
+   "Height13.Few.lift",
+   "Height13.Few.offsets",
+   "Ports.moves",
+   "R16.Rule"
+  ],
+  "Height13.Few.offsets": [],
+  "Height13.Few.offsets.eq_1": [
+   "Height13.Few.offsets"
+  ],
+  "Height13.Few.period": [
+   "Height13.Few.block",
+   "Height13.Few.code",
+   "Height13.Few.period._proof_1_1",
+   "Height13.Few.period._proof_1_2",
+   "Height13.Few.period._proof_1_3",
+   "Height13.Few.zero",
+   "Ports.shifted_cut",
+   "Ports.sync",
+   "PureExp.profile",
+   "PureExp.profile_dvd",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.encode"
+  ],
+  "Height13.Few.period._proof_1_1": [
+   "Height13.Few.block"
+  ],
+  "Height13.Few.period._proof_1_2": [
+   "Height13.Few.block"
+  ],
+  "Height13.Few.period._proof_1_3": [
+   "Height13.Few.block"
+  ],
+  "Height13.Few.zero": [
+   "Height13.Few.block",
+   "Height13.Few.code",
+   "Height13.Few.zero._proof_1_1",
+   "Height13.Few.zero._proof_1_2",
+   "Height13.Few.zero._proof_1_3",
+   "PureExp.profile",
+   "R16.Bits"
+  ],
+  "Height13.Few.zero._proof_1_1": [
+   "Height13.Few.block",
+   "PureExp.instDecidableProfile",
+   "PureExp.profile"
+  ],
+  "Height13.Few.zero._proof_1_2": [],
+  "Height13.Few.zero._proof_1_3": [],
+  "Height13.Four.block": [
+   "Height13.Four.block.match_1",
+   "Height13.Four.block.match_3",
+   "Height13.Four.block.match_5"
+  ],
+  "Height13.Four.block.match_1": [],
+  "Height13.Four.block.match_3": [],
+  "Height13.Four.block.match_5": [],
+  "Height13.Four.certificate": [
+   "Height13.Four.block",
+   "Height13.Four.certificate._proof_1_1",
+   "Height13.Four.certificate._proof_1_2",
+   "Height13.Four.certificate._proof_1_3",
+   "Height13.Four.certificate._proof_1_4",
+   "Height13.Four.certificate._proof_1_5",
+   "Height13.Four.certificate._proof_1_6",
+   "Height13.Four.fixed",
+   "Height13.Four.offsets",
+   "Ports.Test",
+   "Ports.Test.mk"
+  ],
+  "Height13.Four.certificate._proof_1_1": [
+   "Height13.Four.offsets"
+  ],
+  "Height13.Four.certificate._proof_1_2": [
+   "Height13.Four.fixed"
+  ],
+  "Height13.Four.certificate._proof_1_3": [
+   "Height13.Four.block"
+  ],
+  "Height13.Four.certificate._proof_1_4": [
+   "Height13.Four.block",
+   "Height13.Four.fixed"
+  ],
+  "Height13.Four.certificate._proof_1_5": [
+   "Height13.Four.block",
+   "Height13.Four.offsets"
+  ],
+  "Height13.Four.certificate._proof_1_6": [
+   "Height13.Four.block",
+   "Height13.Four.fixed",
+   "Height13.Four.offsets"
+  ],
+  "Height13.Four.code": [
+   "Height13.Four.block",
+   "R16.Bits",
+   "R16.encode"
+  ],
+  "Height13.Four.decode": [
+   "Height13.Four.block",
+   "Height13.Four.code",
+   "Height13.Four.decode._proof_1_1",
+   "Height13.Four.decode._proof_1_2",
+   "R16.Bits",
+   "R16.enc_cell",
+   "R16.encode"
+  ],
+  "Height13.Four.decode._proof_1_1": [
+   "Height13.Four.block"
+  ],
+  "Height13.Four.decode._proof_1_2": [
+   "Height13.Four.block"
+  ],
+  "Height13.Four.fixed": [],
+  "Height13.Four.general": [
+   "Height13.Four.block",
+   "Height13.Four.certificate",
+   "Height13.Four.code",
+   "Height13.Four.decode",
+   "Height13.Four.fixed",
+   "Height13.Four.general._proof_1_1",
+   "Height13.Four.general._proof_1_2",
+   "Height13.Four.lift",
+   "Height13.Four.offsets",
+   "Height13.Four.period",
+   "Height13.Four.profile",
+   "Height13.Four.zero",
+   "Ports.bridge",
+   "Ports.moves",
+   "Ports.valid",
+   "Ports.value_bound",
+   "PureGame.IsSG",
+   "PureGame.Positive",
+   "PureGame.unique",
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rep",
+   "R16.Rule",
+   "R16.encode"
+  ],
+  "Height13.Four.general._proof_1_1": [],
+  "Height13.Four.general._proof_1_2": [
+   "Height13.Four.block"
+  ],
+  "Height13.Four.instDecidableProfile": [
+   "Height13.Four.profile"
+  ],
+  "Height13.Four.lift": [
+   "Height13.Four.fixed",
+   "Height13.Four.offsets",
+   "Ports.moves",
+   "R16.Rule"
+  ],
+  "Height13.Four.offsets": [],
+  "Height13.Four.offsets.eq_1": [
+   "Height13.Four.offsets"
+  ],
+  "Height13.Four.period": [
+   "Height13.Four.block",
+   "Height13.Four.code",
+   "Height13.Four.period._proof_1_1",
+   "Height13.Four.period._proof_1_2",
+   "Height13.Four.period._proof_1_3",
+   "Height13.Four.profile",
+   "Height13.Four.profile_dvd",
+   "Height13.Four.zero",
+   "Ports.shifted_cut",
+   "Ports.sync",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.encode"
+  ],
+  "Height13.Four.period._proof_1_1": [
+   "Height13.Four.block"
+  ],
+  "Height13.Four.period._proof_1_2": [
+   "Height13.Four.block"
+  ],
+  "Height13.Four.period._proof_1_3": [
+   "Height13.Four.block"
+  ],
+  "Height13.Four.profile": [],
+  "Height13.Four.profile.eq_1": [
+   "Height13.Four.profile"
+  ],
+  "Height13.Four.profile_dvd": [
+   "Height13.Four.profile",
+   "Height13.Four.profile_dvd._proof_1_1",
+   "Height13.Four.profile_dvd._proof_1_2",
+   "Height13.Four.profile_dvd._proof_1_3",
+   "Height13.Four.profile_dvd._proof_1_4",
+   "Height13.Four.profile_dvd._proof_1_5",
+   "PureGame.Tail"
+  ],
+  "Height13.Four.profile_dvd._proof_1_1": [],
+  "Height13.Four.profile_dvd._proof_1_2": [],
+  "Height13.Four.profile_dvd._proof_1_3": [],
+  "Height13.Four.profile_dvd._proof_1_4": [],
+  "Height13.Four.profile_dvd._proof_1_5": [],
+  "Height13.Four.profile_least": [
+   "Height13.Four.profile",
+   "Height13.Four.profile_dvd",
+   "Height13.Four.pure_profile",
+   "PureGame.Least",
+   "PureGame.Tail"
+  ],
+  "Height13.Four.pure_profile": [
+   "Height13.Four.profile",
+   "Height13.Four.pure_profile._proof_1_1",
+   "PureGame.Pure"
+  ],
+  "Height13.Four.pure_profile._proof_1_1": [],
+  "Height13.Four.zero": [
+   "Height13.Four.block",
+   "Height13.Four.code",
+   "Height13.Four.profile",
+   "Height13.Four.zero._proof_1_1",
+   "Height13.Four.zero._proof_1_2",
+   "Height13.Four.zero._proof_1_3",
+   "R16.Bits"
+  ],
+  "Height13.Four.zero._proof_1_1": [
+   "Height13.Four.block",
+   "Height13.Four.instDecidableProfile",
+   "Height13.Four.profile"
+  ],
+  "Height13.Four.zero._proof_1_2": [],
+  "Height13.Four.zero._proof_1_3": [],
+  "Height13.Member": [
+   "PureExp.mem",
+   "PureGame.IsSG",
+   "PureGame.Least",
+   "PureGame.Pure",
+   "R16.Rep"
+  ],
+  "Height13.Sharp.align": [
+   "Height13.Sharp.align._proof_1_1",
+   "Height13.Sharp.align._proof_1_2",
+   "Height13.Sharp.align._proof_1_3",
+   "Height13.Sharp.align._proof_1_4",
+   "Height13.Sharp.align._proof_1_5",
+   "Height13.Sharp.align._proof_1_6",
+   "Height13.Sharp.align._proof_1_7",
+   "Height13.Sharp.align._proof_1_8",
+   "Height13.Sharp.align._proof_1_9",
+   "Height13.Sharp.block",
+   "Height13.Sharp.code",
+   "Height13.Sharp.decode",
+   "Height13.Sharp.mark",
+   "Height13.Sharp.marker",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.enc_cell",
+   "R16.encode"
+  ],
+  "Height13.Sharp.align._proof_1_1": [],
+  "Height13.Sharp.align._proof_1_2": [],
+  "Height13.Sharp.align._proof_1_3": [],
+  "Height13.Sharp.align._proof_1_4": [],
+  "Height13.Sharp.align._proof_1_5": [
+   "Height13.Sharp.block"
+  ],
+  "Height13.Sharp.align._proof_1_6": [
+   "Height13.Sharp.code",
+   "R16.Bits"
+  ],
+  "Height13.Sharp.align._proof_1_7": [
+   "Height13.Sharp.code",
+   "R16.Bits"
+  ],
+  "Height13.Sharp.align._proof_1_8": [
+   "Height13.Sharp.code",
+   "R16.Bits"
+  ],
+  "Height13.Sharp.align._proof_1_9": [
+   "Height13.Sharp.code",
+   "R16.Bits"
+  ],
+  "Height13.Sharp.block": [
+   "Height13.Sharp.block.match_1",
+   "Height13.Sharp.block.match_3",
+   "Height13.Sharp.block.match_5"
+  ],
+  "Height13.Sharp.block.match_1": [],
+  "Height13.Sharp.block.match_3": [],
+  "Height13.Sharp.block.match_5": [],
+  "Height13.Sharp.certificate": [
+   "Height13.Sharp.block",
+   "Height13.Sharp.certificate._proof_1_1",
+   "Height13.Sharp.certificate._proof_1_2",
+   "Height13.Sharp.certificate._proof_1_3",
+   "Height13.Sharp.certificate._proof_1_4",
+   "Height13.Sharp.certificate._proof_1_5",
+   "Height13.Sharp.certificate._proof_1_6",
+   "Height13.Sharp.fixed",
+   "Height13.Sharp.offsets",
+   "Ports.Test",
+   "Ports.Test.mk"
+  ],
+  "Height13.Sharp.certificate._proof_1_1": [
+   "Height13.Sharp.offsets"
+  ],
+  "Height13.Sharp.certificate._proof_1_2": [
+   "Height13.Sharp.fixed"
+  ],
+  "Height13.Sharp.certificate._proof_1_3": [
+   "Height13.Sharp.block"
+  ],
+  "Height13.Sharp.certificate._proof_1_4": [
+   "Height13.Sharp.block",
+   "Height13.Sharp.fixed"
+  ],
+  "Height13.Sharp.certificate._proof_1_5": [
+   "Height13.Sharp.block",
+   "Height13.Sharp.offsets"
+  ],
+  "Height13.Sharp.certificate._proof_1_6": [
+   "Height13.Sharp.block",
+   "Height13.Sharp.fixed",
+   "Height13.Sharp.offsets"
+  ],
+  "Height13.Sharp.code": [
+   "Height13.Sharp.block",
+   "R16.Bits",
+   "R16.encode"
+  ],
+  "Height13.Sharp.decode": [
+   "Height13.Sharp.block",
+   "Height13.Sharp.code",
+   "Height13.Sharp.decode._proof_1_1",
+   "Height13.Sharp.decode._proof_1_2",
+   "R16.Bits",
+   "R16.enc_cell",
+   "R16.encode"
+  ],
+  "Height13.Sharp.decode._proof_1_1": [
+   "Height13.Sharp.block"
+  ],
+  "Height13.Sharp.decode._proof_1_2": [
+   "Height13.Sharp.block"
+  ],
+  "Height13.Sharp.fixed": [],
+  "Height13.Sharp.general": [
+   "Height13.Four.profile",
+   "Height13.Sharp.block",
+   "Height13.Sharp.certificate",
+   "Height13.Sharp.code",
+   "Height13.Sharp.decode",
+   "Height13.Sharp.fixed",
+   "Height13.Sharp.general._proof_1_1",
+   "Height13.Sharp.general._proof_1_2",
+   "Height13.Sharp.lift",
+   "Height13.Sharp.offsets",
+   "Height13.Sharp.period",
+   "Height13.Sharp.zero",
+   "Ports.bridge",
+   "Ports.moves",
+   "Ports.valid",
+   "Ports.value_bound",
+   "PureGame.IsSG",
+   "PureGame.Positive",
+   "PureGame.unique",
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rep",
+   "R16.Rule",
+   "R16.encode"
+  ],
+  "Height13.Sharp.general._proof_1_1": [],
+  "Height13.Sharp.general._proof_1_2": [
+   "Height13.Sharp.block"
+  ],
+  "Height13.Sharp.instDecidableMark": [
+   "Height13.Sharp.mark"
+  ],
+  "Height13.Sharp.lift": [
+   "Height13.Sharp.fixed",
+   "Height13.Sharp.offsets",
+   "Ports.moves",
+   "R16.Rule"
+  ],
+  "Height13.Sharp.mark": [],
+  "Height13.Sharp.marker": [
+   "Height13.Sharp.block",
+   "Height13.Sharp.code",
+   "Height13.Sharp.mark",
+   "Height13.Sharp.marker._proof_1_1",
+   "Height13.Sharp.marker._proof_1_2",
+   "Height13.Sharp.marker._proof_1_3",
+   "R16.Bits"
+  ],
+  "Height13.Sharp.marker._proof_1_1": [
+   "Height13.Sharp.block",
+   "Height13.Sharp.instDecidableMark",
+   "Height13.Sharp.mark"
+  ],
+  "Height13.Sharp.marker._proof_1_2": [
+   "Height13.Sharp.code",
+   "R16.Bits"
+  ],
+  "Height13.Sharp.marker._proof_1_3": [
+   "Height13.Sharp.code",
+   "R16.Bits"
+  ],
+  "Height13.Sharp.offsets": [],
+  "Height13.Sharp.offsets.eq_1": [
+   "Height13.Sharp.offsets"
+  ],
+  "Height13.Sharp.period": [
+   "Height13.Four.profile",
+   "Height13.Four.profile_dvd",
+   "Height13.Sharp.align",
+   "Height13.Sharp.block",
+   "Height13.Sharp.code",
+   "Height13.Sharp.period._proof_1_1",
+   "Height13.Sharp.period._proof_1_2",
+   "Height13.Sharp.zero",
+   "Ports.shifted_cut",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.encode"
+  ],
+  "Height13.Sharp.period._proof_1_1": [
+   "Height13.Sharp.block"
+  ],
+  "Height13.Sharp.period._proof_1_2": [
+   "Height13.Sharp.block"
+  ],
+  "Height13.Sharp.zero": [
+   "Height13.Four.profile",
+   "Height13.Sharp.block",
+   "Height13.Sharp.code",
+   "Height13.Sharp.zero._proof_1_1",
+   "Height13.Sharp.zero._proof_1_2",
+   "Height13.Sharp.zero._proof_1_3",
+   "R16.Bits"
+  ],
+  "Height13.Sharp.zero._proof_1_1": [
+   "Height13.Four.instDecidableProfile",
+   "Height13.Four.profile",
+   "Height13.Sharp.block"
+  ],
+  "Height13.Sharp.zero._proof_1_2": [],
+  "Height13.Sharp.zero._proof_1_3": [],
+  "Height13.Solo.block": [
+   "Height13.Solo.block.match_1",
+   "Height13.Solo.block.match_3"
+  ],
+  "Height13.Solo.block.match_1": [],
+  "Height13.Solo.block.match_3": [],
+  "Height13.Solo.certificate": [
+   "Height13.Solo.block",
+   "Height13.Solo.certificate._proof_1_1",
+   "Height13.Solo.certificate._proof_1_2",
+   "Height13.Solo.certificate._proof_1_3",
+   "Height13.Solo.certificate._proof_1_4",
+   "Height13.Solo.certificate._proof_1_5",
+   "Height13.Solo.certificate._proof_1_6",
+   "Height13.Solo.fixed",
+   "Height13.Solo.offsets",
+   "Ports.Test",
+   "Ports.Test.mk"
+  ],
+  "Height13.Solo.certificate._proof_1_1": [
+   "Height13.Solo.offsets"
+  ],
+  "Height13.Solo.certificate._proof_1_2": [
+   "Height13.Solo.fixed"
+  ],
+  "Height13.Solo.certificate._proof_1_3": [
+   "Height13.Solo.block"
+  ],
+  "Height13.Solo.certificate._proof_1_4": [
+   "Height13.Solo.block",
+   "Height13.Solo.fixed"
+  ],
+  "Height13.Solo.certificate._proof_1_5": [
+   "Height13.Solo.block",
+   "Height13.Solo.offsets"
+  ],
+  "Height13.Solo.certificate._proof_1_6": [
+   "Height13.Solo.block",
+   "Height13.Solo.fixed",
+   "Height13.Solo.offsets"
+  ],
+  "Height13.Solo.code": [
+   "Height13.Solo.block",
+   "R16.Bits",
+   "R16.encode"
+  ],
+  "Height13.Solo.decode": [
+   "Height13.Solo.block",
+   "Height13.Solo.code",
+   "Height13.Solo.decode._proof_1_1",
+   "Height13.Solo.decode._proof_1_2",
+   "R16.Bits",
+   "R16.enc_cell",
+   "R16.encode"
+  ],
+  "Height13.Solo.decode._proof_1_1": [
+   "Height13.Solo.block"
+  ],
+  "Height13.Solo.decode._proof_1_2": [
+   "Height13.Solo.block"
+  ],
+  "Height13.Solo.fixed": [],
+  "Height13.Solo.general": [
+   "Height13.Solo.block",
+   "Height13.Solo.certificate",
+   "Height13.Solo.code",
+   "Height13.Solo.decode",
+   "Height13.Solo.fixed",
+   "Height13.Solo.general._proof_1_1",
+   "Height13.Solo.general._proof_1_2",
+   "Height13.Solo.lift",
+   "Height13.Solo.offsets",
+   "Height13.Solo.period",
+   "Height13.Solo.zero",
+   "Ports.bridge",
+   "Ports.moves",
+   "Ports.valid",
+   "Ports.value_bound",
+   "PureExp.profile",
+   "PureGame.IsSG",
+   "PureGame.Positive",
+   "PureGame.unique",
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rep",
+   "R16.Rule",
+   "R16.encode"
+  ],
+  "Height13.Solo.general._proof_1_1": [],
+  "Height13.Solo.general._proof_1_2": [
+   "Height13.Solo.block"
+  ],
+  "Height13.Solo.lift": [
+   "Height13.Solo.fixed",
+   "Height13.Solo.offsets",
+   "Ports.moves",
+   "R16.Rule"
+  ],
+  "Height13.Solo.offsets": [],
+  "Height13.Solo.offsets.eq_1": [
+   "Height13.Solo.offsets"
+  ],
+  "Height13.Solo.period": [
+   "Height13.Solo.block",
+   "Height13.Solo.code",
+   "Height13.Solo.period._proof_1_1",
+   "Height13.Solo.period._proof_1_2",
+   "Height13.Solo.period._proof_1_3",
+   "Height13.Solo.zero",
+   "Ports.shifted_cut",
+   "Ports.sync",
+   "PureExp.profile",
+   "PureExp.profile_dvd",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.encode"
+  ],
+  "Height13.Solo.period._proof_1_1": [
+   "Height13.Solo.block"
+  ],
+  "Height13.Solo.period._proof_1_2": [
+   "Height13.Solo.block"
+  ],
+  "Height13.Solo.period._proof_1_3": [
+   "Height13.Solo.block"
+  ],
+  "Height13.Solo.zero": [
+   "Height13.Solo.block",
+   "Height13.Solo.code",
+   "Height13.Solo.zero._proof_1_1",
+   "Height13.Solo.zero._proof_1_2",
+   "Height13.Solo.zero._proof_1_3",
+   "PureExp.profile",
+   "R16.Bits"
+  ],
+  "Height13.Solo.zero._proof_1_1": [
+   "Height13.Solo.block",
+   "PureExp.instDecidableProfile",
+   "PureExp.profile"
+  ],
+  "Height13.Solo.zero._proof_1_2": [],
+  "Height13.Solo.zero._proof_1_3": [],
+  "Height13.growth": [
+   "Height13.growth._proof_1_1"
+  ],
+  "Height13.growth._proof_1_1": [],
+  "Height13.image": [],
+  "Height13.image.eq_1": [
+   "Height13.image"
+  ],
+  "Height13.realize": [
+   "Height13.Feasible",
+   "Height13.Member",
+   "PureExp.mem",
+   "PureGame.IsSG",
+   "PureGame.Least",
+   "PureGame.Pure",
+   "R16.Rep"
+  ],
+  "Height13.rule_eq": [
+   "Height13.image",
+   "Height13.rule_eq._simp_1_3",
+   "Height13.rule_eq._simp_1_4",
+   "Height13.rule_eq._simp_1_5",
+   "Height13.rule_eq._simp_1_7",
+   "Ports.moves",
+   "PureExp.mem"
+  ],
+  "Height13.rule_eq._simp_1_3": [],
+  "Height13.rule_eq._simp_1_4": [],
+  "Height13.rule_eq._simp_1_5": [],
+  "Height13.rule_eq._simp_1_7": [],
+  "Ports.Test": [
+   "Ports.Test.mk",
+   "R16.Table"
+  ],
+  "Ports.Test.bound": [
+   "Ports.Test",
+   "R16.Table"
+  ],
+  "Ports.Test.casesOn": [
+   "Ports.Test",
+   "Ports.Test.mk",
+   "R16.Table"
+  ],
+  "Ports.Test.fixed": [
+   "Ports.Test",
+   "R16.Table"
+  ],
+  "Ports.Test.lower": [
+   "Ports.Test",
+   "R16.Table"
+  ],
+  "Ports.Test.mk": [
+   "Ports.Test",
+   "Ports.Test.mk",
+   "R16.Table"
+  ],
+  "Ports.Test.mk._flat_ctor": [
+   "Ports.Test",
+   "Ports.Test.mk",
+   "R16.Table"
+  ],
+  "Ports.Test.offset": [
+   "Ports.Test",
+   "R16.Table"
+  ],
+  "Ports.Test.rec": [
+   "Ports.Test",
+   "Ports.Test.mk",
+   "R16.Table"
+  ],
+  "Ports.Test.recOn": [
+   "Ports.Test",
+   "Ports.Test.casesOn",
+   "Ports.Test.mk",
+   "R16.Table"
+  ],
+  "Ports.Test.shifted": [
+   "Ports.Test",
+   "R16.Table"
+  ],
+  "Ports.Test.small": [
+   "Ports.Test",
+   "R16.Table"
+  ],
+  "Ports.Test.width": [
+   "Ports.Test",
+   "R16.Table"
+  ],
+  "Ports.bridge": [
+   "Ports.Test",
+   "Ports.bridge._proof_1_1",
+   "Ports.bridge._proof_1_2",
+   "Ports.bridge._proof_1_3",
+   "Ports.certify",
+   "Ports.moves",
+   "PureGame.IsSG",
+   "R16.Bits",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Reach",
+   "R16.Rule",
+   "R16.SG",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.bridge._proof_1_1": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.bridge._proof_1_2": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.bridge._proof_1_3": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify": [
+   "Ports.Test",
+   "Ports.Test.bound",
+   "Ports.Test.fixed",
+   "Ports.Test.lower",
+   "Ports.Test.offset",
+   "Ports.Test.shifted",
+   "Ports.Test.small",
+   "Ports.Test.width",
+   "Ports.certify._proof_1_1",
+   "Ports.certify._proof_1_10",
+   "Ports.certify._proof_1_11",
+   "Ports.certify._proof_1_12",
+   "Ports.certify._proof_1_13",
+   "Ports.certify._proof_1_14",
+   "Ports.certify._proof_1_15",
+   "Ports.certify._proof_1_16",
+   "Ports.certify._proof_1_17",
+   "Ports.certify._proof_1_18",
+   "Ports.certify._proof_1_19",
+   "Ports.certify._proof_1_2",
+   "Ports.certify._proof_1_20",
+   "Ports.certify._proof_1_21",
+   "Ports.certify._proof_1_22",
+   "Ports.certify._proof_1_23",
+   "Ports.certify._proof_1_24",
+   "Ports.certify._proof_1_25",
+   "Ports.certify._proof_1_26",
+   "Ports.certify._proof_1_3",
+   "Ports.certify._proof_1_4",
+   "Ports.certify._proof_1_5",
+   "Ports.certify._proof_1_6",
+   "Ports.certify._proof_1_7",
+   "Ports.certify._proof_1_8",
+   "Ports.certify._proof_1_9",
+   "Ports.moves",
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Reach",
+   "R16.Rule",
+   "R16.SG",
+   "R16.Table",
+   "R16.coverIdx",
+   "R16.enc_cell",
+   "R16.encode",
+   "R16.witness"
+  ],
+  "Ports.certify._proof_1_1": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_10": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_11": [
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_12": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_13": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_14": [
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_15": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_16": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_17": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_18": [
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_19": [
+   "Ports.certify._proof_1_18",
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_2": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_20": [
+   "Ports.certify._proof_1_18",
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_21": [
+   "Ports.certify._proof_1_18",
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_22": [
+   "Ports.certify._proof_1_18",
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_23": [
+   "Ports.certify._proof_1_18",
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_24": [
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_25": [
+   "Ports.certify._proof_1_18",
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_26": [
+   "Ports.certify._proof_1_18",
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_3": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_4": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_5": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_6": [
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_7": [
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "Ports.certify._proof_1_8": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.certify._proof_1_9": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.moves": [
+   "R16.Rule"
+  ],
+  "Ports.moves.eq_1": [
+   "Ports.moves",
+   "R16.Rule"
+  ],
+  "Ports.shifted_cut": [
+   "Ports.shifted_cut._proof_1_1",
+   "Ports.shifted_cut._proof_1_2",
+   "Ports.shifted_cut._proof_1_3",
+   "Ports.shifted_cut._proof_1_4",
+   "Ports.shifted_cut._proof_1_5",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.Table",
+   "R16.coverIdx",
+   "R16.enc_cell",
+   "R16.encode"
+  ],
+  "Ports.shifted_cut._proof_1_1": [],
+  "Ports.shifted_cut._proof_1_2": [],
+  "Ports.shifted_cut._proof_1_3": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.shifted_cut._proof_1_4": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.shifted_cut._proof_1_5": [],
+  "Ports.sync": [
+   "Ports.sync._proof_1_1",
+   "Ports.sync._proof_1_2",
+   "Ports.sync._proof_1_3",
+   "Ports.sync._proof_1_4",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.Table",
+   "R16.coverIdx",
+   "R16.enc_cell",
+   "R16.encode"
+  ],
+  "Ports.sync._proof_1_1": [],
+  "Ports.sync._proof_1_2": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.sync._proof_1_3": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.sync._proof_1_4": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "Ports.valid": [
+   "Ports.Test",
+   "Ports.Test.offset",
+   "Ports.Test.small",
+   "Ports.moves",
+   "Ports.valid._proof_1_1",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.Table"
+  ],
+  "Ports.valid._proof_1_1": [],
+  "Ports.value_bound": [
+   "Ports.Test",
+   "Ports.Test.bound",
+   "Ports.Test.width",
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "PureExp.at_cell": [
+   "PureExp.block",
+   "PureExp.code",
+   "R16.Bits",
+   "R16.enc_cell"
+  ],
+  "PureExp.block": [
+   "PureExp.block.match_1"
+  ],
+  "PureExp.block.match_1": [],
+  "PureExp.bridge": [
+   "PureExp.block",
+   "PureExp.bridge._proof_1_1",
+   "PureExp.bridge._proof_1_2",
+   "PureExp.bridge._proof_1_3",
+   "PureExp.certificate",
+   "PureExp.code",
+   "PureExp.fixed",
+   "PureExp.lift",
+   "PureGame.IsSG",
+   "R16.Bits",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Reach",
+   "R16.Rule",
+   "R16.SG",
+   "R16.certify",
+   "R16.encode",
+   "R16.moves"
+  ],
+  "PureExp.bridge._proof_1_1": [
+   "PureExp.code",
+   "R16.Bits"
+  ],
+  "PureExp.bridge._proof_1_2": [
+   "PureExp.block",
+   "PureExp.code",
+   "R16.Bits",
+   "R16.encode"
+  ],
+  "PureExp.bridge._proof_1_3": [
+   "PureExp.block",
+   "PureExp.code",
+   "R16.Bits",
+   "R16.encode"
+  ],
+  "PureExp.certificate": [
+   "PureExp.block",
+   "PureExp.certificate._proof_1_1",
+   "PureExp.certificate._proof_1_2",
+   "PureExp.certificate._proof_1_3",
+   "PureExp.certificate._proof_1_4",
+   "PureExp.certificate._proof_1_5",
+   "PureExp.fixed",
+   "R16.Test",
+   "R16.Test.mk"
+  ],
+  "PureExp.certificate._proof_1_1": [
+   "PureExp.fixed"
+  ],
+  "PureExp.certificate._proof_1_2": [
+   "PureExp.block"
+  ],
+  "PureExp.certificate._proof_1_3": [
+   "PureExp.block",
+   "PureExp.fixed"
+  ],
+  "PureExp.certificate._proof_1_4": [
+   "PureExp.block"
+  ],
+  "PureExp.certificate._proof_1_5": [
+   "PureExp.block",
+   "PureExp.fixed"
+  ],
+  "PureExp.code": [
+   "PureExp.block",
+   "R16.Bits",
+   "R16.encode"
+  ],
+  "PureExp.decode": [
+   "PureExp.at_cell",
+   "PureExp.block",
+   "PureExp.code",
+   "PureExp.decode._proof_1_1",
+   "PureExp.decode._proof_1_2",
+   "R16.Bits"
+  ],
+  "PureExp.decode._proof_1_1": [
+   "PureExp.block"
+  ],
+  "PureExp.decode._proof_1_2": [
+   "PureExp.block"
+  ],
+  "PureExp.fixed": [],
+  "PureExp.general": [
+   "PureExp.block",
+   "PureExp.bridge",
+   "PureExp.certificate",
+   "PureExp.code",
+   "PureExp.decode",
+   "PureExp.fixed",
+   "PureExp.general._proof_1_1",
+   "PureExp.general._proof_1_2",
+   "PureExp.lift",
+   "PureExp.period",
+   "PureExp.profile",
+   "PureExp.zero",
+   "PureGame.IsSG",
+   "PureGame.Positive",
+   "PureGame.unique",
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rep",
+   "R16.Rule",
+   "R16.valid",
+   "R16.value_bound"
+  ],
+  "PureExp.general._proof_1_1": [],
+  "PureExp.general._proof_1_2": [
+   "PureExp.block"
+  ],
+  "PureExp.instDecidableProfile": [
+   "PureExp.profile"
+  ],
+  "PureExp.lift": [
+   "PureExp.fixed",
+   "R16.Rule",
+   "R16.moves"
+  ],
+  "PureExp.marker": [
+   "PureExp.block",
+   "PureExp.code",
+   "PureExp.marker._proof_1_1",
+   "PureExp.marker._proof_1_2",
+   "PureExp.marker._proof_1_3",
+   "R16.Bits"
+  ],
+  "PureExp.marker._proof_1_1": [
+   "PureExp.block"
+  ],
+  "PureExp.marker._proof_1_2": [],
+  "PureExp.marker._proof_1_3": [],
+  "PureExp.mem": [],
+  "PureExp.mem.eq_1": [
+   "PureExp.mem"
+  ],
+  "PureExp.move": [],
+  "PureExp.period": [
+   "PureExp.block",
+   "PureExp.code",
+   "PureExp.marker",
+   "PureExp.period._proof_1_1",
+   "PureExp.period._proof_1_2",
+   "PureExp.period._proof_1_3",
+   "PureExp.period._proof_1_4",
+   "PureExp.period._proof_1_5",
+   "PureExp.profile",
+   "PureExp.profile_dvd",
+   "PureExp.zero",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.aligned",
+   "R16.encode"
+  ],
+  "PureExp.period._proof_1_1": [
+   "PureExp.block"
+  ],
+  "PureExp.period._proof_1_2": [],
+  "PureExp.period._proof_1_3": [
+   "PureExp.code",
+   "R16.Bits"
+  ],
+  "PureExp.period._proof_1_4": [
+   "PureExp.code",
+   "R16.Bits"
+  ],
+  "PureExp.period._proof_1_5": [
+   "PureExp.code",
+   "R16.Bits"
+  ],
+  "PureExp.profile": [],
+  "PureExp.profile.eq_1": [
+   "PureExp.profile"
+  ],
+  "PureExp.profile_dvd": [
+   "PureExp.profile",
+   "PureExp.profile_dvd._proof_1_1",
+   "PureExp.profile_dvd._proof_1_2",
+   "PureExp.profile_dvd._proof_1_3",
+   "PureExp.profile_dvd._proof_1_4",
+   "PureExp.profile_dvd._proof_1_5",
+   "PureGame.Tail"
+  ],
+  "PureExp.profile_dvd._proof_1_1": [],
+  "PureExp.profile_dvd._proof_1_2": [],
+  "PureExp.profile_dvd._proof_1_3": [],
+  "PureExp.profile_dvd._proof_1_4": [],
+  "PureExp.profile_dvd._proof_1_5": [],
+  "PureExp.profile_least": [
+   "PureExp.profile",
+   "PureExp.profile_dvd",
+   "PureExp.pure_profile",
+   "PureGame.Least",
+   "PureGame.Tail"
+  ],
+  "PureExp.pure_profile": [
+   "PureExp.profile",
+   "PureExp.pure_profile._proof_1_1",
+   "PureGame.Pure"
+  ],
+  "PureExp.pure_profile._proof_1_1": [],
+  "PureExp.zero": [
+   "PureExp.block",
+   "PureExp.code",
+   "PureExp.profile",
+   "PureExp.zero._proof_1_1",
+   "PureExp.zero._proof_1_2",
+   "PureExp.zero._proof_1_3",
+   "R16.Bits"
+  ],
+  "PureExp.zero._proof_1_1": [
+   "PureExp.block",
+   "PureExp.instDecidableProfile",
+   "PureExp.profile"
+  ],
+  "PureExp.zero._proof_1_2": [],
+  "PureExp.zero._proof_1_3": [],
+  "PureGame.Bounded": [],
+  "PureGame.Hit": [],
+  "PureGame.IsLoss": [
+   "PureGame.Hit"
+  ],
+  "PureGame.IsSG": [],
+  "PureGame.Least": [
+   "PureGame.Tail"
+  ],
+  "PureGame.Positive": [],
+  "PureGame.Pure": [],
+  "PureGame.Tail": [],
+  "PureGame.liftMoves": [],
+  "PureGame.unique": [
+   "PureGame.IsSG",
+   "PureGame.Positive",
+   "PureGame.unique._proof_1_1"
+  ],
+  "PureGame.unique._proof_1_1": [],
+  "R16.Bits": [],
+  "R16.Hit": [
+   "R16.Bits",
+   "R16.Rule"
+  ],
+  "R16.Out": [
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Rule"
+  ],
+  "R16.Pos": [
+   "R16.Rule"
+  ],
+  "R16.Reach": [
+   "R16.Rule"
+  ],
+  "R16.Rep": [],
+  "R16.Rule": [],
+  "R16.SG": [
+   "R16.Reach",
+   "R16.Rule"
+  ],
+  "R16.Spec": [
+   "R16.Rep"
+  ],
+  "R16.Table": [],
+  "R16.Tail": [
+   "R16.Rep"
+  ],
+  "R16.Test": [
+   "R16.Table",
+   "R16.Test.mk"
+  ],
+  "R16.Test.bound": [
+   "R16.Table",
+   "R16.Test"
+  ],
+  "R16.Test.casesOn": [
+   "R16.Table",
+   "R16.Test",
+   "R16.Test.mk"
+  ],
+  "R16.Test.fixed": [
+   "R16.Table",
+   "R16.Test"
+  ],
+  "R16.Test.lower": [
+   "R16.Table",
+   "R16.Test"
+  ],
+  "R16.Test.mk": [
+   "R16.Table",
+   "R16.Test",
+   "R16.Test.mk"
+  ],
+  "R16.Test.mk._flat_ctor": [
+   "R16.Table",
+   "R16.Test",
+   "R16.Test.mk"
+  ],
+  "R16.Test.offset": [
+   "R16.Table",
+   "R16.Test"
+  ],
+  "R16.Test.rec": [
+   "R16.Table",
+   "R16.Test",
+   "R16.Test.mk"
+  ],
+  "R16.Test.recOn": [
+   "R16.Table",
+   "R16.Test",
+   "R16.Test.casesOn",
+   "R16.Test.mk"
+  ],
+  "R16.Test.shifted": [
+   "R16.Table",
+   "R16.Test"
+  ],
+  "R16.Test.small": [
+   "R16.Table",
+   "R16.Test"
+  ],
+  "R16.Test.width": [
+   "R16.Table",
+   "R16.Test"
+  ],
+  "R16.aligned": [
+   "R16.Bits",
+   "R16.Rep",
+   "R16.Table",
+   "R16.aligned._proof_1_1",
+   "R16.aligned._proof_1_2",
+   "R16.aligned._proof_1_3",
+   "R16.coverIdx",
+   "R16.enc_cell",
+   "R16.encode"
+  ],
+  "R16.aligned._proof_1_1": [],
+  "R16.aligned._proof_1_2": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.aligned._proof_1_3": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.avoids": [
+   "R16.Reach",
+   "R16.Rule",
+   "R16.SG"
+  ],
+  "R16.certify": [
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Reach",
+   "R16.Rule",
+   "R16.SG",
+   "R16.Table",
+   "R16.Test",
+   "R16.Test.bound",
+   "R16.Test.fixed",
+   "R16.Test.lower",
+   "R16.Test.offset",
+   "R16.Test.shifted",
+   "R16.Test.small",
+   "R16.Test.width",
+   "R16.certify._proof_1_1",
+   "R16.certify._proof_1_10",
+   "R16.certify._proof_1_11",
+   "R16.certify._proof_1_12",
+   "R16.certify._proof_1_13",
+   "R16.certify._proof_1_14",
+   "R16.certify._proof_1_15",
+   "R16.certify._proof_1_16",
+   "R16.certify._proof_1_2",
+   "R16.certify._proof_1_3",
+   "R16.certify._proof_1_4",
+   "R16.certify._proof_1_5",
+   "R16.certify._proof_1_6",
+   "R16.certify._proof_1_7",
+   "R16.certify._proof_1_8",
+   "R16.certify._proof_1_9",
+   "R16.coverIdx",
+   "R16.enc_cell",
+   "R16.encode",
+   "R16.moves",
+   "R16.witness"
+  ],
+  "R16.certify._proof_1_1": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.certify._proof_1_10": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.certify._proof_1_11": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.certify._proof_1_12": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.certify._proof_1_13": [
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "R16.certify._proof_1_14": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.certify._proof_1_13"
+  ],
+  "R16.certify._proof_1_15": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.certify._proof_1_13"
+  ],
+  "R16.certify._proof_1_16": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.certify._proof_1_13"
+  ],
+  "R16.certify._proof_1_2": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.certify._proof_1_3": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.certify._proof_1_4": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.certify._proof_1_5": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.certify._proof_1_6": [
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "R16.certify._proof_1_7": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.certify._proof_1_8": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.encode"
+  ],
+  "R16.certify._proof_1_9": [
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "R16.coverIdx": [],
+  "R16.cut": [],
+  "R16.enc_cell": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.cut",
+   "R16.encode"
+  ],
+  "R16.encode": [
+   "R16.Bits",
+   "R16.Table"
+  ],
+  "R16.moves": [
+   "R16.Rule"
+  ],
+  "R16.prefix_unique": [
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.prefix_unique._proof_1_1",
+   "R16.prefix_unique._proof_1_2"
+  ],
+  "R16.prefix_unique._proof_1_1": [],
+  "R16.prefix_unique._proof_1_2": [],
+  "R16.separated": [
+   "R16.Rep",
+   "R16.cut",
+   "R16.separated._proof_1_1"
+  ],
+  "R16.separated._proof_1_1": [],
+  "R16.sg_unique": [
+   "R16.Pos",
+   "R16.Reach",
+   "R16.Rule",
+   "R16.SG",
+   "R16.avoids",
+   "R16.sg_unique._proof_1_1"
+  ],
+  "R16.sg_unique._proof_1_1": [],
+  "R16.solve": [
+   "R16.Rule",
+   "R16.solve._proof_1"
+  ],
+  "R16.solve._proof_1": [],
+  "R16.solve.eq_1": [
+   "R16.Rule",
+   "R16.solve",
+   "R16.solve.eq_def"
+  ],
+  "R16.solve.eq_def": [
+   "R16.Rule",
+   "R16.solve",
+   "R16.solve._proof_1"
+  ],
+  "R16.solved": [
+   "R16.Hit",
+   "R16.Out",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.solve",
+   "R16.solve.eq_1",
+   "R16.solved._proof_1_2",
+   "R16.solved._proof_1_3",
+   "R16.solved._proof_1_4"
+  ],
+  "R16.solved._proof_1_2": [],
+  "R16.solved._proof_1_3": [],
+  "R16.solved._proof_1_4": [],
+  "R16.valid": [
+   "R16.Pos",
+   "R16.Rule",
+   "R16.Table",
+   "R16.Test",
+   "R16.Test.offset",
+   "R16.Test.small",
+   "R16.moves",
+   "R16.valid._proof_1_1"
+  ],
+  "R16.valid._proof_1_1": [],
+  "R16.value_bound": [
+   "R16.Bits",
+   "R16.Table",
+   "R16.Test",
+   "R16.Test.bound",
+   "R16.Test.width",
+   "R16.encode"
+  ],
+  "R16.witness": [
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Out",
+   "R16.Rule"
+  ],
+  "Rank.D4": [],
+  "Rank.D4.eq_1": [
+   "Rank.D4"
+  ],
+  "Rank.D7": [],
+  "Rank.F4": [],
+  "Rank.F4.eq_1": [
+   "Rank.F4"
+  ],
+  "Rank.I4": [
+   "Rank.cell4"
+  ],
+  "Rank.Mask": [],
+  "Rank.OrderTest": [
+   "Rank.phase"
+  ],
+  "Rank.P4": [
+   "Rank.act4",
+   "Rank.cell4"
+  ],
+  "Rank.P7": [
+   "Rank.act7",
+   "Rank.cell7"
+  ],
+  "Rank.Test": [
+   "Rank.Mask"
+  ],
+  "Rank.act4": [],
+  "Rank.act7": [],
+  "Rank.by_columns": [
+   "R16.Rule",
+   "R16.SG",
+   "R16.Tail",
+   "Rank.OrderTest",
+   "Rank.by_columns._proof_1_1",
+   "Rank.by_columns._proof_1_2",
+   "Rank.by_columns._proof_1_3",
+   "Rank.covered",
+   "Rank.finiteSide",
+   "Rank.mirror",
+   "Rank.phase",
+   "Rank.stabilize"
+  ],
+  "Rank.by_columns._proof_1_1": [],
+  "Rank.by_columns._proof_1_2": [],
+  "Rank.by_columns._proof_1_3": [],
+  "Rank.cell4": [],
+  "Rank.cell7": [],
+  "Rank.covered": [
+   "R16.Rule",
+   "Rank.mirror"
+  ],
+  "Rank.finiteSide": [
+   "R16.Rule",
+   "Rank.mirror"
+  ],
+  "Rank.four": [
+   "Height13.Four.profile",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.SG",
+   "R16.Tail",
+   "Rank.D4",
+   "Rank.F4",
+   "Rank.I4",
+   "Rank.OrderTest",
+   "Rank.P4",
+   "Rank.Test",
+   "Rank.act4",
+   "Rank.by_columns",
+   "Rank.cell4",
+   "Rank.covered",
+   "Rank.finiteSide",
+   "Rank.four._proof_1_10",
+   "Rank.four._proof_1_11",
+   "Rank.four._proof_1_12",
+   "Rank.four._proof_1_13",
+   "Rank.four._proof_1_14",
+   "Rank.four._proof_1_15",
+   "Rank.four._proof_1_16",
+   "Rank.four._proof_1_17",
+   "Rank.four._proof_1_18",
+   "Rank.four._proof_1_19",
+   "Rank.four._proof_1_3",
+   "Rank.four._proof_1_4",
+   "Rank.four._proof_1_5",
+   "Rank.four._proof_1_6",
+   "Rank.four._proof_1_7",
+   "Rank.four._proof_1_9",
+   "Rank.mask",
+   "Rank.mirror",
+   "Rank.phase"
+  ],
+  "Rank.four._proof_1_10": [
+   "Rank.cell4"
+  ],
+  "Rank.four._proof_1_11": [
+   "Rank.act4",
+   "Rank.phase"
+  ],
+  "Rank.four._proof_1_12": [
+   "Rank.act4",
+   "Rank.phase"
+  ],
+  "Rank.four._proof_1_13": [
+   "Rank.act4",
+   "Rank.phase"
+  ],
+  "Rank.four._proof_1_14": [
+   "Rank.D4",
+   "Rank.P4",
+   "Rank.act4",
+   "Rank.phase"
+  ],
+  "Rank.four._proof_1_15": [],
+  "Rank.four._proof_1_16": [],
+  "Rank.four._proof_1_17": [],
+  "Rank.four._proof_1_18": [
+   "Rank.D4",
+   "Rank.act4",
+   "Rank.phase"
+  ],
+  "Rank.four._proof_1_19": [
+   "Rank.D4",
+   "Rank.act4",
+   "Rank.phase"
+  ],
+  "Rank.four._proof_1_3": [],
+  "Rank.four._proof_1_4": [
+   "Rank.D4",
+   "Rank.F4",
+   "Rank.I4",
+   "Rank.P4"
+  ],
+  "Rank.four._proof_1_5": [
+   "Height13.Four.instDecidableProfile",
+   "Height13.Four.profile",
+   "Rank.P4",
+   "Rank.act4",
+   "Rank.cell4"
+  ],
+  "Rank.four._proof_1_6": [],
+  "Rank.four._proof_1_7": [],
+  "Rank.four._proof_1_9": [
+   "Rank.act4",
+   "Rank.cell4"
+  ],
+  "Rank.mask": [
+   "R16.Pos",
+   "R16.Reach",
+   "R16.Rule",
+   "R16.SG",
+   "Rank.Mask",
+   "Rank.Test",
+   "Rank.mask._proof_1_1",
+   "Rank.mask._proof_1_10",
+   "Rank.mask._proof_1_11",
+   "Rank.mask._proof_1_12",
+   "Rank.mask._proof_1_13",
+   "Rank.mask._proof_1_14",
+   "Rank.mask._proof_1_15",
+   "Rank.mask._proof_1_16",
+   "Rank.mask._proof_1_17",
+   "Rank.mask._proof_1_2",
+   "Rank.mask._proof_1_3",
+   "Rank.mask._proof_1_4",
+   "Rank.mask._proof_1_5",
+   "Rank.mask._proof_1_6",
+   "Rank.mask._proof_1_7",
+   "Rank.mask._proof_1_8",
+   "Rank.mask._proof_1_9"
+  ],
+  "Rank.mask._proof_1_1": [],
+  "Rank.mask._proof_1_10": [],
+  "Rank.mask._proof_1_11": [],
+  "Rank.mask._proof_1_12": [],
+  "Rank.mask._proof_1_13": [],
+  "Rank.mask._proof_1_14": [],
+  "Rank.mask._proof_1_15": [],
+  "Rank.mask._proof_1_16": [],
+  "Rank.mask._proof_1_17": [],
+  "Rank.mask._proof_1_2": [],
+  "Rank.mask._proof_1_3": [],
+  "Rank.mask._proof_1_4": [],
+  "Rank.mask._proof_1_5": [],
+  "Rank.mask._proof_1_6": [],
+  "Rank.mask._proof_1_7": [],
+  "Rank.mask._proof_1_8": [],
+  "Rank.mask._proof_1_9": [],
+  "Rank.mirror": [
+   "R16.Rule"
+  ],
+  "Rank.phase": [],
+  "Rank.same_start": [
+   "BinaryCut.earlier",
+   "R16.Rep",
+   "R16.Rule",
+   "R16.SG",
+   "R16.Tail",
+   "Rank.mirror",
+   "Rank.stabilize"
+  ],
+  "Rank.seven": [
+   "PureExp.profile",
+   "R16.Pos",
+   "R16.Rule",
+   "R16.SG",
+   "R16.Tail",
+   "Rank.D7",
+   "Rank.OrderTest",
+   "Rank.P7",
+   "Rank.Test",
+   "Rank.act7",
+   "Rank.by_columns",
+   "Rank.cell7",
+   "Rank.covered",
+   "Rank.finiteSide",
+   "Rank.mask",
+   "Rank.mirror",
+   "Rank.phase",
+   "Rank.seven._proof_1_1",
+   "Rank.seven._proof_1_10",
+   "Rank.seven._proof_1_11",
+   "Rank.seven._proof_1_12",
+   "Rank.seven._proof_1_13",
+   "Rank.seven._proof_1_14",
+   "Rank.seven._proof_1_15",
+   "Rank.seven._proof_1_16",
+   "Rank.seven._proof_1_2",
+   "Rank.seven._proof_1_3",
+   "Rank.seven._proof_1_4",
+   "Rank.seven._proof_1_5",
+   "Rank.seven._proof_1_7",
+   "Rank.seven._proof_1_8",
+   "Rank.seven._proof_1_9"
+  ],
+  "Rank.seven._proof_1_1": [
+   "Rank.D7",
+   "Rank.P7"
+  ],
+  "Rank.seven._proof_1_10": [
+   "Rank.act7",
+   "Rank.phase"
+  ],
+  "Rank.seven._proof_1_11": [
+   "Rank.act7",
+   "Rank.phase"
+  ],
+  "Rank.seven._proof_1_12": [
+   "Rank.act7",
+   "Rank.phase"
+  ],
+  "Rank.seven._proof_1_13": [],
+  "Rank.seven._proof_1_14": [],
+  "Rank.seven._proof_1_15": [
+   "Rank.D7",
+   "Rank.act7",
+   "Rank.phase"
+  ],
+  "Rank.seven._proof_1_16": [
+   "Rank.D7",
+   "Rank.act7",
+   "Rank.phase"
+  ],
+  "Rank.seven._proof_1_2": [
+   "Rank.D7",
+   "Rank.P7"
+  ],
+  "Rank.seven._proof_1_3": [
+   "PureExp.instDecidableProfile",
+   "PureExp.profile",
+   "Rank.P7",
+   "Rank.act7",
+   "Rank.cell7"
+  ],
+  "Rank.seven._proof_1_4": [],
+  "Rank.seven._proof_1_5": [],
+  "Rank.seven._proof_1_7": [
+   "Rank.act7",
+   "Rank.cell7"
+  ],
+  "Rank.seven._proof_1_8": [],
+  "Rank.seven._proof_1_9": [
+   "Rank.cell7"
+  ],
+  "Rank.stabilize": [
+   "R16.Reach",
+   "R16.Rep",
+   "R16.Rule",
+   "R16.SG",
+   "R16.Tail",
+   "Rank.mirror",
+   "Rank.stabilize._proof_1_1",
+   "Rank.stabilize._proof_1_10",
+   "Rank.stabilize._proof_1_11",
+   "Rank.stabilize._proof_1_12",
+   "Rank.stabilize._proof_1_13",
+   "Rank.stabilize._proof_1_14",
+   "Rank.stabilize._proof_1_2",
+   "Rank.stabilize._proof_1_3",
+   "Rank.stabilize._proof_1_4",
+   "Rank.stabilize._proof_1_5",
+   "Rank.stabilize._proof_1_6",
+   "Rank.stabilize._proof_1_7",
+   "Rank.stabilize._proof_1_8",
+   "Rank.stabilize._proof_1_9",
+   "_private.Rank.0.Rank.settle",
+   "_private.Rank.0.Rank.uniform"
+  ],
+  "Rank.stabilize._proof_1_1": [],
+  "Rank.stabilize._proof_1_10": [],
+  "Rank.stabilize._proof_1_11": [],
+  "Rank.stabilize._proof_1_12": [],
+  "Rank.stabilize._proof_1_13": [],
+  "Rank.stabilize._proof_1_14": [],
+  "Rank.stabilize._proof_1_2": [],
+  "Rank.stabilize._proof_1_3": [],
+  "Rank.stabilize._proof_1_4": [],
+  "Rank.stabilize._proof_1_5": [],
+  "Rank.stabilize._proof_1_6": [],
+  "Rank.stabilize._proof_1_7": [],
+  "Rank.stabilize._proof_1_8": [],
+  "Rank.stabilize._proof_1_9": [],
+  "T1.main": [
+   "Counter.loss",
+   "Counter.moves",
+   "FewCost.Dst",
+   "FewCost.FullDst",
+   "FewCost.new_exact",
+   "FewCost.old_exact",
+   "Height13.Feasible",
+   "Height13.Four.profile",
+   "Height13.Member",
+   "PureExp.profile",
+   "Twin.ToFew.family",
+   "Twin.ToFew.feasible",
+   "Twin.ToFew.game",
+   "Twin.ToFew.steps",
+   "Twin.ToFour.feasible",
+   "Twin.ToSharp.feasible",
+   "Twin.ToSolo.feasible",
+   "Twin.moves"
+  ],
+  "Twin.Bracket": [],
+  "Twin.Bracket.eq_1": [
+   "Twin.Bracket"
+  ],
+  "Twin.Inverse.Hits": [
+   "Twin.Inverse.options"
+  ],
+  "Twin.Inverse.bad": [
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.diff"
+  ],
+  "Twin.Inverse.bitmap": [],
+  "Twin.Inverse.bits_eq": [
+   "Counter.loss",
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.bits_eq._proof_1_1",
+   "Twin.actual",
+   "Twin.moves",
+   "Twin.pattern"
+  ],
+  "Twin.Inverse.bits_eq._proof_1_1": [
+   "Twin.Inverse.bitmap",
+   "Twin.pattern"
+  ],
+  "Twin.Inverse.bits_ok": [
+   "Counter.loss",
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.bits_eq",
+   "Twin.Inverse.bits_ok._proof_1_1",
+   "Twin.moves"
+  ],
+  "Twin.Inverse.bits_ok._proof_1_1": [
+   "Twin.Inverse.bitmap"
+  ],
+  "Twin.Inverse.check": [
+   "Twin.Inverse.check._f"
+  ],
+  "Twin.Inverse.check._f": [
+   "Twin.Inverse.check.match_1",
+   "Twin.Inverse.freshRow",
+   "Twin.Inverse.options",
+   "Twin.Inverse.plan"
+  ],
+  "Twin.Inverse.check._sunfold": [
+   "Twin.Inverse.check",
+   "Twin.Inverse.check.match_1",
+   "Twin.Inverse.freshRow",
+   "Twin.Inverse.freshRow._proof_1",
+   "Twin.Inverse.options",
+   "Twin.Inverse.plan"
+  ],
+  "Twin.Inverse.check._unsafe_rec": [
+   "Twin.Inverse.check._unsafe_rec",
+   "Twin.Inverse.check.match_1",
+   "Twin.Inverse.freshRow",
+   "Twin.Inverse.options",
+   "Twin.Inverse.plan"
+  ],
+  "Twin.Inverse.check.eq_1": [
+   "Twin.Inverse.check"
+  ],
+  "Twin.Inverse.check.eq_2": [
+   "Twin.Inverse.check",
+   "Twin.Inverse.freshRow",
+   "Twin.Inverse.freshRow._proof_1",
+   "Twin.Inverse.options",
+   "Twin.Inverse.plan"
+  ],
+  "Twin.Inverse.check.match_1": [],
+  "Twin.Inverse.demands": [
+   "Twin.Inverse.bad",
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.demands._proof_1_1",
+   "Twin.Inverse.options",
+   "Twin.Inverse.rows"
+  ],
+  "Twin.Inverse.demands._proof_1_1": [
+   "Twin.Inverse.bad",
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.options",
+   "Twin.Inverse.rows"
+  ],
+  "Twin.Inverse.diff": [
+   "Twin.Inverse.diff._f"
+  ],
+  "Twin.Inverse.diff._f": [
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.diff.match_1"
+  ],
+  "Twin.Inverse.diff._sunfold": [
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.diff",
+   "Twin.Inverse.diff.match_1"
+  ],
+  "Twin.Inverse.diff._unsafe_rec": [
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.diff._unsafe_rec",
+   "Twin.Inverse.diff.match_1"
+  ],
+  "Twin.Inverse.diff.eq_1": [
+   "Twin.Inverse.diff"
+  ],
+  "Twin.Inverse.diff.eq_2": [
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.diff"
+  ],
+  "Twin.Inverse.diff.match_1": [],
+  "Twin.Inverse.diff_ok": [
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.diff"
+  ],
+  "Twin.Inverse.freshRow": [
+   "Twin.Inverse.freshRow._proof_1",
+   "Twin.Inverse.options",
+   "Twin.Inverse.rows"
+  ],
+  "Twin.Inverse.freshRow._proof_1": [],
+  "Twin.Inverse.freshRow.eq_1": [
+   "Twin.Inverse.freshRow",
+   "Twin.Inverse.freshRow._proof_1",
+   "Twin.Inverse.options",
+   "Twin.Inverse.rows"
+  ],
+  "Twin.Inverse.lower": [
+   "Counter.Rules",
+   "Counter.loss",
+   "Twin.Inverse.freshRow",
+   "Twin.Inverse.freshRow._proof_1",
+   "Twin.Inverse.necessary",
+   "Twin.Inverse.options",
+   "Twin.Inverse.rows",
+   "Twin.Inverse.sound",
+   "Twin.Inverse.verified",
+   "Twin.moves"
+  ],
+  "Twin.Inverse.max_lower": [
+   "Counter.Rules",
+   "Counter.loss",
+   "Twin.Inverse.Hits",
+   "Twin.Inverse.max_lower._proof_1_1",
+   "Twin.Inverse.max_lower._proof_1_2",
+   "Twin.Inverse.necessary",
+   "Twin.Inverse.options",
+   "Twin.moves"
+  ],
+  "Twin.Inverse.max_lower._proof_1_1": [
+   "Twin.Inverse.rows"
+  ],
+  "Twin.Inverse.max_lower._proof_1_2": [
+   "Twin.Inverse.options"
+  ],
+  "Twin.Inverse.necessary": [
+   "Counter.Hit",
+   "Counter.Rules",
+   "Counter.loss",
+   "Twin.Inverse.Hits",
+   "Twin.Inverse.bad",
+   "Twin.Inverse.bitmap",
+   "Twin.Inverse.bits_eq",
+   "Twin.Inverse.bits_ok",
+   "Twin.Inverse.demands",
+   "Twin.Inverse.diff",
+   "Twin.Inverse.diff_ok",
+   "Twin.Inverse.necessary._proof_1_1",
+   "Twin.Inverse.necessary._proof_1_2",
+   "Twin.Inverse.necessary._proof_1_3",
+   "Twin.Inverse.options",
+   "Twin.Inverse.rows",
+   "Twin.moves"
+  ],
+  "Twin.Inverse.necessary._proof_1_1": [],
+  "Twin.Inverse.necessary._proof_1_2": [],
+  "Twin.Inverse.necessary._proof_1_3": [],
+  "Twin.Inverse.options": [
+   "Twin.Inverse.options.match_1"
+  ],
+  "Twin.Inverse.options.match_1": [],
+  "Twin.Inverse.pack": [
+   "Twin.Inverse.Hits",
+   "Twin.Inverse.options",
+   "Twin.Inverse.pack._proof_1_1"
+  ],
+  "Twin.Inverse.pack._proof_1_1": [],
+  "Twin.Inverse.plan": [],
+  "Twin.Inverse.rows": [],
+  "Twin.Inverse.sound": [
+   "Twin.Inverse.Hits",
+   "Twin.Inverse.check",
+   "Twin.Inverse.check.eq_2",
+   "Twin.Inverse.freshRow",
+   "Twin.Inverse.freshRow._proof_1",
+   "Twin.Inverse.options",
+   "Twin.Inverse.pack",
+   "Twin.Inverse.plan",
+   "Twin.Inverse.rows",
+   "Twin.Inverse.sound._proof_1_1",
+   "Twin.Inverse.sound._proof_1_6",
+   "Twin.Inverse.sound._simp_1_5"
+  ],
+  "Twin.Inverse.sound._proof_1_1": [],
+  "Twin.Inverse.sound._proof_1_6": [
+   "Twin.Inverse.plan"
+  ],
+  "Twin.Inverse.sound._simp_1_5": [],
+  "Twin.Inverse.verified": [
+   "Twin.Inverse.check",
+   "Twin.Inverse.verified._proof_1_1"
+  ],
+  "Twin.Inverse.verified._proof_1_1": [
+   "Twin.Inverse.check"
+  ],
+  "Twin.OptionLoss": [
+   "Twin.pattern"
+  ],
+  "Twin.ToFew.common": [
+   "Height13.Few.fixed",
+   "Height13.Few.offsets",
+   "Height13.image",
+   "Twin.base"
+  ],
+  "Twin.ToFew.common.eq_1": [
+   "Height13.Few.fixed",
+   "Height13.Few.offsets",
+   "Height13.image",
+   "Twin.ToFew.common",
+   "Twin.base"
+  ],
+  "Twin.ToFew.constants": [
+   "Twin.ToFew.common",
+   "Twin.ToFew.constants._proof_1_1"
+  ],
+  "Twin.ToFew.constants._proof_1_1": [
+   "Twin.ToFew.common"
+  ],
+  "Twin.ToFew.equality": [
+   "Height13.Few.fixed",
+   "Height13.Few.lift",
+   "Height13.Few.offsets",
+   "Height13.image",
+   "Height13.rule_eq",
+   "Ports.moves",
+   "PureExp.mem",
+   "Twin.ToFew.common",
+   "Twin.ToFew.equality._proof_1_1",
+   "Twin.ToFew.equality._proof_1_2",
+   "Twin.ToFew.steps",
+   "Twin.base",
+   "Twin.extra",
+   "Twin.moves",
+   "Twin.q"
+  ],
+  "Twin.ToFew.equality._proof_1_1": [],
+  "Twin.ToFew.equality._proof_1_2": [
+   "Twin.extra"
+  ],
+  "Twin.ToFew.family": [
+   "Height13.Few.block",
+   "Height13.Few.certificate",
+   "Height13.Few.fixed",
+   "Height13.Few.offsets",
+   "Height13.Few.zero",
+   "Height13.Member",
+   "PureExp.profile",
+   "Twin.ToFew.common",
+   "Twin.ToFew.constants",
+   "Twin.ToFew.equality",
+   "Twin.ToFew.family._proof_1_1",
+   "Twin.ToFew.family._proof_1_10",
+   "Twin.ToFew.family._proof_1_11",
+   "Twin.ToFew.family._proof_1_12",
+   "Twin.ToFew.family._proof_1_13",
+   "Twin.ToFew.family._proof_1_14",
+   "Twin.ToFew.family._proof_1_2",
+   "Twin.ToFew.family._proof_1_3",
+   "Twin.ToFew.family._proof_1_4",
+   "Twin.ToFew.family._proof_1_5",
+   "Twin.ToFew.family._proof_1_9",
+   "Twin.ToFew.family._simp_1_7",
+   "Twin.ToFew.family._simp_1_8",
+   "Twin.ToFew.game",
+   "Twin.ToFew.steps",
+   "Twin.certify"
+  ],
+  "Twin.ToFew.family._proof_1_1": [
+   "Twin.ToFew.common"
+  ],
+  "Twin.ToFew.family._proof_1_10": [
+   "Twin.ToFew.common"
+  ],
+  "Twin.ToFew.family._proof_1_11": [
+   "Twin.ToFew.common"
+  ],
+  "Twin.ToFew.family._proof_1_12": [
+   "Twin.ToFew.common"
+  ],
+  "Twin.ToFew.family._proof_1_13": [
+   "Twin.ToFew.common"
+  ],
+  "Twin.ToFew.family._proof_1_14": [
+   "Twin.ToFew.common"
+  ],
+  "Twin.ToFew.family._proof_1_2": [
+   "Height13.Few.block"
+  ],
+  "Twin.ToFew.family._proof_1_3": [
+   "Height13.Few.block"
+  ],
+  "Twin.ToFew.family._proof_1_4": [
+   "Height13.Few.block"
+  ],
+  "Twin.ToFew.family._proof_1_5": [
+   "Twin.ToFew.common"
+  ],
+  "Twin.ToFew.family._proof_1_9": [
+   "Twin.ToFew.common"
+  ],
+  "Twin.ToFew.family._simp_1_7": [],
+  "Twin.ToFew.family._simp_1_8": [],
+  "Twin.ToFew.feasible": [
+   "Height13.Feasible",
+   "Height13.Member",
+   "Height13.realize",
+   "PureExp.profile",
+   "PureExp.profile_least",
+   "PureExp.pure_profile",
+   "Twin.ToFew.family",
+   "Twin.ToFew.feasible._proof_1_1",
+   "Twin.ToFew.feasible._proof_1_2",
+   "Twin.ToFew.game",
+   "Twin.ToFew.steps"
+  ],
+  "Twin.ToFew.feasible._proof_1_1": [],
+  "Twin.ToFew.feasible._proof_1_2": [],
+  "Twin.ToFew.game": [
+   "Height13.Few.code",
+   "Twin.source"
+  ],
+  "Twin.ToFew.steps": [
+   "Twin.ToFew.common"
+  ],
+  "Twin.ToFew.steps.eq_1": [
+   "Twin.ToFew.common",
+   "Twin.ToFew.steps"
+  ],
+  "Twin.ToFour.common": [
+   "Height13.Four.fixed",
+   "Height13.Four.offsets",
+   "Height13.image",
+   "Twin.base"
+  ],
+  "Twin.ToFour.common.eq_1": [
+   "Height13.Four.fixed",
+   "Height13.Four.offsets",
+   "Height13.image",
+   "Twin.ToFour.common",
+   "Twin.base"
+  ],
+  "Twin.ToFour.constants": [
+   "Twin.ToFour.common",
+   "Twin.ToFour.constants._proof_1_1"
+  ],
+  "Twin.ToFour.constants._proof_1_1": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.equality": [
+   "Height13.Four.fixed",
+   "Height13.Four.lift",
+   "Height13.Four.offsets",
+   "Height13.image",
+   "Height13.rule_eq",
+   "Ports.moves",
+   "PureExp.mem",
+   "Twin.ToFour.common",
+   "Twin.ToFour.equality._proof_1_1",
+   "Twin.ToFour.equality._proof_1_2",
+   "Twin.ToFour.equality._proof_1_3",
+   "Twin.ToFour.equality._proof_1_4",
+   "Twin.ToFour.steps",
+   "Twin.base",
+   "Twin.extra",
+   "Twin.moves",
+   "Twin.q"
+  ],
+  "Twin.ToFour.equality._proof_1_1": [],
+  "Twin.ToFour.equality._proof_1_2": [
+   "Twin.extra"
+  ],
+  "Twin.ToFour.equality._proof_1_3": [
+   "Twin.extra"
+  ],
+  "Twin.ToFour.equality._proof_1_4": [
+   "Twin.extra"
+  ],
+  "Twin.ToFour.family": [
+   "Height13.Four.block",
+   "Height13.Four.certificate",
+   "Height13.Four.fixed",
+   "Height13.Four.offsets",
+   "Height13.Four.profile",
+   "Height13.Four.zero",
+   "Height13.Member",
+   "Twin.ToFour.common",
+   "Twin.ToFour.constants",
+   "Twin.ToFour.equality",
+   "Twin.ToFour.family._proof_1_1",
+   "Twin.ToFour.family._proof_1_10",
+   "Twin.ToFour.family._proof_1_11",
+   "Twin.ToFour.family._proof_1_12",
+   "Twin.ToFour.family._proof_1_13",
+   "Twin.ToFour.family._proof_1_14",
+   "Twin.ToFour.family._proof_1_15",
+   "Twin.ToFour.family._proof_1_16",
+   "Twin.ToFour.family._proof_1_17",
+   "Twin.ToFour.family._proof_1_18",
+   "Twin.ToFour.family._proof_1_19",
+   "Twin.ToFour.family._proof_1_2",
+   "Twin.ToFour.family._proof_1_20",
+   "Twin.ToFour.family._proof_1_21",
+   "Twin.ToFour.family._proof_1_22",
+   "Twin.ToFour.family._proof_1_23",
+   "Twin.ToFour.family._proof_1_3",
+   "Twin.ToFour.family._proof_1_4",
+   "Twin.ToFour.family._proof_1_5",
+   "Twin.ToFour.family._proof_1_9",
+   "Twin.ToFour.family._simp_1_7",
+   "Twin.ToFour.family._simp_1_8",
+   "Twin.ToFour.game",
+   "Twin.ToFour.steps",
+   "Twin.certify"
+  ],
+  "Twin.ToFour.family._proof_1_1": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_10": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_11": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_12": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_13": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_14": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_15": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_16": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_17": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_18": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_19": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_2": [
+   "Height13.Four.block"
+  ],
+  "Twin.ToFour.family._proof_1_20": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_21": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_22": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_23": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_3": [
+   "Height13.Four.block"
+  ],
+  "Twin.ToFour.family._proof_1_4": [
+   "Height13.Four.block"
+  ],
+  "Twin.ToFour.family._proof_1_5": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._proof_1_9": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.family._simp_1_7": [],
+  "Twin.ToFour.family._simp_1_8": [],
+  "Twin.ToFour.feasible": [
+   "Height13.Feasible",
+   "Height13.Four.profile",
+   "Height13.Four.profile_least",
+   "Height13.Four.pure_profile",
+   "Height13.Member",
+   "Height13.realize",
+   "Twin.ToFour.family",
+   "Twin.ToFour.feasible._proof_1_1",
+   "Twin.ToFour.feasible._proof_1_2",
+   "Twin.ToFour.game",
+   "Twin.ToFour.steps"
+  ],
+  "Twin.ToFour.feasible._proof_1_1": [],
+  "Twin.ToFour.feasible._proof_1_2": [],
+  "Twin.ToFour.game": [
+   "Height13.Four.code",
+   "Twin.source"
+  ],
+  "Twin.ToFour.steps": [
+   "Twin.ToFour.common"
+  ],
+  "Twin.ToFour.steps.eq_1": [
+   "Twin.ToFour.common",
+   "Twin.ToFour.steps"
+  ],
+  "Twin.ToSharp.common": [
+   "Height13.Sharp.fixed",
+   "Height13.Sharp.offsets",
+   "Height13.image",
+   "Twin.base"
+  ],
+  "Twin.ToSharp.common.eq_1": [
+   "Height13.Sharp.fixed",
+   "Height13.Sharp.offsets",
+   "Height13.image",
+   "Twin.ToSharp.common",
+   "Twin.base"
+  ],
+  "Twin.ToSharp.constants": [
+   "Twin.ToSharp.common",
+   "Twin.ToSharp.constants._proof_1_1"
+  ],
+  "Twin.ToSharp.constants._proof_1_1": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.equality": [
+   "Height13.Sharp.fixed",
+   "Height13.Sharp.lift",
+   "Height13.Sharp.offsets",
+   "Height13.image",
+   "Height13.rule_eq",
+   "Ports.moves",
+   "PureExp.mem",
+   "Twin.ToSharp.common",
+   "Twin.ToSharp.equality._proof_1_1",
+   "Twin.ToSharp.equality._proof_1_2",
+   "Twin.ToSharp.equality._proof_1_3",
+   "Twin.ToSharp.equality._proof_1_4",
+   "Twin.ToSharp.steps",
+   "Twin.base",
+   "Twin.extra",
+   "Twin.moves",
+   "Twin.q"
+  ],
+  "Twin.ToSharp.equality._proof_1_1": [],
+  "Twin.ToSharp.equality._proof_1_2": [
+   "Twin.extra"
+  ],
+  "Twin.ToSharp.equality._proof_1_3": [
+   "Twin.extra"
+  ],
+  "Twin.ToSharp.equality._proof_1_4": [
+   "Twin.extra"
+  ],
+  "Twin.ToSharp.family": [
+   "Height13.Four.profile",
+   "Height13.Member",
+   "Height13.Sharp.block",
+   "Height13.Sharp.certificate",
+   "Height13.Sharp.fixed",
+   "Height13.Sharp.offsets",
+   "Height13.Sharp.zero",
+   "Twin.ToSharp.common",
+   "Twin.ToSharp.constants",
+   "Twin.ToSharp.equality",
+   "Twin.ToSharp.family._proof_1_1",
+   "Twin.ToSharp.family._proof_1_10",
+   "Twin.ToSharp.family._proof_1_11",
+   "Twin.ToSharp.family._proof_1_12",
+   "Twin.ToSharp.family._proof_1_13",
+   "Twin.ToSharp.family._proof_1_14",
+   "Twin.ToSharp.family._proof_1_15",
+   "Twin.ToSharp.family._proof_1_16",
+   "Twin.ToSharp.family._proof_1_17",
+   "Twin.ToSharp.family._proof_1_18",
+   "Twin.ToSharp.family._proof_1_19",
+   "Twin.ToSharp.family._proof_1_2",
+   "Twin.ToSharp.family._proof_1_20",
+   "Twin.ToSharp.family._proof_1_21",
+   "Twin.ToSharp.family._proof_1_22",
+   "Twin.ToSharp.family._proof_1_23",
+   "Twin.ToSharp.family._proof_1_3",
+   "Twin.ToSharp.family._proof_1_4",
+   "Twin.ToSharp.family._proof_1_5",
+   "Twin.ToSharp.family._proof_1_9",
+   "Twin.ToSharp.family._simp_1_7",
+   "Twin.ToSharp.family._simp_1_8",
+   "Twin.ToSharp.game",
+   "Twin.ToSharp.steps",
+   "Twin.certify"
+  ],
+  "Twin.ToSharp.family._proof_1_1": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_10": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_11": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_12": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_13": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_14": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_15": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_16": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_17": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_18": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_19": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_2": [
+   "Height13.Sharp.block"
+  ],
+  "Twin.ToSharp.family._proof_1_20": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_21": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_22": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_23": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_3": [
+   "Height13.Sharp.block"
+  ],
+  "Twin.ToSharp.family._proof_1_4": [
+   "Height13.Sharp.block"
+  ],
+  "Twin.ToSharp.family._proof_1_5": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._proof_1_9": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.family._simp_1_7": [],
+  "Twin.ToSharp.family._simp_1_8": [],
+  "Twin.ToSharp.feasible": [
+   "Height13.Feasible",
+   "Height13.Four.profile",
+   "Height13.Four.profile_least",
+   "Height13.Four.pure_profile",
+   "Height13.Member",
+   "Height13.realize",
+   "Twin.ToSharp.family",
+   "Twin.ToSharp.feasible._proof_1_1",
+   "Twin.ToSharp.feasible._proof_1_2",
+   "Twin.ToSharp.game",
+   "Twin.ToSharp.steps"
+  ],
+  "Twin.ToSharp.feasible._proof_1_1": [],
+  "Twin.ToSharp.feasible._proof_1_2": [],
+  "Twin.ToSharp.game": [
+   "Height13.Sharp.code",
+   "Twin.source"
+  ],
+  "Twin.ToSharp.steps": [
+   "Twin.ToSharp.common"
+  ],
+  "Twin.ToSharp.steps.eq_1": [
+   "Twin.ToSharp.common",
+   "Twin.ToSharp.steps"
+  ],
+  "Twin.ToSolo.common": [
+   "Height13.Solo.fixed",
+   "Height13.Solo.offsets",
+   "Height13.image",
+   "Twin.base"
+  ],
+  "Twin.ToSolo.common.eq_1": [
+   "Height13.Solo.fixed",
+   "Height13.Solo.offsets",
+   "Height13.image",
+   "Twin.ToSolo.common",
+   "Twin.base"
+  ],
+  "Twin.ToSolo.constants": [
+   "Twin.ToSolo.common",
+   "Twin.ToSolo.constants._proof_1_1"
+  ],
+  "Twin.ToSolo.constants._proof_1_1": [
+   "Twin.ToSolo.common"
+  ],
+  "Twin.ToSolo.equality": [
+   "Height13.Solo.fixed",
+   "Height13.Solo.lift",
+   "Height13.Solo.offsets",
+   "Height13.image",
+   "Height13.rule_eq",
+   "Ports.moves",
+   "PureExp.mem",
+   "Twin.ToSolo.common",
+   "Twin.ToSolo.equality._proof_1_1",
+   "Twin.ToSolo.equality._proof_1_2",
+   "Twin.ToSolo.steps",
+   "Twin.base",
+   "Twin.extra",
+   "Twin.moves",
+   "Twin.q"
+  ],
+  "Twin.ToSolo.equality._proof_1_1": [],
+  "Twin.ToSolo.equality._proof_1_2": [
+   "Twin.extra"
+  ],
+  "Twin.ToSolo.family": [
+   "Height13.Member",
+   "Height13.Solo.block",
+   "Height13.Solo.certificate",
+   "Height13.Solo.fixed",
+   "Height13.Solo.offsets",
+   "Height13.Solo.zero",
+   "PureExp.profile",
+   "Twin.ToSolo.common",
+   "Twin.ToSolo.constants",
+   "Twin.ToSolo.equality",
+   "Twin.ToSolo.family._proof_1_1",
+   "Twin.ToSolo.family._proof_1_10",
+   "Twin.ToSolo.family._proof_1_11",
+   "Twin.ToSolo.family._proof_1_12",
+   "Twin.ToSolo.family._proof_1_13",
+   "Twin.ToSolo.family._proof_1_14",
+   "Twin.ToSolo.family._proof_1_2",
+   "Twin.ToSolo.family._proof_1_3",
+   "Twin.ToSolo.family._proof_1_4",
+   "Twin.ToSolo.family._proof_1_5",
+   "Twin.ToSolo.family._proof_1_9",
+   "Twin.ToSolo.family._simp_1_7",
+   "Twin.ToSolo.family._simp_1_8",
+   "Twin.ToSolo.game",
+   "Twin.ToSolo.steps",
+   "Twin.certify"
+  ],
+  "Twin.ToSolo.family._proof_1_1": [
+   "Twin.ToSolo.common"
+  ],
+  "Twin.ToSolo.family._proof_1_10": [
+   "Twin.ToSolo.common"
+  ],
+  "Twin.ToSolo.family._proof_1_11": [
+   "Twin.ToSolo.common"
+  ],
+  "Twin.ToSolo.family._proof_1_12": [
+   "Twin.ToSolo.common"
+  ],
+  "Twin.ToSolo.family._proof_1_13": [
+   "Twin.ToSolo.common"
+  ],
+  "Twin.ToSolo.family._proof_1_14": [
+   "Twin.ToSolo.common"
+  ],
+  "Twin.ToSolo.family._proof_1_2": [
+   "Height13.Solo.block"
+  ],
+  "Twin.ToSolo.family._proof_1_3": [
+   "Height13.Solo.block"
+  ],
+  "Twin.ToSolo.family._proof_1_4": [
+   "Height13.Solo.block"
+  ],
+  "Twin.ToSolo.family._proof_1_5": [
+   "Twin.ToSolo.common"
+  ],
+  "Twin.ToSolo.family._proof_1_9": [
+   "Twin.ToSolo.common"
+  ],
+  "Twin.ToSolo.family._simp_1_7": [],
+  "Twin.ToSolo.family._simp_1_8": [],
+  "Twin.ToSolo.feasible": [
+   "Height13.Feasible",
+   "Height13.Member",
+   "Height13.realize",
+   "PureExp.profile",
+   "PureExp.profile_least",
+   "PureExp.pure_profile",
+   "Twin.ToSolo.family",
+   "Twin.ToSolo.feasible._proof_1_1",
+   "Twin.ToSolo.feasible._proof_1_2",
+   "Twin.ToSolo.game",
+   "Twin.ToSolo.steps"
+  ],
+  "Twin.ToSolo.feasible._proof_1_1": [],
+  "Twin.ToSolo.feasible._proof_1_2": [],
+  "Twin.ToSolo.game": [
+   "Height13.Solo.code",
+   "Twin.source"
+  ],
+  "Twin.ToSolo.steps": [
+   "Twin.ToSolo.common"
+  ],
+  "Twin.ToSolo.steps.eq_1": [
+   "Twin.ToSolo.common",
+   "Twin.ToSolo.steps"
+  ],
+  "Twin.actual": [
+   "Counter.loss",
+   "Counter.plays",
+   "Counter.unique",
+   "Twin.moves",
+   "Twin.pattern",
+   "Twin.pattern_rules",
+   "Twin.positive"
+  ],
+  "Twin.alignment": [
+   "Counter.Tail",
+   "Counter.bit",
+   "Counter.carry",
+   "Counter.pulse",
+   "Counter.rest",
+   "Twin.alignment._proof_1_1",
+   "Twin.alignment._proof_1_2",
+   "Twin.anchors",
+   "Twin.at_col",
+   "Twin.bitCol",
+   "Twin.carryCol",
+   "Twin.fields",
+   "Twin.live",
+   "Twin.pattern",
+   "Twin.q",
+   "Twin.restCol",
+   "Twin.rigid",
+   "Twin.row",
+   "Twin.startCol"
+  ],
+  "Twin.alignment._proof_1_1": [],
+  "Twin.alignment._proof_1_2": [],
+  "Twin.all_options": [
+   "Counter.Hit",
+   "Counter.bit",
+   "Counter.carry",
+   "Counter.cin",
+   "Counter.cin.eq_1",
+   "Counter.lag",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.pulse_spec",
+   "Counter.rest",
+   "Counter.spaced",
+   "Twin.Bracket",
+   "Twin.OptionLoss",
+   "Twin.all_options._proof_1_1",
+   "Twin.base",
+   "Twin.blocked",
+   "Twin.blocked.eq_1",
+   "Twin.extra",
+   "Twin.longInput",
+   "Twin.long_ok",
+   "Twin.moves",
+   "Twin.pattern",
+   "Twin.q",
+   "Twin.row",
+   "Twin.row.eq_1",
+   "Twin.shortInput",
+   "Twin.short_ok",
+   "Twin.showRow",
+   "Twin.table"
+  ],
+  "Twin.all_options._proof_1_1": [
+   "Twin.q"
+  ],
+  "Twin.anchors": [],
+  "Twin.at_col": [
+   "Twin.at_col._proof_1_1",
+   "Twin.at_col._proof_1_2",
+   "Twin.pattern",
+   "Twin.q",
+   "Twin.row"
+  ],
+  "Twin.at_col._proof_1_1": [],
+  "Twin.at_col._proof_1_2": [],
+  "Twin.base": [],
+  "Twin.base_spec": [
+   "Twin.base",
+   "Twin.base_spec._proof_1_1"
+  ],
+  "Twin.base_spec._proof_1_1": [
+   "Twin.base"
+  ],
+  "Twin.bitCol": [],
+  "Twin.block_spec": [
+   "BinaryCut.transfer",
+   "Counter.Exact",
+   "Counter.Tail",
+   "PureGame.Least",
+   "PureGame.Pure",
+   "PureGame.Tail",
+   "R16.Bits",
+   "R16.Rep",
+   "R16.Table",
+   "R16.encode",
+   "Twin.block_spec._proof_1_1"
+  ],
+  "Twin.block_spec._proof_1_1": [],
+  "Twin.blocked": [
+   "Twin.base",
+   "Twin.longInput",
+   "Twin.shortInput"
+  ],
+  "Twin.blocked.eq_1": [
+   "Twin.base",
+   "Twin.blocked",
+   "Twin.longInput",
+   "Twin.shortInput"
+  ],
+  "Twin.carryCol": [],
+  "Twin.certify": [
+   "Height13.Member",
+   "Height13.growth",
+   "Ports.Test",
+   "Ports.Test.width",
+   "Ports.bridge",
+   "Ports.moves",
+   "Ports.value_bound",
+   "PureExp.mem",
+   "PureGame.IsSG",
+   "PureGame.Least",
+   "PureGame.Positive",
+   "PureGame.Pure",
+   "PureGame.unique",
+   "R16.Bits",
+   "R16.Hit",
+   "R16.Rep",
+   "R16.Table",
+   "R16.encode",
+   "Twin.block_spec",
+   "Twin.certify._proof_1_1",
+   "Twin.certify._proof_1_2",
+   "Twin.contains_one",
+   "Twin.moves",
+   "Twin.outcome",
+   "Twin.positive",
+   "Twin.source",
+   "Twin.source_out"
+  ],
+  "Twin.certify._proof_1_1": [
+   "R16.Table"
+  ],
+  "Twin.certify._proof_1_2": [
+   "R16.Table"
+  ],
+  "Twin.contains_one": [
+   "PureExp.mem",
+   "Twin.base",
+   "Twin.extra",
+   "Twin.moves"
+  ],
+  "Twin.distant": [
+   "Twin.live"
+  ],
+  "Twin.distant.eq_1": [
+   "Twin.distant",
+   "Twin.live"
+  ],
+  "Twin.exact_of_rules": [
+   "Counter.Exact",
+   "Counter.Rules",
+   "Counter.Tail",
+   "Counter.unique",
+   "Twin.exact_of_rules._proof_1_1",
+   "Twin.forced",
+   "Twin.moves",
+   "Twin.pattern",
+   "Twin.pattern_rules",
+   "Twin.period",
+   "Twin.positive",
+   "Twin.pure_period",
+   "Twin.q"
+  ],
+  "Twin.exact_of_rules._proof_1_1": [],
+  "Twin.explicit": [
+   "Counter.Exact",
+   "Counter.Rules",
+   "Counter.loss",
+   "Counter.plays",
+   "Twin.explicit._proof_1_1",
+   "Twin.explicit._proof_1_2",
+   "Twin.extra",
+   "Twin.move_spec",
+   "Twin.moves",
+   "Twin.outcome",
+   "Twin.positive"
+  ],
+  "Twin.explicit._proof_1_1": [
+   "Twin.moves"
+  ],
+  "Twin.explicit._proof_1_2": [
+   "Twin.moves"
+  ],
+  "Twin.extra": [
+   "Twin.q"
+  ],
+  "Twin.far_ok": [
+   "Counter.bit",
+   "Counter.carry",
+   "Counter.lag",
+   "Counter.pulse",
+   "Counter.rest",
+   "Twin.Bracket",
+   "Twin.anchors",
+   "Twin.bitCol",
+   "Twin.carryCol",
+   "Twin.distant",
+   "Twin.fields",
+   "Twin.live",
+   "Twin.q",
+   "Twin.readAt",
+   "Twin.restCol",
+   "Twin.row",
+   "Twin.startCol"
+  ],
+  "Twin.fields": [
+   "Counter.bit",
+   "Counter.carry",
+   "Counter.cin",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.rest",
+   "Counter.serial_eq",
+   "Twin.anchors",
+   "Twin.bitCol",
+   "Twin.carryCol",
+   "Twin.live",
+   "Twin.q",
+   "Twin.restCol",
+   "Twin.row",
+   "Twin.row_spec",
+   "Twin.showRow",
+   "Twin.startCol"
+  ],
+  "Twin.forced": [
+   "Counter.Rules",
+   "Counter.Tail",
+   "Counter.bit",
+   "Counter.bits",
+   "Counter.carry",
+   "Counter.marker",
+   "Counter.pulse",
+   "Counter.pulse_spec",
+   "Counter.rest",
+   "Counter.restrictTail",
+   "Counter.unique",
+   "Counter.val",
+   "Counter.words",
+   "Counter.wrap",
+   "Twin.alignment",
+   "Twin.anchors",
+   "Twin.at_col",
+   "Twin.bitCol",
+   "Twin.carryCol",
+   "Twin.fields",
+   "Twin.forced._proof_1_1",
+   "Twin.live",
+   "Twin.moves",
+   "Twin.pattern",
+   "Twin.pattern_rules",
+   "Twin.period",
+   "Twin.positive",
+   "Twin.q",
+   "Twin.restCol",
+   "Twin.row",
+   "Twin.startCol"
+  ],
+  "Twin.forced._proof_1_1": [
+   "Twin.q"
+  ],
+  "Twin.land": [
+   "Counter.lag",
+   "Twin.OptionLoss",
+   "Twin.at_col",
+   "Twin.land._proof_1_1",
+   "Twin.land._proof_1_2",
+   "Twin.land._proof_1_3",
+   "Twin.pattern",
+   "Twin.q",
+   "Twin.readAt",
+   "Twin.row"
+  ],
+  "Twin.land._proof_1_1": [],
+  "Twin.land._proof_1_2": [],
+  "Twin.land._proof_1_3": [],
+  "Twin.live": [
+   "Twin.anchors",
+   "Twin.bitCol",
+   "Twin.carryCol",
+   "Twin.negCol",
+   "Twin.passCol",
+   "Twin.restCol",
+   "Twin.startCol",
+   "Twin.zeroCol"
+  ],
+  "Twin.longInput": [
+   "Twin.bitCol",
+   "Twin.distant",
+   "Twin.q",
+   "Twin.startCol"
+  ],
+  "Twin.longInput.eq_1": [
+   "Twin.bitCol",
+   "Twin.distant",
+   "Twin.longInput",
+   "Twin.q",
+   "Twin.startCol"
+  ],
+  "Twin.long_ok": [
+   "Counter.bit",
+   "Counter.carry",
+   "Counter.lag",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.rest",
+   "Counter.rest_eq",
+   "Twin.Bracket",
+   "Twin.OptionLoss",
+   "Twin.anchors",
+   "Twin.bitCol",
+   "Twin.carryCol",
+   "Twin.distant",
+   "Twin.extra",
+   "Twin.far_ok",
+   "Twin.fields",
+   "Twin.land",
+   "Twin.live",
+   "Twin.longInput",
+   "Twin.long_ok._proof_1_1",
+   "Twin.long_ok._proof_1_4",
+   "Twin.long_ok._proof_1_5",
+   "Twin.q",
+   "Twin.readAt",
+   "Twin.readAt.eq_1",
+   "Twin.restCol",
+   "Twin.row",
+   "Twin.startCol"
+  ],
+  "Twin.long_ok._proof_1_1": [],
+  "Twin.long_ok._proof_1_4": [],
+  "Twin.long_ok._proof_1_5": [],
+  "Twin.move_spec": [
+   "Twin.base",
+   "Twin.base_spec",
+   "Twin.extra",
+   "Twin.move_spec._proof_1_1",
+   "Twin.move_spec._proof_1_3",
+   "Twin.move_spec._proof_1_4",
+   "Twin.move_spec._proof_1_5",
+   "Twin.move_spec._proof_1_6",
+   "Twin.move_spec._proof_1_7",
+   "Twin.move_spec._proof_1_8",
+   "Twin.moves",
+   "Twin.moves.eq_1",
+   "Twin.q"
+  ],
+  "Twin.move_spec._proof_1_1": [
+   "Twin.base"
+  ],
+  "Twin.move_spec._proof_1_3": [
+   "Twin.base",
+   "Twin.extra"
+  ],
+  "Twin.move_spec._proof_1_4": [
+   "Twin.base",
+   "Twin.extra"
+  ],
+  "Twin.move_spec._proof_1_5": [
+   "Twin.base",
+   "Twin.extra"
+  ],
+  "Twin.move_spec._proof_1_6": [
+   "Twin.base",
+   "Twin.extra"
+  ],
+  "Twin.move_spec._proof_1_7": [
+   "Twin.base",
+   "Twin.extra"
+  ],
+  "Twin.move_spec._proof_1_8": [
+   "Twin.base",
+   "Twin.extra"
+  ],
+  "Twin.moves": [
+   "Twin.base",
+   "Twin.extra"
+  ],
+  "Twin.moves.eq_1": [
+   "Twin.base",
+   "Twin.extra",
+   "Twin.moves"
+  ],
+  "Twin.negCol": [],
+  "Twin.outcome": [
+   "Counter.Exact",
+   "Counter.loss",
+   "Counter.plays",
+   "Twin.exact_of_rules",
+   "Twin.moves",
+   "Twin.period",
+   "Twin.positive"
+  ],
+  "Twin.passCol": [],
+  "Twin.pattern": [
+   "Twin.q",
+   "Twin.row"
+  ],
+  "Twin.pattern.eq_1": [
+   "Twin.pattern",
+   "Twin.q",
+   "Twin.row"
+  ],
+  "Twin.pattern_rules": [
+   "Counter.Hit",
+   "Counter.Rules",
+   "Twin.all_options",
+   "Twin.moves",
+   "Twin.pattern",
+   "Twin.pattern.eq_1",
+   "Twin.q",
+   "Twin.row"
+  ],
+  "Twin.period": [
+   "Twin.q"
+  ],
+  "Twin.period.eq_1": [
+   "Twin.period",
+   "Twin.q"
+  ],
+  "Twin.positive": [
+   "Twin.extra",
+   "Twin.move_spec",
+   "Twin.moves"
+  ],
+  "Twin.prev": [
+   "Twin.anchors",
+   "Twin.carryCol",
+   "Twin.live",
+   "Twin.restCol"
+  ],
+  "Twin.prev_ok": [
+   "Counter.bit",
+   "Counter.carry",
+   "Counter.lag",
+   "Counter.pulse",
+   "Counter.pulse_eq",
+   "Counter.rest",
+   "Twin.Bracket",
+   "Twin.anchors",
+   "Twin.bitCol",
+   "Twin.carryCol",
+   "Twin.fields",
+   "Twin.live",
+   "Twin.prev",
+   "Twin.q",
+   "Twin.readAt",
+   "Twin.restCol",
+   "Twin.row",
+   "Twin.startCol"
+  ],
+  "Twin.pure_period": [
+   "Counter.cin",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.rest",
+   "Counter.signals_repeat",
+   "Twin.at_col",
+   "Twin.pattern",
+   "Twin.period",
+   "Twin.period.eq_1",
+   "Twin.q",
+   "Twin.row",
+   "Twin.showRow"
+  ],
+  "Twin.q": [],
+  "Twin.readAt": [
+   "Counter.lag",
+   "Twin.row"
+  ],
+  "Twin.readAt.eq_1": [
+   "Counter.lag",
+   "Twin.readAt",
+   "Twin.row"
+  ],
+  "Twin.restCol": [],
+  "Twin.rigid": [
+   "Twin.anchors",
+   "Twin.live",
+   "Twin.q",
+   "Twin.rigid._proof_1_1"
+  ],
+  "Twin.rigid._proof_1_1": [
+   "Twin.anchors",
+   "Twin.live",
+   "Twin.q"
+  ],
+  "Twin.row": [
+   "Counter.cin",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.rest",
+   "Twin.showRow"
+  ],
+  "Twin.row.eq_1": [
+   "Counter.cin",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.rest",
+   "Twin.row",
+   "Twin.showRow"
+  ],
+  "Twin.row_spec": [
+   "Twin.anchors",
+   "Twin.bitCol",
+   "Twin.carryCol",
+   "Twin.live",
+   "Twin.q",
+   "Twin.restCol",
+   "Twin.row_spec._proof_1_1",
+   "Twin.row_spec._proof_1_2",
+   "Twin.showRow",
+   "Twin.startCol"
+  ],
+  "Twin.row_spec._proof_1_1": [
+   "Twin.live",
+   "Twin.q",
+   "Twin.showRow"
+  ],
+  "Twin.row_spec._proof_1_2": [
+   "Twin.anchors",
+   "Twin.showRow"
+  ],
+  "Twin.shortInput": [
+   "Twin.prev",
+   "Twin.q",
+   "Twin.showRow"
+  ],
+  "Twin.shortInput.eq_1": [
+   "Twin.prev",
+   "Twin.q",
+   "Twin.shortInput",
+   "Twin.showRow"
+  ],
+  "Twin.short_ok": [
+   "Counter.carry",
+   "Counter.cin",
+   "Counter.lag",
+   "Counter.old",
+   "Counter.pulse",
+   "Counter.rest",
+   "Twin.Bracket",
+   "Twin.OptionLoss",
+   "Twin.base",
+   "Twin.base_spec",
+   "Twin.land",
+   "Twin.prev",
+   "Twin.prev_ok",
+   "Twin.q",
+   "Twin.readAt",
+   "Twin.row",
+   "Twin.shortInput",
+   "Twin.short_ok._proof_1_1",
+   "Twin.short_ok._proof_1_2",
+   "Twin.short_ok._proof_1_7",
+   "Twin.short_ok._proof_1_8",
+   "Twin.showRow"
+  ],
+  "Twin.short_ok._proof_1_1": [
+   "Twin.q"
+  ],
+  "Twin.short_ok._proof_1_2": [
+   "Twin.q"
+  ],
+  "Twin.short_ok._proof_1_7": [],
+  "Twin.short_ok._proof_1_8": [],
+  "Twin.showRow": [
+   "Twin.anchors",
+   "Twin.bitCol",
+   "Twin.carryCol",
+   "Twin.negCol",
+   "Twin.passCol",
+   "Twin.restCol",
+   "Twin.startCol",
+   "Twin.zeroCol"
+  ],
+  "Twin.source": [
+   "Counter.loss",
+   "Twin.moves"
+  ],
+  "Twin.source_out": [
+   "Counter.Hit",
+   "Counter.Rules",
+   "Counter.loss",
+   "Counter.plays",
+   "PureExp.mem",
+   "R16.Hit",
+   "R16.Out",
+   "Twin.moves",
+   "Twin.positive",
+   "Twin.source",
+   "Twin.source_out._proof_1_1"
+  ],
+  "Twin.source_out._proof_1_1": [],
+  "Twin.startCol": [],
+  "Twin.table": [
+   "Twin.blocked",
+   "Twin.q",
+   "Twin.showRow",
+   "Twin.table._proof_1_1"
+  ],
+  "Twin.table._proof_1_1": [
+   "Twin.blocked",
+   "Twin.q",
+   "Twin.showRow"
+  ],
+  "Twin.zeroCol": [],
+  "_private.BinaryCut.0.BinaryCut.first": [
+   "R16.Table",
+   "_private.BinaryCut.0.BinaryCut.first._proof_1_1"
+  ],
+  "_private.BinaryCut.0.BinaryCut.first._proof_1_1": [],
+  "_private.BinaryCut.0.BinaryCut.overlap": [
+   "_private.BinaryCut.0.BinaryCut.overlap._proof_1_1"
+  ],
+  "_private.BinaryCut.0.BinaryCut.overlap._proof_1_1": [],
+  "_private.Counter.Digits.0.Counter.carries": [
+   "Counter.lag"
+  ],
+  "_private.Counter.Digits.0.Counter.frames": [
+   "Counter.bits",
+   "Counter.lag",
+   "Counter.lag.eq_1",
+   "Counter.val",
+   "Counter.window",
+   "_private.Counter.Digits.0.Counter.frames._proof_1_1",
+   "_private.Counter.Digits.0.Counter.window_add",
+   "_private.Counter.Digits.0.Counter.window_bound",
+   "_private.Counter.Digits.0.Counter.window_zero"
+  ],
+  "_private.Counter.Digits.0.Counter.frames._proof_1_1": [],
+  "_private.Counter.Digits.0.Counter.inputs": [
+   "Counter.window",
+   "_private.Counter.Digits.0.Counter.inputs._proof_1_1",
+   "_private.Counter.Digits.0.Counter.window_same"
+  ],
+  "_private.Counter.Digits.0.Counter.inputs._proof_1_1": [
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_add": [
+   "Counter.bits",
+   "Counter.val",
+   "Counter.val.eq_1",
+   "Counter.window",
+   "_private.Counter.Digits.0.Counter.window_add._proof_1_5",
+   "_private.Counter.Digits.0.Counter.window_add._proof_1_6",
+   "_private.Counter.Digits.0.Counter.window_add._proof_1_7",
+   "_private.Counter.Digits.0.Counter.window_succ"
+  ],
+  "_private.Counter.Digits.0.Counter.window_add._proof_1_5": [],
+  "_private.Counter.Digits.0.Counter.window_add._proof_1_6": [
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_add._proof_1_7": [
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_bound": [
+   "Counter.bits",
+   "Counter.val",
+   "Counter.val.eq_1",
+   "Counter.window",
+   "_private.Counter.Digits.0.Counter.window_bound._proof_1_5",
+   "_private.Counter.Digits.0.Counter.window_bound._proof_1_6",
+   "_private.Counter.Digits.0.Counter.window_succ"
+  ],
+  "_private.Counter.Digits.0.Counter.window_bound._proof_1_5": [
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_bound._proof_1_6": [
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_same": [
+   "Counter.window",
+   "_private.Counter.Digits.0.Counter.window_same._proof_1_1",
+   "_private.Counter.Digits.0.Counter.window_same._proof_1_2",
+   "_private.Counter.Digits.0.Counter.window_same._proof_1_3",
+   "_private.Counter.Digits.0.Counter.window_same._proof_1_4",
+   "_private.Counter.Digits.0.Counter.window_same._proof_1_5",
+   "_private.Counter.Digits.0.Counter.window_succ"
+  ],
+  "_private.Counter.Digits.0.Counter.window_same._proof_1_1": [
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_same._proof_1_2": [
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_same._proof_1_3": [
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_same._proof_1_4": [
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_same._proof_1_5": [
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_succ": [
+   "Counter.bits",
+   "Counter.val",
+   "Counter.val.eq_2",
+   "Counter.window"
+  ],
+  "_private.Counter.Digits.0.Counter.window_zero": [
+   "Counter.window",
+   "_private.Counter.Digits.0.Counter.window_succ",
+   "_private.Counter.Digits.0.Counter.window_zero._proof_1_1",
+   "_private.Counter.Digits.0.Counter.window_zero._proof_1_2"
+  ],
+  "_private.Counter.Digits.0.Counter.window_zero._proof_1_1": [],
+  "_private.Counter.Digits.0.Counter.window_zero._proof_1_2": [],
+  "_private.Counter.Game.0.List.map_unattach.match_1.eq_1": [],
+  "_private.Counter.Game.0.List.map_unattach.match_1.splitter": [],
+  "_private.Pullback.0.Height13.Few.block.match_1.eq_1": [
+   "Height13.Few.block.match_1"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_1.eq_2": [
+   "Height13.Few.block.match_1"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_1.eq_3": [
+   "Height13.Few.block.match_1"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_1.eq_4": [
+   "Height13.Few.block.match_1"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_1.eq_5": [
+   "Height13.Few.block.match_1"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_1.eq_6": [
+   "Height13.Few.block.match_1"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_1.eq_7": [
+   "Height13.Few.block.match_1"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_1.splitter": [],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_1": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_10": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_11": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_12": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_13": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_2": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_3": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_4": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_5": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_6": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_7": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_8": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.eq_9": [
+   "Height13.Few.block.match_3"
+  ],
+  "_private.Pullback.0.Height13.Few.block.match_3.splitter": [],
+  "_private.Rank.0.Rank.settle": [
+   "_private.Rank.0.Rank.settle._proof_1_1",
+   "_private.Rank.0.Rank.settle._proof_1_2",
+   "_private.Rank.0.Rank.settle._proof_1_3",
+   "_private.Rank.0.Rank.settle._proof_1_4",
+   "_private.Rank.0.Rank.settle._proof_1_5",
+   "_private.Rank.0.Rank.settle._proof_1_6",
+   "_private.Rank.0.Rank.settle._proof_1_7"
+  ],
+  "_private.Rank.0.Rank.settle._proof_1_1": [],
+  "_private.Rank.0.Rank.settle._proof_1_2": [],
+  "_private.Rank.0.Rank.settle._proof_1_3": [],
+  "_private.Rank.0.Rank.settle._proof_1_4": [],
+  "_private.Rank.0.Rank.settle._proof_1_5": [],
+  "_private.Rank.0.Rank.settle._proof_1_6": [],
+  "_private.Rank.0.Rank.settle._proof_1_7": [],
+  "_private.Rank.0.Rank.uniform": [
+   "_private.Rank.0.Rank.uniform._proof_1_1",
+   "_private.Rank.0.Rank.uniform._proof_1_2",
+   "_private.Rank.0.Rank.uniform._proof_1_3",
+   "_private.Rank.0.Rank.uniform._proof_1_4",
+   "_private.Rank.0.Rank.uniform._proof_1_5",
+   "_private.Rank.0.Rank.uniform._proof_1_6"
+  ],
+  "_private.Rank.0.Rank.uniform._proof_1_1": [],
+  "_private.Rank.0.Rank.uniform._proof_1_2": [],
+  "_private.Rank.0.Rank.uniform._proof_1_3": [],
+  "_private.Rank.0.Rank.uniform._proof_1_4": [],
+  "_private.Rank.0.Rank.uniform._proof_1_5": [],
+  "_private.Rank.0.Rank.uniform._proof_1_6": []
+ }
+}

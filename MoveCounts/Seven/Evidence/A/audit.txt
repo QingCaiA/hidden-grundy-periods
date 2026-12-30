@@ -1,0 +1,727 @@
+def PureGame.Positive : (Nat → Prop) → Prop :=
+fun S => ∀ (s : Nat), S s → 0 < s
+def PureGame.IsSG : (Nat → Prop) → (Nat → Nat) → Prop :=
+fun S g =>
+  ∀ (n : Nat), (∀ (s : Nat), S s → s ≤ n → g (n - s) ≠ g n) ∧ ∀ (v : Nat), v < g n → ∃ s, S s ∧ s ≤ n ∧ g (n - s) = v
+def PureGame.Pure.{u} : {α : Sort u} → (Nat → α) → Nat → Prop :=
+fun {α} f d => 0 < d ∧ ∀ (n : Nat), f (n + d) = f n
+def PureGame.Least.{u} : {α : Sort u} → (Nat → α) → Nat → Prop :=
+fun {α} f d => PureGame.Tail f d ∧ ∀ (p : Nat), PureGame.Tail f p → d ≤ p
+def PureGame.Tail.{u} : {α : Sort u} → (Nat → α) → Nat → Prop :=
+fun {α} f d => 0 < d ∧ ∃ N, ∀ (n : Nat), N ≤ n → f (n + d) = f n
+def PureGame.Rigidity.Prefix : (Nat → Prop) → List Nat → Prop :=
+fun S A => ∀ (s : Nat), s < 13 → (S s ↔ s ∈ A)
+def PureGame.Rigidity.Avoids : (Nat → Prop) → List Nat → Prop :=
+fun S F => ∀ (s : Nat), S s → ¬s % 13 ∈ F
+def PureGame.Rigidity.choice4 : List Nat :=
+[11, 8, 6, 5, 2]
+def PureGame.Rigidity.choices7 : List (List Nat) :=
+[[10, 8, 5, 3, 2], [10, 9, 8, 5, 3, 2], [11, 8, 5, 3, 2], [11, 9, 8, 5, 3, 2], [11, 10, 8, 5, 3, 2],
+  [11, 10, 9, 8, 5, 3, 2]]
+def Delay.ten : List Nat :=
+[10, 8, 5, 3, 2]
+def Delay.eleven : List Nat :=
+[11, 8, 5, 3, 2]
+def Delay.mem : List Nat → Nat → Prop :=
+fun A s => s ∈ A
+def Delay.Flip.g : Nat → Nat → Nat :=
+fun k => Delay.eval 13 Delay.Flip.V (Delay.label Delay.Flip.w k)
+def Delay.Flip.V : Delay.Table :=
+fun x =>
+  if x = 1 then PureGame.Rigidity.get [0, 0, 1, 1, 2, 2, 3, 0, 4, 1, 3, 2, 4]
+  else if x = 2 then PureGame.Rigidity.get [0, 0, 1, 1, 2, 2, 4, 0, 3, 1, 4, 2, 3] else fun x => 0
+def Delay.Flip.w : Delay.Schedule :=
+fun j x => if j % 2 = 0 then 1 else 2
+def Delay.Spec : (Nat → Nat) → Nat → Nat → Prop :=
+fun g p a => PureGame.Least g p ∧ Delay.From g p a ∧ (0 < a → g (a - 1 + p) ≠ g (a - 1))
+def Delay.P7 : Nat → List Nat :=
+fun r => if r = 6 ∨ r = 8 ∨ r = 10 ∨ r = 12 then [3, 4] else [PureGame.Rigidity.get PureGame.Rigidity.block7 r]
+def Height13.Covered : (Nat → Prop) → Nat → Nat → Prop :=
+fun S q r => ∀ (s : Nat), S s → s % 13 = r → Height13.Mirror S q s
+def Height13.Mirror : (Nat → Prop) → Nat → Nat → Prop :=
+fun S q s => ∃ t, S t ∧ (s + t = q ∨ q + t = s)
+def Delay.Hides : (Nat → Prop) → Nat → Nat → Prop :=
+fun W k c =>
+  0 < c ∧
+    PureGame.Pure W 13 ∧
+      PureGame.Least W 13 ∧
+        ∀ (N : Nat),
+          ∃ S g M p,
+            N ≤ M ∧
+              M ∈ S ∧
+                S.Nodup ∧
+                  S.length = k ∧
+                    (∀ (s : Nat), s ∈ S → 0 < s ∧ s ≤ M) ∧
+                      PureGame.IsSG (Delay.mem S) g ∧
+                        (fun i => g i = 0) = W ∧ PureGame.Pure g p ∧ PureGame.Least g p ∧ 2 ^ M ≤ p ^ c
+def Delay.From : {α : Type} → (Nat → α) → Nat → Nat → Prop :=
+fun {α} f p N => ∀ (n : Nat), N ≤ n → f (n + p) = f n
+def Seven.Live : Nat → Prop :=
+fun r => r = 6 ∨ r = 8 ∨ r = 10 ∨ r = 12
+structure Seven.Board (S : Nat → Prop) (g : Nat → Nat) : Prop
+number of parameters: 2
+fields:
+  Seven.Board.pos : PureGame.Positive S
+  Seven.Board.mex : PureGame.IsSG S g
+  Seven.Board.two : S 2
+  Seven.Board.safe : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]
+  Seven.Board.high : ∀ (n : Nat), 3 ≤ g n ↔ Seven.Live (n % 13)
+  Seven.Board.cycle : ∃ p, PureGame.Pure g p
+constructor:
+  Seven.Board.mk {S : Nat → Prop} {g : Nat → Nat} (pos : PureGame.Positive S) (mex : PureGame.IsSG S g) (two : S 2)
+    (safe : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]) (high : ∀ (n : Nat), 3 ≤ g n ↔ Seven.Live (n % 13))
+    (cycle : ∃ p, PureGame.Pure g p) : Seven.Board S g
+def Seven.Nine : (Nat → Prop) → Nat → Prop :=
+fun S a => 0 < a ∧ S (13 * a - 4) ∧ ∀ (t : Nat), S t → t % 13 = 9 → 13 * a - 4 ≤ t
+def Seven.Thin : (Nat → Prop) → Prop :=
+fun S => ∀ (u v : Nat), S u → S v → u ≠ 2 → v ≠ 2 → u % 13 = 2 ∨ u % 13 = 4 → v % 13 = 2 ∨ v % 13 = 4 → u = v
+def Seven.phase : Nat → Nat → Nat :=
+fun a i => if i / a % 2 = 0 then 3 else 4
+def Seven.Mixed : (Nat → Prop) → Nat → Nat → Prop :=
+fun S a b => ∀ (s : Nat), S s ↔ s ∈ Delay.ten ∨ s = 13 * a - 4 ∨ s = 13 * b + 4
+def Seven.Clean : Nat → Nat → Prop :=
+fun a t => ∀ (x : Nat), x < 26 * a → Delay.Flip.g a x ≠ Delay.Flip.g a (x + t)
+def Seven.Fits : Nat → Nat → Prop :=
+fun a t =>
+  t % 13 ∈ [3, 5, 8, 10] ∨
+    (∃ b, (t = 13 * b + 2 ∨ t + 2 = 13 * b) ∧ 2 * a ∣ b) ∨ ∃ b, (t = 13 * b + 4 ∨ t + 4 = 13 * b) ∧ 2 * a ∣ b + a
+PureGame.unique {S : Nat → Prop} {g h : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hh : PureGame.IsSG S h) : g = h
+'PureGame.unique' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.get_step (x j : Nat) (w : List Nat) :
+  PureGame.Rigidity.get (x :: w) (j + 1) = PureGame.Rigidity.get w j
+'PureGame.Rigidity.get_step' does not depend on any axioms
+PureGame.Rigidity.has_step (x y : Nat) (xs : List Nat) :
+  PureGame.Rigidity.has x (y :: xs) = (x == y || PureGame.Rigidity.has x xs)
+'PureGame.Rigidity.has_step' does not depend on any axioms
+PureGame.Rigidity.opts_step (n s : Nat) (w ss : List Nat) :
+  PureGame.Rigidity.opts n w (s :: ss) = PureGame.Rigidity.get w (n - s) :: PureGame.Rigidity.opts n w ss
+'PureGame.Rigidity.opts_step' does not depend on any axioms
+PureGame.Rigidity.seek_step (xs : List Nat) (k v : Nat) :
+  PureGame.Rigidity.seek xs (k + 1) v =
+    if PureGame.Rigidity.has v xs = true then PureGame.Rigidity.seek xs k (v + 1) else v
+'PureGame.Rigidity.seek_step' does not depend on any axioms
+PureGame.Rigidity.every_step (f : Nat → Bool) (k : Nat) :
+  PureGame.Rigidity.every f (k + 1) = (f k && PureGame.Rigidity.every f k)
+'PureGame.Rigidity.every_step' does not depend on any axioms
+PureGame.Rigidity.allMoves_step (f : Nat → Bool) (s : Nat) (ss : List Nat) :
+  PureGame.Rigidity.allMoves f (s :: ss) = (f s && PureGame.Rigidity.allMoves f ss)
+'PureGame.Rigidity.allMoves_step' does not depend on any axioms
+PureGame.Rigidity.visit_step (k n : Nat) (w A : List Nat) :
+  PureGame.Rigidity.visit (k + 1) n w A =
+    have xs := PureGame.Rigidity.opts n w A;
+    have m := PureGame.Rigidity.seek xs 13 0;
+    have u := w ++ [m];
+    !PureGame.Rigidity.has m xs &&
+          (PureGame.Rigidity.criterion (n + 1) u A || PureGame.Rigidity.exception (n + 1) u A) &&
+        PureGame.Rigidity.visit k (n + 1) u ((n + 1) :: A) &&
+      PureGame.Rigidity.visit k (n + 1) u A
+'PureGame.Rigidity.visit_step' does not depend on any axioms
+PureGame.Rigidity.get_append {w : List Nat} (v i : Nat) (h : i < w.length) :
+  PureGame.Rigidity.get (w ++ [v]) i = PureGame.Rigidity.get w i
+'PureGame.Rigidity.get_append' depends on axioms: [propext]
+PureGame.Rigidity.get_last (w : List Nat) (v : Nat) : PureGame.Rigidity.get (w ++ [v]) w.length = v
+'PureGame.Rigidity.get_last' does not depend on any axioms
+PureGame.Rigidity.word_extend {w : List Nat} {g : Nat → Nat} {n v : Nat} (hw : PureGame.Rigidity.Word w g n)
+  (hv : v = g n) : PureGame.Rigidity.Word (w ++ [v]) g (n + 1)
+'PureGame.Rigidity.word_extend' depends on axioms: [propext]
+PureGame.Rigidity.has_opts {n : Nat} {w A : List Nat} {v : Nat} :
+  PureGame.Rigidity.has v (PureGame.Rigidity.opts n w A) = true ↔ ∃ s, s ∈ A ∧ PureGame.Rigidity.get w (n - s) = v
+'PureGame.Rigidity.has_opts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.seek_min {xs : List Nat} {k v y : Nat} (hv : v ≤ y) (hy : PureGame.Rigidity.has y xs = false) :
+  PureGame.Rigidity.seek xs k v ≤ y
+'PureGame.Rigidity.seek_min' does not depend on any axioms
+PureGame.Rigidity.computed_mex {S : Nat → Prop} {g : Nat → Nat} {n : Nat} {w A : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hw : PureGame.Rigidity.Word w g n) (ha : PureGame.Rigidity.Moves A S n)
+  (hm :
+    PureGame.Rigidity.has (PureGame.Rigidity.seek (PureGame.Rigidity.opts n w A) 13 0) (PureGame.Rigidity.opts n w A) =
+      false) :
+  PureGame.Rigidity.seek (PureGame.Rigidity.opts n w A) 13 0 = g n
+'PureGame.Rigidity.computed_mex' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.extract {S : Nat → Prop} {g : Nat → Nat} {d k n : Nat} {w A : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hw : PureGame.Rigidity.Word w g n) (ha : PureGame.Rigidity.Moves A S n) (lo : n < d)
+  (hi : d ≤ n + k) (h : PureGame.Rigidity.visit k n w A = true) :
+  ∃ u B,
+    PureGame.Rigidity.Word u g d ∧
+      PureGame.Rigidity.Moves B S (d - 1) ∧
+        (PureGame.Rigidity.criterion d u B = true ∨ PureGame.Rigidity.exception d u B = true)
+'PureGame.Rigidity.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.every_spec {f : Nat → Bool} {k : Nat} :
+  PureGame.Rigidity.every f k = true ↔ ∀ (i : Nat), i < k → f i = true
+'PureGame.Rigidity.every_spec' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.moves_spec {f : Nat → Bool} {A : List Nat} :
+  PureGame.Rigidity.allMoves f A = true ↔ ∀ (s : Nat), s ∈ A → f s = true
+'PureGame.Rigidity.moves_spec' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.zero_mod {g : Nat → Nat} {d : Nat} (hp : PureGame.Pure (fun i => g i = 0) d) (n : Nat) :
+  g (n % d) = 0 ↔ g n = 0
+'PureGame.Rigidity.zero_mod' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.safe_of_move {S : Nat → Prop} {g : Nat → Nat} {d : Nat} {w : List Nat} {s : Nat}
+  (hg : PureGame.IsSG S g) (hp : PureGame.Pure (fun i => g i = 0) d) (hw : PureGame.Rigidity.Word w g d) (ss : S s) :
+  PureGame.Rigidity.safe d w s = true
+'PureGame.Rigidity.safe_of_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.cyclic_separation {S : Nat → Prop} {g : Nat → Nat} {d : Nat} {w A : List Nat} (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun i => g i = 0) d) (hw : PureGame.Rigidity.Word w g d)
+  (ha : PureGame.Rigidity.Moves A S (d - 1)) (hc : PureGame.Rigidity.criterion d w A = true) (i s : Nat) (ss : S s) :
+  g (i % d) ≠ g ((i + s) % d)
+'PureGame.Rigidity.cyclic_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.cyclic_pure {S : Nat → Prop} {g : Nat → Nat} {d : Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hd : 0 < d) (he : ∀ (i s : Nat), S s → g (i % d) ≠ g ((i + s) % d)) : PureGame.Pure g d
+'PureGame.Rigidity.cyclic_pure' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.small_cases {S : Nat → Prop} {g : Nat → Nat} {d : Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hp : PureGame.Pure (fun i => g i = 0) d) (hd : d ≤ 13)
+  (checked : PureGame.Rigidity.visit 13 0 [] [] = true) :
+  PureGame.Pure g d ∨
+    ∃ w A, PureGame.Rigidity.Word w g d ∧ PureGame.Rigidity.Moves A S (d - 1) ∧ PureGame.Rigidity.exception d w A = true
+'PureGame.Rigidity.small_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.checked : PureGame.Rigidity.visit 13 0 [] [] = true
+'PureGame.Rigidity.checked' does not depend on any axioms
+PureGame.rigidity {S : Nat → Prop} {g : Nat → Nat} {d : Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) d) (hd : d ≤ 12) : PureGame.Pure g d
+'PureGame.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.pure_mod {g : Nat → Nat} {d : Nat} (hp : PureGame.Pure g d) (n : Nat) : g (n % d) = g n
+'PureGame.Rigidity.pure_mod' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.pure_iff {S : Nat → Prop} {g : Nat → Nat} {d : Nat} {w : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hd : 0 < d) (hw : PureGame.Rigidity.Word w g d) :
+  PureGame.Pure g d ↔ ∀ (s : Nat), S s → PureGame.Rigidity.proper d w (s % d) = true
+'PureGame.Rigidity.pure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.exception_cases {w A : List Nat} (he : PureGame.Rigidity.exception 13 w A = true) :
+  w = PureGame.Rigidity.block7 ∧ A ∈ PureGame.Rigidity.choices7 ∨
+    w = PureGame.Rigidity.block4 ∧ A = PureGame.Rigidity.choice4
+'PureGame.Rigidity.exception_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.prefix_of_moves {S : Nat → Prop} {A : List Nat} (ha : PureGame.Rigidity.Moves A S (13 - 1)) :
+  PureGame.Rigidity.Prefix S A
+'PureGame.Rigidity.prefix_of_moves' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.losses_of_word {g : Nat → Nat} {w : List Nat} {j : Nat} (hp : PureGame.Pure (fun n => g n = 0) 13)
+  (hw : PureGame.Rigidity.Word w g 13)
+  (hz : ∀ (i : Fin 13), PureGame.Rigidity.get w ↑i = 0 ↔ ↑i = 0 ∨ ↑i = 1 ∨ ↑i = j) : PureGame.Rigidity.Losses g j
+'PureGame.Rigidity.losses_of_word' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.conflicts {S : Nat → Prop} {g : Nat → Nat} {w : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hp : PureGame.Pure (fun n => g n = 0) 13) (hw : PureGame.Rigidity.Word w g 13)
+  (P : Nat → Prop)
+  (hc : ∀ (r : Fin 13), PureGame.Rigidity.safe 13 w ↑r = true → (PureGame.Rigidity.proper 13 w ↑r = false ↔ P ↑r)) :
+  ¬PureGame.Pure g 13 ↔ ∃ s, S s ∧ P (s % 13)
+'PureGame.Rigidity.conflicts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.conflicts7 {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) 13) (hw : PureGame.Rigidity.Word PureGame.Rigidity.block7 g 13) :
+  ¬PureGame.Pure g 13 ↔ ∃ s, S s ∧ (s % 13 = 4 ∨ s % 13 = 9)
+'PureGame.Rigidity.conflicts7' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.conflicts4 {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) 13) (hw : PureGame.Rigidity.Word PureGame.Rigidity.block4 g 13) :
+  ¬PureGame.Pure g 13 ↔ ∃ s, S s ∧ (s % 13 = 6 ∨ s % 13 = 7)
+'PureGame.Rigidity.conflicts4' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.boundary13_iff {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) 13) :
+  ¬PureGame.Pure g 13 ↔
+    (PureGame.Rigidity.Losses g 7 ∧
+        PureGame.Rigidity.Word PureGame.Rigidity.block7 g 13 ∧
+          (∃ A, A ∈ PureGame.Rigidity.choices7 ∧ PureGame.Rigidity.Prefix S A) ∧ ∃ s, S s ∧ (s % 13 = 4 ∨ s % 13 = 9)) ∨
+      PureGame.Rigidity.Losses g 4 ∧
+        PureGame.Rigidity.Word PureGame.Rigidity.block4 g 13 ∧ PureGame.Rigidity.Prefix S PureGame.Rigidity.choice4
+'PureGame.boundary13_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.boundary13 {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) 13) (hne : ¬PureGame.Pure g 13) :
+  ((∀ (n : Nat), g n = 0 ↔ n % 13 = 0 ∨ n % 13 = 1 ∨ n % 13 = 7) ∧
+      ∃ A, A ∈ PureGame.Rigidity.choices7 ∧ ∀ (s : Nat), s < 13 → (S s ↔ s ∈ A)) ∨
+    (∀ (n : Nat), g n = 0 ↔ n % 13 = 0 ∨ n % 13 = 1 ∨ n % 13 = 4) ∧ ∀ (s : Nat), s < 13 → (S s ↔ s ∈ [11, 8, 6, 5, 2])
+'PureGame.boundary13' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.verify7 (A : List Nat) :
+  A ∈ PureGame.Rigidity.choices7 → PureGame.Rigidity.Verifies A PureGame.Rigidity.block7
+'PureGame.Rigidity.verify7' does not depend on any axioms
+PureGame.Rigidity.verify4 : PureGame.Rigidity.Verifies PureGame.Rigidity.choice4 PureGame.Rigidity.block4
+'PureGame.Rigidity.verify4' does not depend on any axioms
+PureGame.Rigidity.word_of_prefix {S : Nat → Prop} {g : Nat → Nat} {A w : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (ha : PureGame.Rigidity.Prefix S A) (hv : PureGame.Rigidity.Verifies A w) :
+  PureGame.Rigidity.Word w g 13
+'PureGame.Rigidity.word_of_prefix' depends on axioms: [propext, Quot.sound]
+PureGame.Rigidity.pure_outcome_iff {S : Nat → Prop} {g : Nat → Nat} {w : List Nat} {d : Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hd : 0 < d) (hw : PureGame.Rigidity.Word w g d) :
+  PureGame.Pure (fun n => g n = 0) d ↔ ∀ (s : Nat), S s → PureGame.Rigidity.safe d w (s % d) = true
+'PureGame.Rigidity.pure_outcome_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Rigidity.avoids_iff {S : Nat → Prop} {g : Nat → Nat} {w F : List Nat} (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hw : PureGame.Rigidity.Word w g 13)
+  (hf : ∀ (i : Fin 13), PureGame.Rigidity.safe 13 w ↑i = true ↔ ¬↑i ∈ F) :
+  PureGame.Pure (fun n => g n = 0) 13 ↔ PureGame.Rigidity.Avoids S F
+'PureGame.Rigidity.avoids_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.classify13 {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g) :
+  PureGame.Pure (fun n => g n = 0) 13 ∧ ¬PureGame.Pure g 13 ↔
+    ((∃ A, A ∈ PureGame.Rigidity.choices7 ∧ PureGame.Rigidity.Prefix S A) ∧
+        PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12] ∧ ∃ s, S s ∧ (s % 13 = 4 ∨ s % 13 = 9)) ∨
+      PureGame.Rigidity.Prefix S PureGame.Rigidity.choice4 ∧ PureGame.Rigidity.Avoids S [0, 1, 3, 4, 9, 10, 12]
+'PureGame.classify13' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.second_divides {p : Nat} (hp : PureGame.Tail PureGame.second p) : 13 ∣ p
+'PureGame.second_divides' depends on axioms: [propext, Quot.sound]
+PureGame.second_profile : PureGame.Pure PureGame.second 13 ∧ PureGame.Least PureGame.second 13
+'PureGame.second_profile' depends on axioms: [propext, Quot.sound]
+PureGame.Other.mex {k : Nat} (hk : 0 < k) : PureGame.IsSG (PureGame.other k) (PureGame.Other.value k)
+'PureGame.Other.mex' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.Other.outcome (k : Nat) : (fun n => PureGame.Other.value k n = 0) = PureGame.second
+'PureGame.Other.outcome' depends on axioms: [propext, Quot.sound]
+PureGame.Other.periodic {k : Nat} (hk : 0 < k) : PureGame.Pure (PureGame.Other.value k) (13 * k)
+'PureGame.Other.periodic' depends on axioms: [propext, Quot.sound]
+PureGame.Other.minimal {k : Nat} (hk : 0 < k) : PureGame.Least (PureGame.Other.value k) (13 * k)
+'PureGame.Other.minimal' depends on axioms: [propext, Quot.sound]
+PureGame.other_realization {k : Nat} (hk : 0 < k) :
+  ∃ g,
+    PureGame.Positive (PureGame.other k) ∧
+      PureGame.Bounded (PureGame.other k) ∧
+        PureGame.IsSG (PureGame.other k) g ∧
+          (fun n => g n = 0) = PureGame.second ∧
+            PureGame.Pure g (13 * k) ∧ PureGame.Least g (13 * k) ∧ ∀ (n : Nat), g n ≤ 4
+'PureGame.other_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.five_isSG {S : Nat → Prop} (hs : ∀ (s : Nat), S s ↔ s ∈ [11, 8, 6, 5, 2]) : PureGame.IsSG S PureGame.fiveValue
+'PureGame.five_isSG' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.five_formula {S : Nat → Prop} {g : Nat → Nat} (hs : ∀ (s : Nat), S s ↔ s ∈ [11, 8, 6, 5, 2])
+  (hg : PureGame.IsSG S g) : g = PureGame.fiveValue
+'PureGame.five_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureGame.five_tail {S : Nat → Prop} {g : Nat → Nat} (hs : ∀ (s : Nat), S s ↔ s ∈ [11, 8, 6, 5, 2])
+  (hg : PureGame.IsSG S g) : PureGame.Tail g 13
+'PureGame.five_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.back_mod {B n s : Nat} (hb : 0 < B) (h : s ≤ n) : (n - s) % B = (n % B + B - s % B) % B
+'Delay.back_mod' depends on axioms: [propext, Quot.sound]
+Delay.palette {B H : Nat} {F R w : List Nat} {P : Nat → List Nat} {S : Nat → Prop} {g : Nat → Nat} (hb : 0 < B)
+  (hs : PureGame.Positive S) (hg : PureGame.IsSG S g) (hw : PureGame.Rigidity.Word w g B)
+  (hf : ∀ (s : Nat), s ∈ F → S s) (hr : ∀ (s : Nat), S s → s % B ∈ R) (hc : Delay.Test B H F R w P) (n : Nat) :
+  min (g n) H ∈ P (n % B)
+'Delay.palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.two_edges {a b x y z : Nat} (hx : x = a ∨ x = b) (hy : y = a ∨ y = b) (hz : z = a ∨ z = b) (h₁ : x ≠ y)
+  (h₂ : y ≠ z) : x = z
+'Delay.two_edges' depends on axioms: [propext, Quot.sound]
+Delay.swap_bound {g : Nat → Nat} {S : Nat → Prop} {B a b u v q : Nat} (hg : PureGame.IsSG S g) (hb : 0 < B) (hq : 0 < q)
+  (edge : S (B * q + v - u)) (dir : u ≤ B * q + v) (bits : ∀ (i : Nat), g (B * i + u) = a ∨ g (B * i + u) = b)
+  (copy : ∀ (i : Nat), g (B * i + v) = g (B * i + u))
+  (key : ∀ (i j : Nat), g (B * i + u) = g (B * j + u) → ∀ (r : Nat), r < B → g (B * i + r) = g (B * j + r)) :
+  PureGame.Pure g (B * (2 * q))
+'Delay.swap_bound' depends on axioms: [propext, Quot.sound]
+Delay.test4 : Delay.Test 13 4 Delay.F4 Delay.R4 PureGame.Rigidity.block4 Delay.P4
+'Delay.test4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.test7 (A : List Nat) :
+  A ∈ PureGame.Rigidity.choices7 → Delay.Test 13 4 A Delay.R7 PureGame.Rigidity.block7 Delay.P7
+'Delay.test7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.base4 {S : Nat → Prop} (a : PureGame.Rigidity.Prefix S PureGame.Rigidity.choice4)
+  (b : PureGame.Rigidity.Avoids S [0, 1, 3, 4, 9, 10, 12]) : Delay.Base S Delay.F4 Delay.R4
+'Delay.base4' depends on axioms: [propext, Quot.sound]
+Delay.base7 {S : Nat → Prop} {A : List Nat} (a : A ∈ PureGame.Rigidity.choices7) (b : PureGame.Rigidity.Prefix S A)
+  (c : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]) : Delay.Base S A Delay.R7
+'Delay.base7' depends on axioms: [propext, Quot.sound]
+Delay.unchanged4 {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (b : Delay.Base S Delay.F4 Delay.R4) (none : ∀ (s : Nat), S s → s % 13 ≠ 7) : g = PureGame.fiveValue
+'Delay.unchanged4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.pal4 {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (b : Delay.Base S Delay.F4 Delay.R4) (hw : PureGame.Rigidity.Word PureGame.Rigidity.block4 g 13)
+  (cap : ∀ (n : Nat), g n ≤ 4) (i r : Nat) (hr : r < 13) : g (13 * i + r) ∈ Delay.P4 r
+'Delay.pal4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.pal7 {S : Nat → Prop} {g : Nat → Nat} {A : List Nat} (ha : A ∈ PureGame.Rigidity.choices7)
+  (hs : PureGame.Positive S) (hg : PureGame.IsSG S g) (b : Delay.Base S A Delay.R7)
+  (hw : PureGame.Rigidity.Word PureGame.Rigidity.block7 g 13) (cap : ∀ (n : Nat), g n ≤ 4) (i r : Nat) (hr : r < 13) :
+  g (13 * i + r) ∈ Delay.P7 r
+'Delay.pal7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.along {S : Nat → Prop} {g : Nat → Nat} {x y s : Nat} (hg : PureGame.IsSG S g) (hs : S s) (eq : x + s = y) :
+  g x ≠ g y
+'Delay.along' depends on axioms: [propext, Quot.sound]
+Delay.lock4 {S : Nat → Prop} {g : Nat → Nat} {s : Nat} (hg : PureGame.IsSG S g) (six : S 6) (move : S s)
+  (mod : s % 13 = 7) (rows : ∀ (i r : Nat), r < 13 → g (13 * i + r) ∈ Delay.P4 r) : PureGame.Pure g (s + 6)
+'Delay.lock4' depends on axioms: [propext, Quot.sound]
+Delay.lock7 {S : Nat → Prop} {g : Nat → Nat} {s : Nat} (hg : PureGame.IsSG S g) (two : S 2) (move : S s)
+  (mod : s % 13 = 4 ∨ s % 13 = 9) (four : s ≠ 4) (rows : ∀ (i r : Nat), r < 13 → g (13 * i + r) ∈ Delay.P7 r) :
+  s % 13 = 4 ∧ PureGame.Pure g (2 * (s - 4)) ∨ s % 13 = 9 ∧ PureGame.Pure g (2 * (s + 4))
+'Delay.lock7' depends on axioms: [propext, Quot.sound]
+Delay.asTail {g : Nat → Nat} {p : Nat} (h : PureGame.Pure g p) : PureGame.Tail g p
+'Delay.asTail' does not depend on any axioms
+Delay.fiveTail : PureGame.Tail PureGame.fiveValue 13
+'Delay.fiveTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.low_structure {S : Nat → Prop} {g : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) 13) (cap : ∀ (n : Nat), g n ≤ 4) :
+  PureGame.Pure g 13 ∨
+    g = PureGame.fiveValue ∨
+      (∃ s, S s ∧ s % 13 = 7 ∧ PureGame.Pure g (s + 6)) ∨
+        (∃ s, S s ∧ s % 13 = 4 ∧ PureGame.Pure g (2 * (s - 4))) ∨ ∃ s, S s ∧ s % 13 = 9 ∧ PureGame.Pure g (2 * (s + 4))
+'Delay.low_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.low_bound {S : Nat → Prop} {g : Nat → Nat} {M : Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hp : PureGame.Pure (fun n => g n = 0) 13) (cap : ∀ (n : Nat), g n ≤ 4) (m : ∀ (s : Nat), S s → s ≤ M) :
+  ∃ p, PureGame.Tail g p ∧ (p = 13 ∨ p ≤ 2 * M + 8)
+'Delay.low_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.on_row (w : Delay.Schedule) {k j t : Nat} (h : t < k) : Delay.label w k (k * j + t) = w j (decide (t = 0))
+'Delay.on_row' depends on axioms: [propext, Quot.sound]
+Delay.reduce_width {k t : Nat} (h : t < k) : ∃ u v, 0 < u ∧ u ≤ 4 ∧ Delay.Close k t u v
+'Delay.reduce_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.local_view (w : Delay.Schedule) {k t u v : Nat} (c : Delay.Close k t u v) (j a z b : Nat) (hz : z ≤ 1)
+  (hb : b ≤ 1) :
+  Delay.back (Delay.label w k) (k * j + t + z) (k * a + b) = Delay.back (Delay.label w u) (u * j + v + z) (u * a + b)
+'Delay.local_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.same_frame (w : Delay.Schedule) {k t u v : Nat} (c : Delay.Close k t u v) (j a b : Nat) (hb : b ≤ 1) :
+  Delay.frame (Delay.label w k) (k * j + t) (k * a + b) = Delay.frame (Delay.label w u) (u * j + v) (u * a + b)
+'Delay.same_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.stretch {w : Delay.Schedule} {a b : Nat} (hb : b ≤ 1) {P : Delay.Frame → Prop}
+  (small : ∀ (k : Nat), 0 < k → k ≤ 4 → ∀ (i : Nat), P (Delay.frame (Delay.label w k) i (k * a + b))) {k : Nat}
+  (hk : 0 < k) (i : Nat) : P (Delay.frame (Delay.label w k) i (k * a + b))
+'Delay.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.repeat_labels {w : Delay.Schedule} {m h : Nat} (period : Delay.From w h m) {k : Nat} (hk : 0 < k) :
+  Delay.From (Delay.label w k) (k * h) (k * m)
+'Delay.repeat_labels' depends on axioms: [propext]
+Delay.repeat_frame {L : Nat → Nat} {m p q : Nat} (period : Delay.From L p m) (i : Nat) (hi : m + q + 1 ≤ i) :
+  Delay.frame L (i + p) q = Delay.frame L i q
+'Delay.repeat_frame' depends on axioms: [propext, Quot.sound]
+Delay.sampled {w : Delay.Schedule} {a b m h : Nat} {T : List Delay.Frame} (hb : b ≤ 1) (hh : 0 < h)
+  (per : Delay.From w h m) (sample : Delay.Sample w a b m h T) {k : Nat} (hk : 0 < k) (i : Nat) :
+  Delay.frame (Delay.label w k) i (k * a + b) ∈ T
+'Delay.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.index {B i r : Nat} (V : Delay.Table) (L : Nat → Nat) (hr : r < B) : Delay.eval B V L (B * i + r) = V (L i) r
+'Delay.index' depends on axioms: [propext, Quot.sound]
+Delay.backward {B n c i q s : Nat} {V : Delay.Table} {L : Nat → Nat} (live : ∀ (x : Nat), L x ≠ 0) (hc : c < B)
+  (eq : n + B * q = B * i + c + s) (v : Nat) : Delay.rd V (Delay.back L i q) c v ↔ s ≤ n ∧ Delay.eval B V L (n - s) = v
+'Delay.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.reached {B D q i r : Nat} {F : List Nat} {V : Delay.Table} {L : Nat → Nat} (hd : D < B) (hq : 0 < q) (hr : r < B)
+  (hf : ∀ (s : Nat), s ∈ F → 0 < s ∧ s < B) (live : ∀ (x : Nat), L x ≠ 0) (v : Nat) :
+  Delay.hit B D F V (Delay.frame L i q) r v ↔
+    ∃ s, Delay.rule F (B * q - D) s ∧ s ≤ B * i + r ∧ Delay.eval B V L (B * i + r - s) = v
+'Delay.reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.certify {B D H q : Nat} {F : List Nat} {V : Delay.Table} {L : Nat → Nat} {T : List Delay.Frame} (hd : D < B)
+  (hq : 0 < q) (live : ∀ (x : Nat), L x ≠ 0) (context : ∀ (i : Nat), Delay.frame L i q ∈ T)
+  (cert : Delay.Checks B D H F V T) : PureGame.IsSG (Delay.rule F (B * q - D)) (Delay.eval B V L)
+'Delay.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.row_period {B p m : Nat} {L : Nat → Nat} (V : Delay.Table) (hb : 0 < B) (per : Delay.From L p m) :
+  Delay.From (Delay.eval B V L) (B * p) (B * m)
+'Delay.row_period' depends on axioms: [propext]
+Delay.family {B D H : Nat} {F : List Nat} {V : Delay.Table} {T : List Delay.Frame} {w : Nat → Bool → Nat}
+  {a b m h : Nat} (hd : D < B) (ha : 0 < a) (hb : b ≤ 1) (hh : 0 < h) (live : ∀ (j : Nat) (f : Bool), w j f ≠ 0)
+  (per : Delay.From w h m) (sample : Delay.Sample w a b m h T) (cert : Delay.Checks B D H F V T) {k : Nat}
+  (hk : 0 < k) :
+  PureGame.IsSG (Delay.rule F (B * (k * a + b) - D)) (Delay.eval B V (Delay.label w k)) ∧
+    Delay.From (Delay.eval B V (Delay.label w k)) (B * (k * h)) (B * (k * m))
+'Delay.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Stop10.sample : Delay.Sample Delay.Stop10.w 1 1 1 1 Delay.Stop10.contexts
+'Delay.Stop10.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Stop10.check : Delay.Checks 13 9 5 Delay.ten Delay.Stop10.V Delay.Stop10.contexts
+'Delay.Stop10.check' does not depend on any axioms
+Delay.Stop10.live (j : Nat) (f : Bool) : Delay.Stop10.w j f ≠ 0
+'Delay.Stop10.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Stop10.period : Delay.From Delay.Stop10.w 1 1
+'Delay.Stop10.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Stop10.mex {k : Nat} (hk : 0 < k) : PureGame.IsSG (Delay.rule Delay.ten (13 * (k + 1) - 9)) (Delay.Stop10.g k)
+'Delay.Stop10.mex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Stop10.check11 : Delay.Checks 13 9 5 Delay.eleven Delay.Stop10.V Delay.Stop10.contexts
+'Delay.Stop10.check11' does not depend on any axioms
+Delay.Stop10.mex11 {k : Nat} (hk : 0 < k) :
+  PureGame.IsSG (Delay.rule Delay.eleven (13 * (k + 1) - 9)) (Delay.Stop10.g k)
+'Delay.Stop10.mex11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Flip.sample : Delay.Sample Delay.Flip.w 1 0 0 2 Delay.Flip.contexts
+'Delay.Flip.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Flip.check : Delay.Checks 13 4 4 Delay.ten Delay.Flip.V Delay.Flip.contexts
+'Delay.Flip.check' does not depend on any axioms
+Delay.Flip.live (j : Nat) (f : Bool) : Delay.Flip.w j f ≠ 0
+'Delay.Flip.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Flip.period : Delay.From Delay.Flip.w 2 0
+'Delay.Flip.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Flip.mex {k : Nat} (hk : 0 < k) : PureGame.IsSG (Delay.rule Delay.ten (13 * (k + 0) - 4)) (Delay.Flip.g k)
+'Delay.Flip.mex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Pulse.sample : Delay.Sample Delay.Pulse.w 1 0 2 1 Delay.Pulse.contexts
+'Delay.Pulse.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Pulse.check : Delay.Checks 13 4 6 Delay.eleven Delay.Pulse.V Delay.Pulse.contexts
+'Delay.Pulse.check' does not depend on any axioms
+Delay.Pulse.live (j : Nat) (f : Bool) : Delay.Pulse.w j f ≠ 0
+'Delay.Pulse.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Pulse.period : Delay.From Delay.Pulse.w 1 2
+'Delay.Pulse.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Pulse.mex {k : Nat} (hk : 0 < k) : PureGame.IsSG (Delay.rule Delay.eleven (13 * (k + 0) - 4)) (Delay.Pulse.g k)
+'Delay.Pulse.mex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.times {f : Nat → Nat} {d a : Nat} (hd : Delay.From f d a) (k : Nat) : Delay.From f (d * k) a
+'Delay.times' depends on axioms: [propext, Quot.sound]
+Delay.pull {f : Nat → Nat} {d a p b : Nat} (hd : Delay.From f d a) (pos : 0 < d) (hp : Delay.From f p b) :
+  Delay.From f p a
+'Delay.pull' depends on axioms: [propext, Quot.sound]
+Delay.divides {f : Nat → Nat} {p d : Nat} (l : PureGame.Least f p) (t : PureGame.Tail f d) : p ∣ d
+'Delay.divides' depends on axioms: [propext, Quot.sound]
+Delay.exact_shifts {g : Nat → Nat} {p a : Nat} (s : Delay.Spec g p a) (d N : Nat) :
+  0 < d ∧ Delay.From g d N ↔ 0 < d ∧ p ∣ d ∧ a ≤ N
+'Delay.exact_shifts' depends on axioms: [propext, Quot.sound]
+Delay.spec_zero {g : Nat → Nat} {p : Nat} (h : PureGame.Pure g p) (l : PureGame.Least g p) : Delay.Spec g p 0
+'Delay.spec_zero' depends on axioms: [propext, Quot.sound]
+Delay.small_spec {g : Nat → Nat} {a p : Nat} (l : PureGame.Least (fun n => g n = 0) p) (f : Delay.From g p a)
+  (e : 0 < a → g (a - 1 + p) ≠ g (a - 1)) : Delay.Spec g p a
+'Delay.small_spec' does not depend on any axioms
+Delay.five_spec (l : PureGame.Least (fun n => PureGame.fiveValue n = 0) 13) : Delay.Spec PureGame.fiveValue 13 6
+'Delay.five_spec' depends on axioms: [propext, Quot.sound]
+Delay.Stop10.shape {k : Nat} (hk : 0 < k) (i : Nat) : Delay.label Delay.Stop10.w k i = if i < k then 1 else 2
+'Delay.Stop10.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Stop10.spec {k : Nat} (hk : 0 < k) (l : PureGame.Least (fun n => Delay.Stop10.g k n = 0) 13) :
+  Delay.Spec (Delay.Stop10.g k) 13 (13 * k)
+'Delay.Stop10.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Pulse.shape {k : Nat} (hk : 0 < k) (i : Nat) :
+  Delay.label Delay.Pulse.w k i = if i < k then 1 else if i = k then 2 else 3
+'Delay.Pulse.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Pulse.spec {k : Nat} (hk : 0 < k) (l : PureGame.Least (fun n => Delay.Pulse.g k n = 0) 13) :
+  Delay.Spec (Delay.Pulse.g k) 13 (13 * k + 9)
+'Delay.Pulse.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Flip.pure {k : Nat} (hk : 0 < k) : PureGame.Pure (Delay.Flip.g k) (26 * k)
+'Delay.Flip.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Flip.mark {k : Nat} (hk : 0 < k) {i : Nat} (hi : i < 2 * k) : Delay.Flip.g k (13 * i + 6) = if i < k then 3 else 4
+'Delay.Flip.mark' depends on axioms: [propext, Quot.sound]
+Delay.Flip.data {k : Nat} (_hk : 0 < k) :
+  (∀ (n : Nat), Delay.Flip.g k n ≤ 4) ∧ ∀ (n : Nat), Delay.Flip.g k n = 0 ↔ n % 13 = 0 ∨ n % 13 = 1 ∨ n % 13 = 7
+'Delay.Flip.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.Flip.spec {k : Nat} (hk : 0 < k) : Delay.Spec (Delay.Flip.g k) (26 * k) 0
+'Delay.Flip.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.exhaust {S : Nat → Prop} (small : Delay.AtMostSix S) (F : List Nat) {s : Nat} (nd : F.Nodup) (len : F.length = 5)
+  (f : ∀ (x : Nat), x ∈ F → S x) (sm : S s) (new : ¬s ∈ F) : S = Delay.rule F s
+'Delay.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.six {S : Nat → Prop} {g : Nat → Nat} (small : Delay.AtMostSix S) (hs : PureGame.Positive S)
+  (hg : PureGame.IsSG S g) (hp : PureGame.Pure (fun n => g n = 0) 13) (l : PureGame.Least (fun n => g n = 0) 13) :
+  Delay.Classification S g
+'Delay.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.six_bound {S : Nat → Prop} {g : Nat → Nat} {M : Nat} (c : Delay.Classification S g)
+  (m : ∀ (s : Nat), S s → s ≤ M) : ∃ p a, Delay.Spec g p a ∧ (p = 13 ∨ p ≤ 2 * M + 8) ∧ a ≤ M + 13
+'Delay.six_bound' depends on axioms: [propext, Quot.sound]
+Delay.square {n : Nat} (h : 4 ≤ n) : n * n ≤ 2 ^ n
+'Delay.square' depends on axioms: [propext, Quot.sound]
+Delay.slower {M p c : Nat} (hc : 0 < c) (big : c * (4 * c + 8) ≤ M) (bound : p = 13 ∨ p ≤ 2 * M + 8) : p ^ c < 2 ^ M
+'Delay.slower' depends on axioms: [propext, Quot.sound]
+Delay.barriers {S : Nat → Prop} {g : Nat → Nat} {M p c : Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (m : ∀ (s : Nat), S s → s ≤ M) (hp : PureGame.Pure (fun n => g n = 0) 13) (l : PureGame.Least (fun n => g n = 0) 13)
+  (lp : PureGame.Least g p) (hc : 0 < c) (big : c * (4 * c + 8) ≤ M) (fast : 2 ^ M ≤ p ^ c) :
+  ¬Delay.AtMostSix S ∧ ∃ n, 5 ≤ g n
+'Delay.barriers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.seven {W : Nat → Prop} {k c : Nat} (h : Delay.Hides W k c) : 7 ≤ k
+'Delay.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.lower_height {c H : Nat} (hc : 0 < c)
+  (all :
+    ∀ (N : Nat),
+      ∃ S g M p,
+        N ≤ M ∧
+          PureGame.Positive S ∧
+            (∀ (s : Nat), S s → s ≤ M) ∧
+              PureGame.IsSG S g ∧
+                PureGame.Pure (fun n => g n = 0) 13 ∧ (∀ (i : Nat), g i ≤ H) ∧ PureGame.Least g p ∧ 2 ^ M ≤ p ^ c) :
+  5 ≤ H
+'Delay.lower_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delay.sharp {k : Nat} (hk : 2 ≤ k) :
+  have M := 13 * k - 4;
+  have S := M :: Delay.ten;
+  S.Nodup ∧
+    S.length = 6 ∧
+      M ∈ S ∧
+        (∀ (s : Nat), s ∈ S → 0 < s ∧ s ≤ M) ∧
+          PureGame.IsSG (Delay.mem S) (Delay.Flip.g k) ∧
+            (∀ (n : Nat), Delay.Flip.g k n ≤ 4) ∧
+              (∀ (n : Nat), Delay.Flip.g k n = 0 ↔ n % 13 = 0 ∨ n % 13 = 1 ∨ n % 13 = 7) ∧
+                PureGame.Pure (fun n => Delay.Flip.g k n = 0) 13 ∧
+                  PureGame.Least (fun n => Delay.Flip.g k n = 0) 13 ∧ Delay.Spec (Delay.Flip.g k) (2 * M + 8) 0
+'Delay.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Height13.reflect_order {S : Nat → Prop} {g : Nat → Nat} {p a q M : Nat} (sg : PureGame.IsSG S g) (pos : 0 < p)
+  (tail : Delay.From g p a) (bound : ∀ (s : Nat), S s → s ≤ M) (hq : 0 < q) (R : Nat → Nat)
+  (periodic : ∀ (n : Nat), R (n + q) = R n) (ground : ∀ (n : Nat), a ≤ n → R n = 0 → g (n + q) = g n)
+  (edges : ∀ (n s : Nat), S s → R (n + s) ≠ 0 → R n < R (n + s) ∨ Height13.Mirror S q s) : Delay.From g q a
+'Height13.reflect_order' depends on axioms: [propext, Quot.sound]
+Height13.paired4 {S : Nat → Prop} {g : Nat → Nat} {p a q M : Nat} (hs : PureGame.Positive S) (sg : PureGame.IsSG S g)
+  (pos : 0 < p) (tail : Delay.From g p a) (bound : ∀ (s : Nat), S s → s ≤ M)
+  (pref : PureGame.Rigidity.Prefix S PureGame.Rigidity.choice4)
+  (safe : PureGame.Rigidity.Avoids S [0, 1, 3, 4, 9, 10, 12]) (hq : 0 < q) (mod : q % 13 = 0)
+  (side : Height13.Covered S q 6 ∨ Height13.Covered S q 7) : Delay.From g q a
+'Height13.paired4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Height13.paired7 {S : Nat → Prop} {g : Nat → Nat} {p a q M : Nat} {A : List Nat} (hs : PureGame.Positive S)
+  (sg : PureGame.IsSG S g) (pos : 0 < p) (tail : Delay.From g p a) (bound : ∀ (s : Nat), S s → s ≤ M)
+  (choice : A ∈ PureGame.Rigidity.choices7) (pref : PureGame.Rigidity.Prefix S A)
+  (safe : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]) (hq : 0 < q) (mod : q % 13 = 0)
+  (side : Height13.Covered S q 9 ∧ Height13.Covered S q 11 ∨ Height13.Covered S q 2 ∧ Height13.Covered S q 4) :
+  Delay.From g q a
+'Height13.paired7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.makeBoard {S : Nat → Prop} {g : Nat → Nat} {p : Nat} {A : List Nat} (hs : PureGame.Positive S)
+  (sg : PureGame.IsSG S g) (ch : A ∈ PureGame.Rigidity.choices7) (pr : PureGame.Rigidity.Prefix S A)
+  (sf : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]) (pu : PureGame.Pure g p) : Seven.Board S g
+'Seven.makeBoard' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.Board.reach {S : Nat → Prop} {g : Nat → Nat} (B : Seven.Board S g) {i r v : Nat} (_hr : r < 13) (lo : 3 ≤ v)
+  (lt : v < g (13 * i + r)) : ∃ j c s, S s ∧ Seven.Live c ∧ 13 * j + c + s = 13 * i + r ∧ g (13 * j + c) = v
+'Seven.Board.reach' depends on axioms: [propext, Quot.sound]
+Seven.Board.entry {S : Nat → Prop} {g : Nat → Nat} (B : Seven.Board S g) (i : Nat)
+  (off : ∀ (s : Nat), S s → s % 13 = 9 → 13 * i + 8 < s) : g (13 * i + 6) = 3 ∧ g (13 * i + 8) = 4 ∧ g (13 * i + 10) ≠ 4
+'Seven.Board.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.Board.wrap {S : Nat → Prop} {g : Nat → Nat} (B : Seven.Board S g) (d : Nat) :
+  ∃ i, ∀ (s r n : Nat), S s → r + s = 13 * d + n → g (13 * i + r) ≠ g n
+'Seven.Board.wrap' depends on axioms: [propext, Quot.sound]
+Seven.Board.needNine {S : Nat → Prop} {g : Nat → Nat} (B : Seven.Board S g) (first : g 10 = 3)
+  (trigger : ∃ s, S s ∧ (s % 13 = 4 ∨ s % 13 = 9)) : ∃ s, S s ∧ s % 13 = 9
+'Seven.Board.needNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.Board.obstruction {S : Nat → Prop} {g : Nat → Nat} (B : Seven.Board S g) (i : Nat)
+  (thin : ∀ (u v : Nat), S u → S v → u ≠ 2 → v ≠ 2 → u % 13 = 2 ∨ u % 13 = 4 → v % 13 = 2 ∨ v % 13 = 4 → u = v)
+  (c3 : g (13 * i + 10) ≠ 3) (c4 : g (13 * i + 10) ≠ 4) (d3 : g (13 * i + 12) ≠ 3) (d4 : g (13 * i + 12) ≠ 4) : False
+'Seven.Board.obstruction' depends on axioms: [propext, Quot.sound]
+Seven.pick {S : Nat → Prop} (ex : ∃ s, S s ∧ s % 13 = 9) : ∃ a, Seven.Nine S a
+'Seven.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.budget {L F : List Nat} {a : Nat} (small : L.length ≤ 7) (ha : Seven.Nine (Delay.mem L) a)
+  (sub : ∀ (x : Nat), x ∈ F → Delay.mem L x) (which : F = Delay.ten ∨ F = Delay.eleven) {u v : Nat} (su : Delay.mem L u)
+  (sv : Delay.mem L v) (nu : ¬u ∈ F) (nv : ¬v ∈ F) (du : u ≠ 13 * a - 4) (dv : v ≠ 13 * a - 4) : u = v
+'Seven.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.before {S : Nat → Prop} {g : Nat → Nat} {a : Nat} (B : Seven.Board S g) (ha : Seven.Nine S a) {i : Nat}
+  (lt : i < a) : g (13 * i + 6) = 3 ∧ g (13 * i + 8) = 4 ∧ g (13 * i + 10) ≠ 4
+'Seven.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.forbidLeft {S : Nat → Prop} {g : Nat → Nat} {a b j d : Nat} (B : Seven.Board S g) (ha : Seven.Nine S a)
+  (thin : Seven.Thin S) (sb : S (13 * b - 2)) (hb : 0 < b) (hd : 0 < d) (le : d ≤ a) (e : d + j = b)
+  (c : g (13 * j + 8) = 4) (f : g (13 * j + 10) = 3) : False
+'Seven.forbidLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.forceTen {L : List Nat} {g : Nat → Nat} {a : Nat} {A : List Nat} (B : Seven.Board (Delay.mem L) g)
+  (ch : A ∈ PureGame.Rigidity.choices7) (pr : PureGame.Rigidity.Prefix (Delay.mem L) A)
+  (ha : Seven.Nine (Delay.mem L) a) (small : L.length ≤ 7) (h8 : g 8 = 4) (h10 : g 10 = 3) :
+  Seven.Thin (Delay.mem L) ∧ (∀ (x : Nat), x ∈ Delay.ten → Delay.mem L x) ∧ ¬Delay.mem L 11
+'Seven.forceTen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.pair {L : List Nat} {g : Nat → Nat} {p M a : Nat} {A : List Nat} {t : Nat} (B : Seven.Board (Delay.mem L) g)
+  (ch : A ∈ PureGame.Rigidity.choices7) (pr : PureGame.Rigidity.Prefix (Delay.mem L) A)
+  (ha : Seven.Nine (Delay.mem L) a) (small : L.length ≤ 7) (sub : ∀ (x : Nat), x ∈ Delay.ten → Delay.mem L x)
+  (least : PureGame.Least g p) (bound : ∀ (s : Nat), Delay.mem L s → s ≤ M) (st : Delay.mem L t) (mt : t % 13 = 4) :
+  p ≤ 2 * M
+'Seven.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.first {S : Nat → Prop} {g : Nat → Nat} {a : Nat} (B : Seven.Board S g) (ha : Seven.Nine S a)
+  (sub : ∀ (x : Nat), x ∈ Delay.ten → S x) (ne : g ≠ Delay.Flip.g a) :
+  ∃ x y t,
+    S t ∧
+      x + t = y ∧
+        ¬t ∈ Delay.ten ∧
+          t ≠ 13 * a - 4 ∧ Delay.Flip.g a x = Delay.Flip.g a y ∧ ∀ (m : Nat), m < y → g m = Delay.Flip.g a m
+'Seven.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.live_conflict {a x y t : Nat} (safe : ¬t % 13 ∈ [0, 1, 6, 7, 12]) (xy : x + t = y)
+  (eq : Delay.Flip.g a x = Delay.Flip.g a y) : Seven.Live (x % 13) ∧ Seven.Live (y % 13)
+'Seven.live_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.bits (a i : Nat) : Seven.phase a i = 3 ∨ Seven.phase a i = 4
+'Seven.bits' does not depend on any axioms
+Seven.start {a i : Nat} (lt : i < a) : Seven.phase a i = 3
+'Seven.start' depends on axioms: [propext]
+Seven.swap {a : Nat} (pos : 0 < a) (i : Nat) : Seven.phase a (i + a) = 7 - Seven.phase a i
+'Seven.swap' depends on axioms: [propext, Quot.sound]
+Seven.read (a i r : Nat) (hr : Seven.Live r) :
+  Delay.Flip.g a (13 * i + r) = if r = 6 ∨ r = 10 then Seven.phase a i else 7 - Seven.phase a i
+'Seven.read' depends on axioms: [propext, Quot.sound]
+Seven.reverse {a i r : Nat} (pos : 0 < a) (hr : Seven.Live r) :
+  Delay.Flip.g a (13 * (i + a) + r) = 7 - Delay.Flip.g a (13 * i + r)
+'Seven.reverse' depends on axioms: [propext, Quot.sound]
+Seven.early {S : Nat → Prop} {g : Nat → Nat} {a i j r c t : Nat} (B : Seven.Board S g) (pos : 0 < a) (st : S t)
+  (hr : Seven.Live r) (hc : Seven.Live c) (xy : 13 * i + r + t = 13 * j + c)
+  (eq : Delay.Flip.g a (13 * i + r) = Delay.Flip.g a (13 * j + c))
+  (pre : ∀ (m : Nat), m < 13 * j + c → g m = Delay.Flip.g a m) : i < a
+'Seven.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.capC {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (B : Seven.Board S g) (ha : Seven.Nine S a) (hb : 0 < b)
+  (sb : S (13 * b + 2)) (all : ∀ (s : Nat), S s → s ∈ Delay.ten ∨ s = 13 * a - 4 ∨ s = 13 * b + 2) (i : Nat) :
+  g (13 * i + 10) ≤ 4
+'Seven.capC' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.forbidRight {S : Nat → Prop} {g : Nat → Nat} {a b j d : Nat} (B : Seven.Board S g) (ha : Seven.Nine S a)
+  (sb : S (13 * b + 2)) (hb : 0 < b) (hd : 0 < d) (le : d ≤ a) (e : d + j = b)
+  (all : ∀ (s : Nat), S s → s ∈ Delay.ten ∨ s = 13 * a - 4 ∨ s = 13 * b + 2) (z : g (13 * j + 12) = 4) : False
+'Seven.forbidRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.forbidSecond {S : Nat → Prop} {g : Nat → Nat} {a b j d : Nat} (B : Seven.Board S g) (ha : Seven.Nine S a)
+  (thin : Seven.Thin S) (sb : S (13 * b - 4)) (hd : 0 < d) (le : d ≤ a) (e : d + j = b) (x : g (13 * j + 6) = 4)
+  (y : g (13 * j + 8) = 3) : False
+'Seven.forbidSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.direction {a i j t r c : Nat} (hr : Seven.Live r) (hc : Seven.Live c) (xy : 13 * i + r + t = 13 * j + c)
+  (il : i < a) (eq : Delay.Flip.g a (13 * i + r) = Delay.Flip.g a (13 * j + c)) (ok : t % 13 ≠ 0) (ok' : t % 13 ≠ 6)
+  (ok'' : t % 13 ≠ 7) (no4 : t % 13 ≠ 4) (min9 : t % 13 = 9 → 13 * a - 4 ≤ t) :
+  a ≤ j ∧
+    ((t = 13 * (j - i) + 2 ∨ t = 13 * (j - i) - 2) ∧ Seven.phase a (j - a) = 3 ∨
+      t = 13 * (j - i) - 4 ∧ Seven.phase a (j - a) = 4)
+'Seven.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.locked {L : List Nat} {g : Nat → Nat} {a : Nat} (B : Seven.Board (Delay.mem L) g)
+  (ha : Seven.Nine (Delay.mem L) a) (thin : Seven.Thin (Delay.mem L)) (sub : ∀ (x : Nat), x ∈ Delay.ten → Delay.mem L x)
+  (small : L.length ≤ 7) (no4 : ∀ (s : Nat), Delay.mem L s → s % 13 ≠ 4) : g = Delay.Flip.g a
+'Seven.locked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.many4 {S : Nat → Prop} {g : Nat → Nat} {M p : Nat} (hs : PureGame.Positive S) (sg : PureGame.IsSG S g)
+  (pr : PureGame.Rigidity.Prefix S PureGame.Rigidity.choice4)
+  (safe : PureGame.Rigidity.Avoids S [0, 1, 3, 4, 9, 10, 12]) (bound : ∀ (s : Nat), S s → s ≤ M)
+  (least : PureGame.Least g p) (long : 13 < p) (big : M + 6 < p) :
+  (∀ (s : Nat), s ∈ Delay.F4 → S s) ∧ ∃ u v w, S u ∧ u % 13 = 6 ∧ u ≠ 6 ∧ S v ∧ v % 13 = 7 ∧ S w ∧ w % 13 = 7 ∧ w ≠ v
+'Seven.many4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.seven4 {L : List Nat} {g : Nat → Nat} {M p : Nat} (hs : PureGame.Positive (Delay.mem L))
+  (sg : PureGame.IsSG (Delay.mem L) g) (pr : PureGame.Rigidity.Prefix (Delay.mem L) PureGame.Rigidity.choice4)
+  (safe : PureGame.Rigidity.Avoids (Delay.mem L) [0, 1, 3, 4, 9, 10, 12]) (bound : ∀ (s : Nat), Delay.mem L s → s ≤ M)
+  (least : PureGame.Least g p) (small : L.length ≤ 7) : p ≤ 13 ∨ p ≤ M + 6
+'Seven.seven4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.z7 {L : List Nat} {g : Nat → Nat} {M p : Nat} {A : List Nat} (hs : PureGame.Positive (Delay.mem L))
+  (sg : PureGame.IsSG (Delay.mem L) g) (small : L.length ≤ 7) (bound : ∀ (s : Nat), Delay.mem L s → s ≤ M)
+  (pure : PureGame.Pure g p) (least : PureGame.Least g p) (ch : A ∈ PureGame.Rigidity.choices7)
+  (pr : PureGame.Rigidity.Prefix (Delay.mem L) A) (sf : PureGame.Rigidity.Avoids (Delay.mem L) [0, 1, 6, 7, 12])
+  (tr : ∃ s, Delay.mem L s ∧ (s % 13 = 4 ∨ s % 13 = 9)) :
+  (∀ (x : Nat), x ∈ Delay.ten → Delay.mem L x) ∧
+    ¬Delay.mem L 11 ∧
+      ∃ a,
+        Seven.Nine (Delay.mem L) a ∧ (g = Delay.Flip.g a ∧ p = 26 * a ∨ (∃ t, Delay.mem L t ∧ t % 13 = 4) ∧ p ≤ 2 * M)
+'Seven.z7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.bound {L : List Nat} {g : Nat → Nat} {M p : Nat} (hs : PureGame.Positive (Delay.mem L))
+  (sg : PureGame.IsSG (Delay.mem L) g) (small : L.length ≤ 7) (ub : ∀ (s : Nat), Delay.mem L s → s ≤ M)
+  (win : PureGame.Pure (fun n => g n = 0) 13) (pure : PureGame.Pure g p) (least : PureGame.Least g p) :
+  p ≤ max 13 (2 * M + 8)
+'Seven.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.barrier {L : List Nat} {g : Nat → Nat} {M p c : Nat} (hs : PureGame.Positive (Delay.mem L))
+  (sg : PureGame.IsSG (Delay.mem L) g) (ub : ∀ (s : Nat), Delay.mem L s → s ≤ M)
+  (win : PureGame.Pure (fun n => g n = 0) 13) (pure : PureGame.Pure g p) (least : PureGame.Least g p) (hc : 0 < c)
+  (big : c * (4 * c + 8) ≤ M) (fast : 2 ^ M ≤ p ^ c) : 8 ≤ L.length
+'Seven.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.eight {W : Nat → Prop} {k c : Nat} (h : Delay.Hides W k c) : 8 ≤ k
+'Seven.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.impossible (W : Nat → Prop) (c : Nat) : ¬Delay.Hides W 7 c
+'Seven.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.expand {S : Nat → Prop} {g : Nat → Nat} {a : Nat} (hs : PureGame.Positive S) (sg : PureGame.IsSG S g)
+  (ha : Seven.Nine S a) (sub : ∀ (x : Nat), x ∈ Delay.ten → S x) :
+  g = Delay.Flip.g a ↔ ∀ (t : Nat), S t → Seven.Clean a t
+'Seven.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.criterion {L : List Nat} {g : Nat → Nat} {A : List Nat} {a : Nat} (hs : PureGame.Positive (Delay.mem L))
+  (sg : PureGame.IsSG (Delay.mem L) g) (ha : Seven.Nine (Delay.mem L) a) (ch : A ∈ PureGame.Rigidity.choices7)
+  (pr : PureGame.Rigidity.Prefix (Delay.mem L) A) (sf : PureGame.Rigidity.Avoids (Delay.mem L) [0, 1, 6, 7, 12])
+  (small : L.length ≤ 7) (no4 : ∀ (t : Nat), Delay.mem L t → t % 13 ≠ 4) :
+  (∃ p, PureGame.Pure g p) ↔ (∀ (s : Nat), s ∈ Delay.ten → Delay.mem L s) ∧ ∀ (t : Nat), Delay.mem L t → Seven.Clean a t
+'Seven.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.add16 (a n : Nat) : Delay.Flip.g a n ≠ Delay.Flip.g a (n + 16)
+'Seven.add16' depends on axioms: [propext, Quot.sound]
+Seven.sharp7 {a : Nat} (ha : 2 ≤ a) :
+  have M := 13 * a - 4;
+  have L := 16 :: M :: Delay.ten;
+  L.Nodup ∧
+    L.length = 7 ∧
+      M ∈ L ∧
+        (∀ (s : Nat), s ∈ L → 0 < s ∧ s ≤ M) ∧
+          PureGame.IsSG (Delay.mem L) (Delay.Flip.g a) ∧
+            (∀ (n : Nat), Delay.Flip.g a n ≤ 4) ∧
+              (∀ (n : Nat), Delay.Flip.g a n = 0 ↔ n % 13 = 0 ∨ n % 13 = 1 ∨ n % 13 = 7) ∧
+                PureGame.Pure (fun n => Delay.Flip.g a n = 0) 13 ∧
+                  PureGame.Least (fun n => Delay.Flip.g a n = 0) 13 ∧ Delay.Spec (Delay.Flip.g a) (2 * M + 8) 0
+'Seven.sharp7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.drop {S T : Nat → Prop} {g : Nat → Nat} {p : Nat} (sg : PureGame.IsSG S g) (hp : PureGame.Pure g p)
+  (sub : ∀ (s : Nat), T s → S s) (keep : ∀ (s : Nat), S s → s < p → T s) : PureGame.IsSG T g
+'Seven.drop' depends on axioms: [propext, Quot.sound]
+Seven.mixedData {S : Nat → Prop} {a b : Nat} (ha : 0 < a) (hb : 0 < b) (mix : Seven.Mixed S a b) :
+  PureGame.Positive S ∧
+    Seven.Nine S a ∧
+      (∀ (x : Nat), x ∈ Delay.ten → S x) ∧
+        PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12] ∧ ∃ A, A ∈ PureGame.Rigidity.choices7 ∧ PureGame.Rigidity.Prefix S A
+'Seven.mixedData' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.mixedPure {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (ha : 0 < a) (hb : 0 < b) (mix : Seven.Mixed S a b)
+  (sg : PureGame.IsSG S g) : PureGame.Pure g (13 * (a + b))
+'Seven.mixedPure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.mixedExact {S : Nat → Prop} {g : Nat → Nat} {a b p : Nat} (ha : 0 < a) (hb : 0 < b) (mix : Seven.Mixed S a b)
+  (sg : PureGame.IsSG S g) (l : PureGame.Least g p) :
+  PureGame.Pure g p ∧ (g = Delay.Flip.g a → p = 26 * a) ∧ (g ≠ Delay.Flip.g a → p = 13 * (a + b))
+'Seven.mixedExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.phaseShift {a b : Nat} (ha : 0 < a) : (∀ (i : Nat), Seven.phase a (i + b) = Seven.phase a i) ↔ 2 * a ∣ b
+'Seven.phaseShift' depends on axioms: [propext, Quot.sound]
+Seven.cleanAll {a t : Nat} (ha : 0 < a) (h : Seven.Clean a t) (x : Nat) : Delay.Flip.g a x ≠ Delay.Flip.g a (x + t)
+'Seven.cleanAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.arithmetic {a t : Nat} (ha : 0 < a) (sf : ¬t % 13 ∈ [0, 1, 6, 7, 12]) : Seven.Clean a t ↔ Seven.Fits a t
+'Seven.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.classify {L : List Nat} {g : Nat → Nat} {A : List Nat} {a : Nat} (hs : PureGame.Positive (Delay.mem L))
+  (sg : PureGame.IsSG (Delay.mem L) g) (ha : Seven.Nine (Delay.mem L) a) (ch : A ∈ PureGame.Rigidity.choices7)
+  (pr : PureGame.Rigidity.Prefix (Delay.mem L) A) (sf : PureGame.Rigidity.Avoids (Delay.mem L) [0, 1, 6, 7, 12])
+  (small : L.length ≤ 7) :
+  (∃ p, PureGame.Pure g p) ↔
+    (∀ (s : Nat), s ∈ Delay.ten → Delay.mem L s) ∧
+      ¬Delay.mem L 11 ∧ ((∀ (t : Nat), Delay.mem L t → Seven.Fits a t) ∨ ∃ b, 0 < b ∧ Seven.Mixed (Delay.mem L) a b)
+'Seven.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.exact {L : List Nat} {g : Nat → Nat} {A : List Nat} {a p : Nat} (hs : PureGame.Positive (Delay.mem L))
+  (sg : PureGame.IsSG (Delay.mem L) g) (ha : Seven.Nine (Delay.mem L) a) (ch : A ∈ PureGame.Rigidity.choices7)
+  (pr : PureGame.Rigidity.Prefix (Delay.mem L) A) (sf : PureGame.Rigidity.Avoids (Delay.mem L) [0, 1, 6, 7, 12])
+  (small : L.length ≤ 7) (pu : PureGame.Pure g p) (lp : PureGame.Least g p) :
+  (∀ (t : Nat), Delay.mem L t → Seven.Fits a t) ∧ g = Delay.Flip.g a ∧ p = 26 * a ∨
+    (∃ t, Delay.mem L t ∧ ¬Seven.Fits a t) ∧ ∃ b, 0 < b ∧ Seven.Mixed (Delay.mem L) a b ∧ p = 13 * (a + b)
+'Seven.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.main :
+  (∀ (L : List Nat) (g : Nat → Nat) (M p : Nat),
+      PureGame.Positive (Delay.mem L) →
+        PureGame.IsSG (Delay.mem L) g →
+          L.length ≤ 7 →
+            (∀ (s : Nat), Delay.mem L s → s ≤ M) →
+              PureGame.Pure (fun n => g n = 0) 13 → PureGame.Pure g p → PureGame.Least g p → p ≤ max 13 (2 * M + 8)) ∧
+    (∀ (W : Nat → Prop) (k c : Nat), Delay.Hides W k c → 8 ≤ k) ∧ ∀ (W : Nat → Prop) (c : Nat), ¬Delay.Hides W 7 c
+'Seven.main' depends on axioms: [propext, Classical.choice, Quot.sound]

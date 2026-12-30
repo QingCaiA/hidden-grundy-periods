@@ -1,0 +1,45 @@
+{
+  "card": "0906.1780/FW",
+  "uses": {
+    "Agentlemmas": {
+      "digest": "b3f04edfc14f446e3ed0f386b738e2bfcb6887eb58a910d9a513c51bea98435d",
+      "goals": [
+        "ext.Word.区间有公因数周期 实例"
+      ],
+      "missing": [
+        "ext.Word.长度至少两周期和减最大公因数 实例"
+      ],
+      "status": "当前输入未闭合，不排除其他见证。"
+    },
+    "Agentproofpaths": {
+      "digest": "b3f04edfc14f446e3ed0f386b738e2bfcb6887eb58a910d9a513c51bea98435d",
+      "goals": [
+        "ext.Word.区间有公因数周期 实例"
+      ],
+      "missing": [
+        "ext.Word.长度至少两周期和减最大公因数 实例"
+      ],
+      "status": "当前输入未闭合，不排除其他见证。"
+    },
+    "Mathlemmas": {
+      "digest": "b3f04edfc14f446e3ed0f386b738e2bfcb6887eb58a910d9a513c51bea98435d",
+      "goals": [
+        "ext.Word.区间有公因数周期 实例"
+      ],
+      "missing": [
+        "ext.Word.长度至少两周期和减最大公因数 实例"
+      ],
+      "status": "当前输入未闭合，不排除其他见证。"
+    },
+    "Mathproofpaths": {
+      "digest": "b3f04edfc14f446e3ed0f386b738e2bfcb6887eb58a910d9a513c51bea98435d",
+      "goals": [
+        "ext.Word.区间有公因数周期 实例"
+      ],
+      "missing": [
+        "ext.Word.长度至少两周期和减最大公因数 实例"
+      ],
+      "status": "当前输入未闭合，不排除其他见证。"
+    }
+  }
+}

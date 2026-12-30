@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "inputs": 31,
+  "objects": 27,
+  "commands": 62,
+  "summary": "REPLAY PASS modules=27 entries=980 unique=980 copies=0 public=172 private=10 theorem_slots=877 generated_rec=0 axioms=Classical.choice,Quot.sound,propext",
+  "identical": {
+    "audit.txt": "1b73e31baa68a20fb9c3f0f3f19efe44f01edc325151fd894a102de091901544",
+    "inventory.tsv": "720cb63bf96e9cd58783b223cf90c10f2d661acc455bef2137ea68a1a8d14dc4",
+    "replay.txt": "c718369f260dd974f82c19baaa1018e18d7ce3396b20b9b23c04319ed6fcb5e3",
+    "version.txt": "e4cf4bdb1b3f0e23893e26fe7858c82292ade6b9466e70a80dd4e994436d1407",
+    "fresh.txt": "c6637184297fbd9c51adb73b88873e72a05741eff5d6eec0dd15936025921bc4",
+    "edges.tsv": "bbf7a256fed0d3ce82a3226377897b204bb4749021da03c43b634c053a17988e"
+  }
+}

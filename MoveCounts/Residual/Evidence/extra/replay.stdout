@@ -1,0 +1,145 @@
+MODULE	FiveBounds	58
+MODULE	FiveLast	12
+DELTA	70
+GRAPH nodes=6699 axioms=#[propext, Classical.choice, Quot.sound]
+AX	FiveBounds	FifthMask.shortIff._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_11
+AX	FiveBounds	FifthMask.bound._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.bound._proof_1_1
+AX	FiveBounds	FifthMask.mark	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark
+AX	FiveBounds	FifthMask.gap._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_4
+AX	FiveBounds	FifthMask.mark._proof_1_13	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_13
+AX	FiveBounds	FifthMask.bound._proof_1_4	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.bound._proof_1_4
+AX	FiveBounds	FifthMask.gap._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_1
+AX	FiveBounds	FifthMask.shortIff._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_6
+AX	FiveBounds	FifthMask.block._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.block._proof_1_5
+AX	FiveBounds	FifthMask.mark._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_7
+AX	FiveBounds	FifthMask.shortIff._proof_1_8	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_8
+AX	FiveBounds	FifthMask.exactOf._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.exactOf._proof_1_4
+AX	FiveBounds	FifthMask.shortIff._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_1
+AX	FiveBounds	FifthMask.mark._proof_1_6	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_6
+AX	FiveBounds	FifthMask.mark._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_8
+AX	FiveBounds	FifthMask.shortIff._proof_1_7	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_7
+AX	FiveBounds	FifthMask.gap._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_5
+AX	FiveBounds	FifthMask.block._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.block._proof_1_1
+AX	FiveBounds	FifthMask.block	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.block
+AX	FiveBounds	FifthMask.mark._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_2
+AX	FiveBounds	FifthMask.mark._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_3
+AX	FiveBounds	FifthMask.block._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.block._proof_1_4
+AX	FiveBounds	FifthMask.mark._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_5
+AX	FiveBounds	FifthMask.gap._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_8
+AX	FiveBounds	FifthMask.gap._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_6
+AX	FiveBounds	FifthMask.exactOf._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.exactOf._proof_1_2
+AX	FiveBounds	FifthMask.exactOf._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.exactOf._proof_1_3
+AX	FiveBounds	FifthMask.exactOf._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.exactOf._proof_1_1
+AX	FiveBounds	FifthMask.shortIff._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_4
+AX	FiveBounds	FifthMask.gap._proof_1_11	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_11
+AX	FiveBounds	FifthMask.gap._proof_1_9	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_9
+AX	FiveBounds	FifthMask.gap._proof_1_10	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_10
+AX	FiveBounds	FifthMask.mark._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_1
+AX	FiveBounds	FifthMask.bound	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.bound
+AX	FiveBounds	FifthMask.mark._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_4
+AX	FiveBounds	FifthMask.block._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.block._proof_1_2
+AX	FiveBounds	FifthMask.block._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.block._proof_1_3
+AX	FiveBounds	FifthMask.mark._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_10
+AX	FiveBounds	FifthMask.mark._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_12
+AX	FiveBounds	FifthMask.mark._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_9
+AX	FiveBounds	FifthMask.mark._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.mark._proof_1_11
+AX	FiveBounds	FifthMask.shortIff._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_2
+AX	FiveBounds	FifthMask.shortIff._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_3
+AX	FiveBounds	FifthMask.gap	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap
+AX	FiveBounds	FifthMask.shortIff._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_10
+AX	FiveBounds	FifthMask.shortIff._proof_1_12	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_12
+AX	FiveBounds	FifthMask.shortIff._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_9
+AX	FiveBounds	FifthMask.gap._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_2
+AX	FiveBounds	FifthMask.gap._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_3
+AX	FiveBounds	FifthMask.bound._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.bound._proof_1_3
+AX	FiveBounds	FifthMask.exactOf	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.exactOf
+AX	FiveBounds	FifthMask.bound._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.bound._proof_1_2
+AX	FiveBounds	FifthMask.shortIff._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_14
+AX	FiveBounds	FifthMask.shortIff	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff
+AX	FiveBounds	FifthMask.shortIff._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_13
+AX	FiveBounds	FifthMask.shortIff._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.shortIff._proof_1_5
+AX	FiveBounds	FifthMask.block._proof_1_6	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveBounds	FifthMask.block._proof_1_6
+AX	FiveBounds	FifthMask.gap._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	FiveBounds	FifthMask.gap._proof_1_7
+AX	FiveLast	FifthMask.cut	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveLast	FifthMask.cut
+AX	FiveLast	FifthMask.longSpec._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	FiveLast	FifthMask.longSpec._proof_1_1
+AX	FiveLast	FifthMask.main	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveLast	FifthMask.main
+AX	FiveLast	FifthMask.cut._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveLast	FifthMask.cut._proof_1_2
+AX	FiveLast	FifthMask.cut._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	FiveLast	FifthMask.cut._proof_1_3
+AX	FiveLast	FifthMask.shortSpec._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveLast	FifthMask.shortSpec._proof_1_2
+AX	FiveLast	FifthMask.Left	definition	#[]
+REPLAY	FiveLast	FifthMask.Left
+AX	FiveLast	FifthMask.shortSpec._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	FiveLast	FifthMask.shortSpec._proof_1_1
+AX	FiveLast	FifthMask.cut._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	FiveLast	FifthMask.cut._proof_1_1
+AX	FiveLast	FifthMask.cut._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	FiveLast	FifthMask.cut._proof_1_4
+AX	FiveLast	FifthMask.shortSpec	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveLast	FifthMask.shortSpec
+AX	FiveLast	FifthMask.longSpec	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	FiveLast	FifthMask.longSpec
+PASS modules=2 entries=70 unique=70 copies=0

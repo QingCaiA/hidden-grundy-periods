@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "gate_objects": 11,
+  "gate_commands": 30,
+  "gate_replay": "REPLAY PASS modules=11 entries=470 unique=470 copies=0 public=65 private=4 theorem_slots=385 generated_rec=0 axioms=Classical.choice,Quot.sound,propext",
+  "matches": {
+    "version.txt": "e4cf4bdb1b3f0e23893e26fe7858c82292ade6b9466e70a80dd4e994436d1407",
+    "audit.txt": "76698df56029e2ebf6ab1a2ae6db966744a92a7b535b9d26f78dd7d92b23b125",
+    "replay.txt": "8fe74899b656301d28fe332aae4bfbd2c8731931bf6c44ef7d15bc826ce627c5",
+    "inventory.tsv": "17253935cdff4abe92698f15d591a85d591f1e948c555baf8454099138d41aad",
+    "fresh.txt": "55f5be557bdb67e1b6e72a6fa13e6ce1815945f9369ec18dd987578b921c84e2"
+  },
+  "edits": [
+    {
+      "op": "add43",
+      "cut": 128,
+      "packed_length": 219,
+      "period": 91
+    },
+    {
+      "op": "drop48",
+      "cut": 0,
+      "packed_length": 91,
+      "period": 91
+    }
+  ]
+}

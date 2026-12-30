@@ -1,0 +1,86 @@
+Residual.onlyFive (W : Nat → Prop) (c : Nat) :
+  Delay.Hides W 8 c ↔
+    W = PureExp.profile ∧ 0 < c ∧ PureGame.Pure W 13 ∧ PureGame.Least W 13 ∧ ZSix.Trials W c ZSix.FiveLeft
+'Residual.onlyFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Residual.secondExact {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (D : Residual.Plan S g a r b) :
+  Delay.Spec g (13 * (b + r)) 0
+'Residual.secondExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Residual.test {S : Nat → Prop} {g : Nat → Nat} {a r b M : Nat} (pa : 0 < a) (pr : 0 < r) (ab : a < b)
+  (ps : Oct.Pieces S Delay.ten a (13 * r + 2) (13 * b - 2)) (lead : Oct.Lead a (13 * r + 2) (13 * b - 2))
+  (sg : PureGame.IsSG S g) (bd : ∀ (s : Nat), S s → s ≤ M) :
+  ((∃ q, PureGame.Pure g q) ↔ T1Cert.Window g M 0 (13 * (b + r))) ∧
+    ((∃ q, PureGame.Pure g q) →
+      Delay.Spec g (13 * (b + r)) 0 ∧
+        (∀ (t N : Nat), 0 < t ∧ Delay.From g t N ↔ 0 < t ∧ 13 * (b + r) ∣ t) ∧ 13 * (b + r) ≤ 2 * M)
+'Residual.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Residual.lower {S : Nat → Prop} {g : Nat → Nat} {a r b v p : Nat} (D : ZSix.PlusTwo S g a r b v)
+  (pu : PureGame.Pure g p) : 13 * b < p ∧ 13 * r < p
+'Residual.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Residual.Narrow.impossible {S : Nat → Prop} {g : Nat → Nat} {a r b d : Nat} (D : Residual.Narrow S g a r b d) : False
+'Residual.Narrow.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstMask.prior {S : Nat → Prop} {g : Nat → Nat} {a r b d : Nat} (D : FirstMask.Row S g a r b) (ar : a < r) (pd : 0 < d)
+  (da : d ≤ a) (ph : Seven.phase a (r - d) = 3) (le : a + d ≤ b) (pos : a + d ≤ r ∨ a + d + r ≤ b) :
+  ¬Residual.y g (b - a - d)
+'FirstMask.prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstMask.locate {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (D : FirstMask.Row S g a r b) (ar : a < r)
+  (ne : b % (2 * (a + r)) ≠ a) : b % (2 * (a + r)) = a + r
+'FirstMask.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstMask.Long.repeatYZ {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (D : FirstMask.Long S g a r b) (i : Nat) :
+  (Residual.y g (i + (b + a + 2 * r)) ↔ Residual.y g i) ∧ (Residual.z g (i + (b + a + 2 * r)) ↔ Residual.z g i)
+'FirstMask.Long.repeatYZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstMask.Long.impossible {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (D : FirstMask.Long S g a r b) : False
+'FirstMask.Long.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstMask.exactOne {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (D : FirstMask.Row S g a r b) :
+  b = a + r ∧ Delay.Spec g (13 * (2 * a + 3 * r)) 0
+'FirstMask.exactOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstMask.noOne {S : Nat → Prop} {g : Nat → Nat} (h : ZSix.OneLeft S g) : False
+'FirstMask.noOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+T1Cert.window {S : Nat → Prop} {g : Nat → Nat} {a M q : Nat} (pos : PureGame.Positive S) (sg : PureGame.IsSG S g)
+  (b : ∀ (s : Nat), S s → s ≤ M) : T1Cert.Window g M a q ↔ Delay.From g q a
+'T1Cert.window' depends on axioms: [propext, Quot.sound]
+T1Cert.origin {S : Nat → Prop} {g f : Nat → Nat} {M q : Nat} (pos : PureGame.Positive S) (sg : PureGame.IsSG S g)
+  (b : ∀ (s : Nat), S s → s ≤ M) (pu : PureGame.Pure f q)
+  (turn : ∀ (i : Nat), M ≤ i → i < M + q → T1Cert.AtHeap S f i) : f = g ↔ ∀ (i : Nat), i < M → f i = g i
+'T1Cert.origin' depends on axioms: [propext, Quot.sound]
+T1Cert.certify {S : Nat → Prop} {g : Nat → Nat} {a M p q : Nat} (pos : PureGame.Positive S) (sg : PureGame.IsSG S g)
+  (b : ∀ (s : Nat), S s → s ≤ M) (pq : 0 < q) (pp : 0 < p) (wq : T1Cert.Window g M a q) (wp : T1Cert.Window g M a p)
+  (shorter : ∀ (t : Nat), 0 < t → t ∣ p → t < p → ¬T1Cert.Window g M a t) (last : 0 < a → g (a - 1 + q) ≠ g (a - 1)) :
+  Delay.Spec g p a ∧ p ∣ q ∧ ∀ (t N : Nat), 0 < t ∧ Delay.From g t N ↔ 0 < t ∧ p ∣ t ∧ a ≤ N
+'T1Cert.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+FifthMask.mark {S : Nat → Prop} {g : Nat → Nat} {a r b t : Nat} (D : ZSix.Mixed11 S g a r b) (pt : 0 < t)
+  (pu : PureGame.Pure g (13 * t)) :
+  a + r ≤ t ∧
+    b < t ∧
+      4 < ZSix.Y g (t - 1) ∧
+        4 < ZSix.Z g (t - 1) ∧
+          4 < ZSix.W g (t - 1) ∧
+            (ZSix.Y g (t - 1 - r) = 3 ∧ ZSix.Z g (t - 1 - b) = 4 ∨ ZSix.Y g (t - 1 - r) = 4 ∧ ZSix.Z g (t - 1 - b) = 3)
+'FifthMask.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+FifthMask.bound {S : Nat → Prop} {g : Nat → Nat} {a r b p : Nat} (D : ZSix.Mixed11 S g a r b) (pu : PureGame.Pure g p) :
+  13 * (a + r) ≤ p ∧ 13 * (b + 1) ≤ p
+'FifthMask.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FifthMask.exactOf {S : Nat → Prop} {g : Nat → Nat} {a r b p : Nat} (D : ZSix.Mixed11 S g a r b) (pu : PureGame.Pure g p)
+  (size : p ≤ 13 * (a + r + b + 1)) (neq : p ≠ 26 * (a + r) ∨ b + 1 ≠ a + r) : Delay.Spec g p 0
+'FifthMask.exactOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+FifthMask.shortSpec {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (D : ZSix.Mixed11 S g a r b)
+  (pu : PureGame.Pure g (13 * (b + 1))) : Delay.Spec g (13 * (b + 1)) 0
+'FifthMask.shortSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+FifthMask.longSpec {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (D : ZSix.Mixed11 S g a r b) (ne : b + 1 ≠ a + r)
+  (pu : PureGame.Pure g (13 * (a + r + b + 1))) : Delay.Spec g (13 * (a + r + b + 1)) 0
+'FifthMask.longSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+FifthMask.shortIff {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (D : ZSix.Mixed11 S g a r b) (ra : r < a) :
+  PureGame.Pure g (13 * (b + 1)) ↔ b % (a + r + 1) = a + r - 1
+'FifthMask.shortIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FifthMask.block {S : Nat → Prop} {g : Nat → Nat} {a r b d : Nat} (D : ZSix.Mixed11 S g a r b) (pd : 0 < d) (dr : d ≤ r)
+  (db : d + a ≤ b) : ¬(ZSix.Z g (b - d - 1) = 3 ∧ ZSix.W g (b - d - a) = 3)
+'FifthMask.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+FifthMask.gap {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (D : ZSix.Mixed11 S g a r b) (ra : r < a)
+  (lo : a + r + 1 ≤ b) (ne : b % (a + r + 1) ≠ a + r - 1) : b % (a + r + 1) ≤ 1 ∨ 2 * r + 1 ≤ b % (a + r + 1)
+'FifthMask.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FifthMask.cut {S : Nat → Prop} {g : Nat → Nat} {p M : Nat} (h : ZSix.FiveLeft S g) (ub : ∀ (s : Nat), S s → s ≤ M)
+  (lt : 3 * M < p) (l : PureGame.Least g p) : FifthMask.Left S g
+'FifthMask.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+FifthMask.main (W : Nat → Prop) (c : Nat) :
+  Delay.Hides W 8 c ↔
+    W = PureExp.profile ∧ 0 < c ∧ PureGame.Pure W 13 ∧ PureGame.Least W 13 ∧ ZSix.Trials W c FifthMask.Left
+'FifthMask.main' depends on axioms: [propext, Classical.choice, Quot.sound]

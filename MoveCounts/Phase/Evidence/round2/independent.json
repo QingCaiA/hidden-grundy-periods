@@ -1,0 +1,2681 @@
+{
+  "status": "PASS",
+  "runner": "ee37ed3dbb03682508518ea49c48fd54a7b6207ab9f92fd5ff13712ec8e026e3",
+  "method": "Independent joint audit, AgentAtlas 4.36 replay driver and parser, official fresh checker",
+  "inputs": {
+    "PureGame.Basic": {
+      "sha": "6066971c6bf95cd8dc249ab89a346611f382d0624ee2e77e6c28fd0dd7d7e5ca",
+      "deps": [],
+      "external": [
+        "Std"
+      ]
+    },
+    "Stretch": {
+      "sha": "973545ab6fa90744533dcea75effbbc03c62af886446cb6fb619c3612d4cae9d",
+      "deps": [
+        "PureGame.Basic"
+      ],
+      "external": []
+    },
+    "Local": {
+      "sha": "b74c60323aeedbcdd38a473cdf51fbb1cfc9401eb03d0ce915c8344675a1aacb",
+      "deps": [
+        "Stretch"
+      ],
+      "external": []
+    },
+    "PureGame.RigidityTree": {
+      "sha": "6662761f3aec36a05f7b6c80e62449b7900a163062c16b286955f302694fc936",
+      "deps": [
+        "PureGame.Basic"
+      ],
+      "external": []
+    },
+    "PureGame.Rigidity": {
+      "sha": "81a9eb440dfee35294042924d34e80cea4f460c678b4f10cc1be0a17e8e61bf3",
+      "deps": [
+        "PureGame.RigidityTree"
+      ],
+      "external": []
+    },
+    "Thirteen": {
+      "sha": "14dcc4c13456065eaf22a56f89fbcadd1b9e66ca2dcacd7a2836ebe58815dde0",
+      "deps": [
+        "Local",
+        "PureGame.Rigidity"
+      ],
+      "external": []
+    },
+    "Palette": {
+      "sha": "c48d3c3809fffa72994f364df83870ab5b11beefb76677c4983f626916a570b2",
+      "deps": [
+        "PureGame.Rigidity"
+      ],
+      "external": []
+    },
+    "PureGame.Five": {
+      "sha": "9fab44a54ccf7a1b8a8f4fc4b0dcf739cd06fe4694da85fea2107de8b038ef9e",
+      "deps": [
+        "PureGame.Basic"
+      ],
+      "external": []
+    },
+    "Profiles": {
+      "sha": "381986ccbd9d93e2c1d579a2525216ee1ae74adf78a8c26c9d3870d6dab79bd3",
+      "deps": [
+        "Palette",
+        "PureGame.Five"
+      ],
+      "external": []
+    },
+    "Height": {
+      "sha": "7f5ab35ca7e9f39d25729ac8850c2a04199a884d1f7cb5e6d168e1f3b64f1e3b",
+      "deps": [
+        "Profiles"
+      ],
+      "external": []
+    },
+    "PureGame.Other": {
+      "sha": "5c5b1a8ad3b018ab9291418cc79fb0e40c23afee2c89dcd892a7a5e793400e05",
+      "deps": [
+        "PureGame.Basic"
+      ],
+      "external": []
+    },
+    "Spectrum": {
+      "sha": "bb1e801485bca3ed03e8d9f60a84891275c8e0a6fbfcb4be73b30f600dfdce38",
+      "deps": [
+        "Thirteen",
+        "Height",
+        "PureGame.Other"
+      ],
+      "external": []
+    },
+    "Reflect": {
+      "sha": "a52d814f912ca48fb7f30298bd66e6d3ff0c1d3ce58b5a6447336b0bd5a41204",
+      "deps": [
+        "Spectrum"
+      ],
+      "external": []
+    },
+    "Exclusions": {
+      "sha": "b076ebfebb36adef644a0cdca1ec580628a220ba46a9e02e80a65295c47b2613",
+      "deps": [
+        "Reflect"
+      ],
+      "external": []
+    },
+    "Six": {
+      "sha": "c1533221100fe82ed273ae91dfdd964f0fe530f75f9b9cc0594f9c31c3792b4a",
+      "deps": [
+        "Spectrum"
+      ],
+      "external": []
+    },
+    "Growth": {
+      "sha": "3e2489798e50e2f0566024f5b7eab5c81545b7443c52663147b7e87c904bf9f3",
+      "deps": [
+        "Six"
+      ],
+      "external": []
+    },
+    "Wall": {
+      "sha": "33091cec68a9159c3c35e0c16ee8e510390186fe91a3a719ab1532cb4a4bf783",
+      "deps": [
+        "Exclusions",
+        "Growth"
+      ],
+      "external": []
+    },
+    "Budget": {
+      "sha": "63072598fcbb88208442e2a2f0aaa0181289381b4ed317702fb1969955684c6f",
+      "deps": [
+        "Wall"
+      ],
+      "external": []
+    },
+    "First": {
+      "sha": "6b082aca9f98eebbdc1a0c9b4c7465871df144c6b365dcb019256f1f9dce67d9",
+      "deps": [
+        "Budget"
+      ],
+      "external": []
+    },
+    "Right": {
+      "sha": "cd6029a1422acf626e0cf55d3a04de31f645c5a954f74688b4395c6fd412b51c",
+      "deps": [
+        "First"
+      ],
+      "external": []
+    },
+    "Pin": {
+      "sha": "dd9657c2c32b85875697f9b4db830579b7f4c3485e9e2eaef2bc276ea87a37e0",
+      "deps": [
+        "Right"
+      ],
+      "external": []
+    },
+    "CaseFour": {
+      "sha": "5f79a81787511a53d973b8bef8fcd00c48236f3acdde73e3fa344d795292664b",
+      "deps": [
+        "Exclusions",
+        "Six"
+      ],
+      "external": []
+    },
+    "Bound": {
+      "sha": "c6e59f563beef2922cab671cf099251b28cd76d97662e2ce3f0c18f7534e9ee0",
+      "deps": [
+        "Pin",
+        "CaseFour"
+      ],
+      "external": []
+    },
+    "Expand": {
+      "sha": "6d067f57229c24a3b85011914eb41a8c2ce88c14636d4a30cd89e6b036832e04",
+      "deps": [
+        "Bound"
+      ],
+      "external": []
+    },
+    "Mixed": {
+      "sha": "d56785e427f98a5fb9801f25bf35cd4c61e6c3cfbe9351f3ad354aff0ebefa35",
+      "deps": [
+        "Expand"
+      ],
+      "external": []
+    },
+    "Arithmetic": {
+      "sha": "b70a9b6b37d1c23edb7a5a005a35c8686eafbca18041f104f2562d999e0537ba",
+      "deps": [
+        "Mixed"
+      ],
+      "external": []
+    },
+    "Main": {
+      "sha": "46210f5f7bb623cb5d6bd2d288c6b04884e0600513a9c0421a0fd58d8b472c44",
+      "deps": [
+        "Arithmetic"
+      ],
+      "external": []
+    },
+    "TwinWall": {
+      "sha": "8b28c89993ca9b18ae0e080cffa1c4e5557b27c685837edb1aca13b6ee469820",
+      "deps": [
+        "Main"
+      ],
+      "external": []
+    },
+    "FourGrid": {
+      "sha": "2fb04ab7ab5c8983ff76d5227666d2531adb8cee393d8ce349f0818f8de20697",
+      "deps": [
+        "TwinWall"
+      ],
+      "external": []
+    },
+    "Gap": {
+      "sha": "93e863f1d2394384d505074bb914fba44c474c043f01e350ddd69d3d20932f8e",
+      "deps": [
+        "FourGrid"
+      ],
+      "external": []
+    },
+    "Cross": {
+      "sha": "aa354e07fc80d5204a800107395f59dc0f8fd76dc491486bfa096d828d8327f8",
+      "deps": [
+        "Gap"
+      ],
+      "external": []
+    },
+    "SeedLift": {
+      "sha": "db5ea99a8cc02a8c6db55a6381bd03cbaa8c7f53bb99e5a7d4f2796bbae97507",
+      "deps": [
+        "Gap"
+      ],
+      "external": []
+    },
+    "Wings": {
+      "sha": "d75bfd0975f4b90798e5f990c7a8cf1e09081a6c4fba9e5b10af70ecc100c9da",
+      "deps": [
+        "Cross",
+        "SeedLift"
+      ],
+      "external": []
+    },
+    "Priority": {
+      "sha": "8f859e59270cd6ed02332753034d1a70e043b8227b8e0c26f786109333d27402",
+      "deps": [
+        "Wings"
+      ],
+      "external": []
+    },
+    "Multiple": {
+      "sha": "f18bdc1c3bdf0142a3c22d3eff0e5c1403fc9aeb388c56902cbf1124250a6884",
+      "deps": [
+        "SeedLift"
+      ],
+      "external": []
+    },
+    "Result": {
+      "sha": "325674a5e273c65e0733f35123cfcb2a8192241ae09c30cf3da3a25874cef150",
+      "deps": [
+        "Priority",
+        "Multiple"
+      ],
+      "external": []
+    },
+    "Rotate": {
+      "sha": "a760d7cc22cf8259c29f8333636a238046463bcba1d6d086aeb63fbdb3a047ec",
+      "deps": [
+        "Wings"
+      ],
+      "external": []
+    },
+    "AlignedExact": {
+      "sha": "715da84aebf6254e2f6a2a76f0541bef514e18094719697d9769bdb14a47e274",
+      "deps": [
+        "Rotate"
+      ],
+      "external": []
+    },
+    "AlignedFamily": {
+      "sha": "7c43ac2dae1dcfdfbaf543f1744bac69becbc3145eb02e836b285a8053e7dc3f",
+      "deps": [
+        "AlignedExact"
+      ],
+      "external": []
+    },
+    "Rules": {
+      "sha": "74d923237847947f32750fdebd1b1395bb7fe7f136ef90f219b654fa0f7636e7",
+      "deps": [],
+      "external": [
+        "Std"
+      ]
+    },
+    "Template": {
+      "sha": "c60b18341a9c966251e93a5054c34c06d040bc31fc7f83a16f889d9de2f98618",
+      "deps": [
+        "Rules"
+      ],
+      "external": []
+    },
+    "Ports": {
+      "sha": "dba5bcec65e9dd674cff1571af82469f2818f4acca01758cfbc15c1a0bd4989d",
+      "deps": [
+        "Template",
+        "PureGame.Basic"
+      ],
+      "external": []
+    },
+    "BinaryCut": {
+      "sha": "0d3991a90b02c050a646db09db0252ca155084fef38c790e3bcec494239aba53",
+      "deps": [
+        "Ports"
+      ],
+      "external": []
+    },
+    "Counter.Digits": {
+      "sha": "d1b71c4d4bce0a7733be68c98c7b8817420dba237e509af3948b739dbddf3d42",
+      "deps": [],
+      "external": [
+        "Std"
+      ]
+    },
+    "Counter.Game": {
+      "sha": "38900aeaabad5b8fc96a8178a82ac4f160172f3100c8190a6e4fc2bc4f581a26",
+      "deps": [
+        "Counter.Digits"
+      ],
+      "external": []
+    },
+    "TwinLayout": {
+      "sha": "1356c9b761e2655deebec7b13e5f872320572052f6bf668c4273576bbc498652",
+      "deps": [
+        "Counter.Game"
+      ],
+      "external": []
+    },
+    "TwinRules": {
+      "sha": "9dfe17b43b40c4ad8f3132a6e6839a064ea7bb130679989f6bdcfe6ea17a00e2",
+      "deps": [
+        "TwinLayout"
+      ],
+      "external": []
+    },
+    "Counter.Layout": {
+      "sha": "3492b8c81a35f14be29bf3cff11011523e3a022e68aeae2183cd4ad794782a12",
+      "deps": [
+        "Counter.Game"
+      ],
+      "external": []
+    },
+    "Counter.Rules": {
+      "sha": "91a1b5227d4281c2db9f6dd39097ec3abf3d16266ccf81c7d612cd875c7876e4",
+      "deps": [
+        "Counter.Layout"
+      ],
+      "external": []
+    },
+    "Counter.Period": {
+      "sha": "3db56a4309c2f36c80450f17af7e1bb0856f2a233c110efc1b4b23a76ea1227b",
+      "deps": [
+        "Counter.Rules"
+      ],
+      "external": []
+    },
+    "TwinPeriod": {
+      "sha": "573bb2f32ef0fce03f2b839484136d1cb14a7bb375af626e39021b78acc324ce",
+      "deps": [
+        "TwinRules",
+        "Counter.Period"
+      ],
+      "external": []
+    },
+    "Block": {
+      "sha": "4a79acd22c4bea2c12210658a0adc28a7d1693c2ce707e7430964b625aae65a0",
+      "deps": [
+        "Template",
+        "PureGame.Basic"
+      ],
+      "external": []
+    },
+    "Few": {
+      "sha": "a032646435b3a5aeca86ef985614c6b3cd6a692d6493f2b4009a241209b39cf0",
+      "deps": [
+        "Ports",
+        "Block"
+      ],
+      "external": []
+    },
+    "Solo": {
+      "sha": "4ed336282b52b78eaa988ed14de85099c99b4f63047bd5202ebd0503a6681071",
+      "deps": [
+        "Ports",
+        "Block"
+      ],
+      "external": []
+    },
+    "Four": {
+      "sha": "7310fbdba677b3e037febbde766e3f8c1fe67e70047f21dca32af8d080a46ab0",
+      "deps": [
+        "Ports",
+        "Block"
+      ],
+      "external": []
+    },
+    "Sharp": {
+      "sha": "df803e4e9ae644b598a95be38ee11f8277e41b854c952ae7a03cf866b1dd21b0",
+      "deps": [
+        "Ports",
+        "Four"
+      ],
+      "external": []
+    },
+    "Transfer": {
+      "sha": "27383441448c4462b9f60c8dd962aa66289762a7c47b85d611f18983325e22e2",
+      "deps": [
+        "BinaryCut",
+        "TwinPeriod",
+        "Few",
+        "Solo",
+        "Sharp"
+      ],
+      "external": []
+    },
+    "Families": {
+      "sha": "11bf4345a90de483b1a893eefe38cee74531027bfef1e3cf64d46731b739355b",
+      "deps": [
+        "Transfer"
+      ],
+      "external": []
+    },
+    "EightCheck": {
+      "sha": "e41ee84dc53ad99202179202e753a0d08ddb506abd2d78e24ad4b8f98636ee6a",
+      "deps": [
+        "Result",
+        "AlignedFamily",
+        "Families"
+      ],
+      "external": []
+    },
+    "SixCore": {
+      "sha": "4e3489de75761b9b6d69a5dee0111cc0a1e62211ea72e017b75790d750d78cdb",
+      "deps": [
+        "Result"
+      ],
+      "external": []
+    },
+    "Rightward": {
+      "sha": "86970a3b079eb14e9096bb3304b529c8da1c35ddce799d51fcda66ce1a80d309",
+      "deps": [
+        "SixCore"
+      ],
+      "external": []
+    },
+    "Front": {
+      "sha": "792f43eeeb4d06484df0269459469d3eb272977b2d9d093c203bd90fca4189a9",
+      "deps": [
+        "Rightward"
+      ],
+      "external": []
+    },
+    "Ribbon": {
+      "sha": "a33fbb15b547ea80c7aec30c9fe910753b8694858262e439373be626400f5b9f",
+      "deps": [
+        "Front"
+      ],
+      "external": []
+    },
+    "Second": {
+      "sha": "aed9a7857752bb0efb14fd25581e1ab29a4821875d2ee94b7a735317cec3f86d",
+      "deps": [
+        "Front"
+      ],
+      "external": []
+    },
+    "Windows": {
+      "sha": "79f3bbb87aee5bfc2256eca4b2b46d09f03c611c5303cce28d6186720cd66ae7",
+      "deps": [
+        "Ribbon",
+        "Second"
+      ],
+      "external": []
+    },
+    "PlusFour": {
+      "sha": "19ca4cf5d610a3bd6cbbd8f8a9efc5d09a61329575a87eac5e8218540c547a96",
+      "deps": [
+        "SixCore"
+      ],
+      "external": []
+    },
+    "FourthStart": {
+      "sha": "d2fb05cf7b1033abae7336886e76813d87e12d0ea1ac2a9be15a24293c9b3b09",
+      "deps": [
+        "PlusFour"
+      ],
+      "external": []
+    },
+    "FourthPhase": {
+      "sha": "f32149f0465f2cfde47b4310354b53f922e0fcc4e8f2c54a024d38c689cc8915",
+      "deps": [
+        "FourthStart"
+      ],
+      "external": []
+    },
+    "FourthGap": {
+      "sha": "84ef50f34949aa7d92523e1864272301669990bedc6b9897c09ecd11910b457e",
+      "deps": [
+        "FourthStart"
+      ],
+      "external": []
+    },
+    "FourthEnd": {
+      "sha": "085c4e7737d322424eb379feff0d75447bdc39bf32dbaad5c7160a01b276f34c",
+      "deps": [
+        "FourthPhase",
+        "FourthGap"
+      ],
+      "external": []
+    },
+    "SmallRows": {
+      "sha": "d8ead7f04dd572f940ebbce6126e6fc90b625eb5e27b4d68ef477047d98e1967",
+      "deps": [
+        "SixCore"
+      ],
+      "external": []
+    },
+    "Schedule6": {
+      "sha": "11ee9f5005233420bf0bdec00fdc1d8162950d0d2e4f68d29e979e7108322c29",
+      "deps": [
+        "SixCore"
+      ],
+      "external": []
+    },
+    "Sixth": {
+      "sha": "4eccaaa54c660d75962494b79481b8ea17fbda97be38c9ca6914df83dff48ad0",
+      "deps": [
+        "SmallRows",
+        "Schedule6"
+      ],
+      "external": []
+    },
+    "HighRows": {
+      "sha": "6f2c12327b0e73760a03fec88623931606baa254311fd28c726c07ebfa2fabbd",
+      "deps": [
+        "Sixth"
+      ],
+      "external": []
+    },
+    "Charts": {
+      "sha": "9439d084d3c40a5e16eaa70d34649de69cbfca71fef498e0f0b0604a7ac6df28",
+      "deps": [
+        "Schedule6"
+      ],
+      "external": []
+    },
+    "ChartStep": {
+      "sha": "a2e720eb3d14deba0d30668d928bcc0420805ba954a0276c39edffb295ae1bd2",
+      "deps": [
+        "Charts"
+      ],
+      "external": []
+    },
+    "SixthEnd": {
+      "sha": "f3a091b887bbc2dbb5c4532543865ac4d07db6b92f32d0c5c5577aa863abcdec",
+      "deps": [
+        "HighRows",
+        "ChartStep"
+      ],
+      "external": []
+    },
+    "Mixed11": {
+      "sha": "385cd594ec6afbeeab44c0f914ac19a7abd806ed5508b4cc1cb12d69a8b2a059",
+      "deps": [
+        "SixCore"
+      ],
+      "external": []
+    },
+    "Fifth": {
+      "sha": "eebaeb605fcd9fc7802f18ebe9c53c87f30de23c15aba565d22a359e1ba752cc",
+      "deps": [
+        "Mixed11"
+      ],
+      "external": []
+    },
+    "Branches": {
+      "sha": "da1ffb54e296140a86800083ad91d1b29212b518bcaa75f7b0ef5d3cb40be3ee",
+      "deps": [
+        "EightCheck",
+        "Windows",
+        "FourthEnd",
+        "SixthEnd",
+        "Fifth"
+      ],
+      "external": []
+    },
+    "DelayFront": {
+      "sha": "7096713afba5da19cd97b31f6867b6de508bf9cfff639e8cc8ac9b6b7c2719c4",
+      "deps": [
+        "Front"
+      ],
+      "external": []
+    },
+    "PhasePair": {
+      "sha": "6f5e2831cbe71e9fda94d5dd678fc66bd8e6075cc2a9d4bb2f4a17c402b752d6",
+      "deps": [
+        "DelayFront",
+        "Second"
+      ],
+      "external": []
+    },
+    "Stripe": {
+      "sha": "f645b2a4b8e5213bf33e3a6e42416de6737d2dc1e15fb63915831d5896a391c0",
+      "deps": [
+        "PhasePair",
+        "Schedule6"
+      ],
+      "external": []
+    },
+    "SecondEnd": {
+      "sha": "4bf17dd8380ba3c3adaf0ac9a3bfb02dcb837022485fe7a247815824afcb600c",
+      "deps": [
+        "Stripe"
+      ],
+      "external": []
+    },
+    "FirstStripe": {
+      "sha": "666ae57415ce2f6ec621239a35efabe439d0b30b7b669ae8ffee3119c1a62306",
+      "deps": [
+        "SecondEnd",
+        "Ribbon"
+      ],
+      "external": []
+    },
+    "LastStrip": {
+      "sha": "74a418cea298ffd3f5846d443e3d639ba51bf9916ee66827a3f944784817fdb1",
+      "deps": [
+        "FirstStripe"
+      ],
+      "external": []
+    },
+    "CarryOne": {
+      "sha": "b6d5981bbd96cd25fb4f6e759e58b4d97979970a129b0937be386b62a49473bc",
+      "deps": [
+        "LastStrip",
+        "Charts"
+      ],
+      "external": []
+    },
+    "FirstEnd": {
+      "sha": "4e067bc1288a38d531282ab08bad9f4ee0af16c472cca60645442e6c6786a0d1",
+      "deps": [
+        "CarryOne"
+      ],
+      "external": []
+    },
+    "FifthFront": {
+      "sha": "d56ea54e75def81ef13454d3fa2dc7b80ef1410b5ef89d6536f61a1b5eb63b9b",
+      "deps": [
+        "Fifth",
+        "ChartStep"
+      ],
+      "external": []
+    },
+    "FifthEnd": {
+      "sha": "166497f2b7a4f919c788c8aa7df04e08b593a9bc2ba592e0c858f1ed6142c784",
+      "deps": [
+        "FifthFront"
+      ],
+      "external": []
+    },
+    "Coherent": {
+      "sha": "4b8c2ec53126e16d4eaa903732ee9b0871c49baf881960f20a71907c240f0d55",
+      "deps": [
+        "PhasePair"
+      ],
+      "external": []
+    },
+    "LockBoth": {
+      "sha": "37575ab4eedeff8fe933acea71d19a50e60ed1c85d32fff6a0665157f3bb84ff",
+      "deps": [
+        "Coherent",
+        "Schedule6"
+      ],
+      "external": []
+    },
+    "ReduceSix": {
+      "sha": "4e0580fbd4712beab6d0d03151b802282f4d8772708896c00e47e7437014d763",
+      "deps": [
+        "Branches",
+        "FirstEnd",
+        "FifthEnd",
+        "LockBoth"
+      ],
+      "external": []
+    },
+    "Joint": {
+      "sha": "7766eea492598b3284af29ae7c12f75739005f4beb414625bb4ba9c8503ab561",
+      "deps": [
+        "Branches",
+        "ReduceSix"
+      ],
+      "external": []
+    }
+  },
+  "tools": {
+    "lean.exe": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+    "leanchecker.exe": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853",
+    "Replay436.lean": "d287928ae5f8566f0942de1da429a1b6d933540efcce195faff2ac16db5abf76",
+    "lean_audit.py": "f528034af7977a7ebc815ef8c67aafdc07cfd2230a2e4f5c5bb413131593ff99",
+    "audit_436.py": "209472a0501513f31db4c8a8c6112ec45af51814507026ef26bec86163620581",
+    "Std.olean": "01fc63642199164e1130e6867823dffe0615999951681094917158c263a42c1e",
+    "Init.olean": "e619b6b24a1bf6a1b961271e047545ebe2c15a5e642f3c08033cb2f9a7accafd",
+    "Lean.olean": "43a7f55f4bec7d36995b192458dcec538d6cdb76dd915b3c39ebce74219dacf2",
+    "Replay.olean": "6684ade78c4b3446374ba853d754893e3097c6c3b1e66645ee81ee35b93b1761"
+  },
+  "entry": "Joint",
+  "requested": [
+    "Oct.SeedLift.diff",
+    "Oct.SeedLift.strip",
+    "Oct.SeedLift.forced",
+    "Oct.SeedLift.four",
+    "Seven.eight",
+    "Twin.ToFew.feasible",
+    "Twin.ToFour.feasible",
+    "Oct.fourSharp",
+    "Oct.family",
+    "Aligned8.liveStep",
+    "Aligned8.compare",
+    "Aligned8.copy12",
+    "Aligned8.rotate",
+    "Aligned8.three",
+    "Aligned8.period",
+    "Aligned8.linear",
+    "Aligned8.prefixBound",
+    "Aligned8.smallImplies",
+    "Aligned8.dividesCase",
+    "Aligned8.formula",
+    "Aligned8.sg_exists",
+    "Aligned8.outcome",
+    "Aligned8.family",
+    "EightCheck.project",
+    "EightCheck.onlySeven",
+    "EightCheck.z4Bounds",
+    "EightCheck.z7Bounds",
+    "EightCheck.eightIff",
+    "EightCheck.residual",
+    "ZSix.Field.close",
+    "ZSix.sumClose",
+    "ZSix.PlusTwo.firstWindow",
+    "ZSix.PlusTwo.width",
+    "ZSix.oddWidth",
+    "ZSix.firstCut",
+    "ZSix.second",
+    "ZSix.secondCut",
+    "ZSix.third",
+    "ZSix.fourth",
+    "ZSix.Mixed11.boundary",
+    "ZSix.Mixed11.strip",
+    "ZSix.Mixed11.aligned",
+    "ZSix.TwoFour.fit",
+    "ZSix.TwoFour.grid",
+    "ZSix.sixth",
+    "ZSix.residual",
+    "ZSix.main"
+  ],
+  "objects": {
+    "PureGame.Basic": "36a8951ce1514faa995821b53553f129a48d84e5136918506ba04d050080459a",
+    "Stretch": "3fdd7bb26b86907df189ca57f195bfbc79d8b35434f5ac8dda0d785ebc698bb3",
+    "Local": "160e7df54fd166597c3f7e2e3e2a66cfbf263db15eff0e5f7cd430042b381468",
+    "PureGame.RigidityTree": "ed723e05177e3f366782152c0f8ed03769c2903684ea776bdd3366259a774509",
+    "PureGame.Rigidity": "5f8938086b89a73f93aa87d1603be702c845c1a80445a36e3cc1855f46a4fa26",
+    "Thirteen": "4e3be9f39d2ce115185c72da1e8af5ae1f9946dfe56ace0a24cf590addf1b924",
+    "Palette": "876feaf2d2960fe0c3ab2eecba67fc75682263cd08c036867e4ae9a79976f03a",
+    "PureGame.Five": "929c6c63c4552acce4afd18263b66f7c7947f600a1d480077bb413ab258e69eb",
+    "Profiles": "c8ac84b8bc6bee43a99b41045a67a972785826cb6b02554ca698ec3f1a1eee17",
+    "Height": "ee5ad192ae3af6c77294f5e5a1af871c89f6c1945bd464af3294e70246feb0e9",
+    "PureGame.Other": "a66a27e95a75f2e051fa861298a30c4f016cff6268b0cd832c61926c5323162d",
+    "Spectrum": "4b08bdc61912d782472b162d81343193731673df22ba457a38f6884d48c5ed83",
+    "Reflect": "f02be23c818dfbad6d0ae604d57d8ba367cd79a8f95d1dc917656e567f4323ef",
+    "Exclusions": "777db2d789a3f0c1f067c9eb8300684f5d21c7990b7898c660dbee139137051e",
+    "Six": "430e2b5044732cd2eb350ecb551fecbb4e3f6807b5b082041f0856c3f1cac362",
+    "Growth": "658da928b0566766ed959110f09cd1eb92dfb39d8947798b14aa9e26b3a77e46",
+    "Wall": "7a5ab4f8743eefc913761c0e0d8b221976d4f8ad8d92c3eef998c10e2c5d6e4f",
+    "Budget": "1a833b06f343cfa6de376d73239021af21fea74d37d4edda70c98dc3c0b45b63",
+    "First": "996812176ce8f670e42e543644c1b26895d260d588cb593b85f9551e7faf44db",
+    "Right": "d6af201c791b33fe60660b85c0ef6c8c759d4ed8557e373aad8c1447438d440a",
+    "Pin": "5883a44707d75c54670b9796d373f28b66b5be2b1e2e9eb46ba0acdce3870393",
+    "CaseFour": "f1854839190baf552e30701f2cadb201596d3676ca32ccccbb8310846a6a9067",
+    "Bound": "3ee105370f519519c4f36965b3e4c8ec84b15c725a87bed6d740f95073cc9355",
+    "Expand": "82a4c0be7d3455b75ebf60debfa6a08215a80c0adfb5c112b43a1e7aedde8426",
+    "Mixed": "c58b40802f21f67f94bccb814042a72613feccd5da3135d5ddae0568e71a737e",
+    "Arithmetic": "b180e1c40c97729fbaf24fbeb8980dd3474fbed7fee6548ed36be28600ff474b",
+    "Main": "2f98174dcc84c11b303b7934c9e71018ebe41534fc2ebd9717265192ac02bc51",
+    "TwinWall": "34cd7198c59397e0b980fad7a622992443444d08d82a8f9fb225c756456fb170",
+    "FourGrid": "7704a9e1043272a2738d12764f1bf6758c03920a20a54f5de3bd2685853a3d7e",
+    "Gap": "6a9f034aafb5c954906e537e7370ceec577c5befb63409ac1f71ffa2d455d6e8",
+    "Cross": "b6e6df2245522e26c692a76606c684e5a51cc39c8656afb3b4386c98379c1002",
+    "SeedLift": "ed68b92d6435cffd334aeda84cae6f9ede1bef8d41438138b60d5743c88279ba",
+    "Wings": "01b5afa76a2c1fed54a9621708b1316d4bd1dfc96652bdbe592dd01abe01d5cb",
+    "Priority": "e80c5e1a751237f39d4c64f06542235e3b363cd49c0329c61e04273d95781053",
+    "Multiple": "2c593869e3e3d58d9a3159245abcaf13f2216332f185643754481fdc05bc67ae",
+    "Result": "ada8ba2c8ba0a49ce4bf9baae301500b978a3a2e11ca326f82e9f8af110c04e0",
+    "Rotate": "eeb9f5e85b5c9303ea2c5e32d408cfcda0078326639ad8fa5d88ae38ebf987c9",
+    "AlignedExact": "46632bc62378f0f1204eaa8471fbb0fdf6581ef2c6ba061d11e596244cd31bb5",
+    "AlignedFamily": "b6adbfbf16a45dd87d85b9559671f2ec920c37de744d375f73b7343ebc6b582e",
+    "Rules": "9497d21dad425f18f10c34a480e323ccb9ed5114fcf659daf5a758961eb120ed",
+    "Template": "924d01702ae7c9f69dac58c1f6ef924dbd2b71a4053c460291f15ce0f19317a5",
+    "Ports": "bd3be604b12b6973413a14d1bc3c574992134bde402347209e6646527d1a60c2",
+    "BinaryCut": "3108ac2f71c3ab0d1e07f9fe27b7bb31b486af83f3b8351ef827e473a493b539",
+    "Counter.Digits": "fdf9ff192587143ed48aa2c4a0f60572bde7532fc90fdeb8874442ad18a717bc",
+    "Counter.Game": "2d2ed023107bfefea4b5f4119b148f4d97150a8217eb758f8a464828952ad82f",
+    "TwinLayout": "a436e647eb52e406c583b1c19e12f6bf1eb51717f4beaa5e7760d3f517847751",
+    "TwinRules": "9776cfdff75e210c5e9aeb392c5853efc452c30702419b1b050014c9f21c1dd6",
+    "Counter.Layout": "5a37fa3fc4f28cba8108c52baf71ea11f0b23eebaa30d666161a5a97a92dc216",
+    "Counter.Rules": "d50bac00969a54deea85db90d800eddf47c44ec2a4e65cc818b7ed4b8b79c9b8",
+    "Counter.Period": "dfac8d3dc323109bdc15642f418d31fe916e13a61da2e04dce9e64d43ab6265f",
+    "TwinPeriod": "fe6e65f536c7d8763ac2f90eb4da19e813eaa230ee48f819238b71de090859c7",
+    "Block": "6fd3de2c50447d45dcdaf1501431bc78fac6b66f5b0c9c63177934e9cc8c9d6d",
+    "Few": "f623dcc8cc3ff1d57542d645f8848bea2e5f1a5fee91e37e4ac70f7a880bc3ac",
+    "Solo": "27dbb95f37c9b422c6033822b73e23c39ff9281fb2763c6e71eba4aa56b281c5",
+    "Four": "43949f8924449e2719213a18aa075c9764106ae6e143a760297b296246a2e858",
+    "Sharp": "ee0f9ad41f60cb1c962352bea91c7f6730ea6904834c9fc150014ab3fbe19922",
+    "Transfer": "01eeceb797276944e43f1b5abb7d58b6b76236ebae4801f87fe60d8b769851a5",
+    "Families": "0bfdfa450b837c97c5f49d0b6ff6a708593658b0af491a1d474633a564564008",
+    "EightCheck": "d1db96fa98ca9945f22dfe0cc96d4229be23dfde3f6bf14a2b5cce1707b3258b",
+    "SixCore": "f03cacd1751ecef4438feacaab5e387c98b2c75807d2a5e3dd521651a77cd4b6",
+    "Rightward": "75b29a61e21ca8ea28c1f624562bd902be4d676ee44ceb881384d9e491878231",
+    "Front": "d2014f26f42e417300cb86e773f9d2c6e9e67f10776c256ad9fabc0d6ebd000b",
+    "Ribbon": "98c8b9f4f07a35dcfc0078b9d5c6cb70b6250e0dee509750478e7e71162f1a3d",
+    "Second": "314f47dc9b4c513f9bd93f695e270cbe76bc796a841897e319a89103c236fbfd",
+    "Windows": "a2e5bdd38e0c2d16de6a581dc39ee2342c689a01211e405b18b06d7ee3152c84",
+    "PlusFour": "9390886e2e705b7f533b352286874543e01141afce705571238307ce7215a7fb",
+    "FourthStart": "f63cb964f3c237df8f741a3423ab1991d250802302678ed9f9a0eab359740f20",
+    "FourthPhase": "26c43f02303073bc658e56941fe768cea83ed456f225ca1481178f4cf5801129",
+    "FourthGap": "12459b8ab96108b486315850704ac3e02644c411fcbadde68ac203aab50d9eec",
+    "FourthEnd": "f158cf163ee95087da6d8579d1ac3e2a5332b00537a43a2a8c38161d23ffacd1",
+    "SmallRows": "61c92e32e9f4233e31feaffc546a6807ca4c749f81e1ac7c8347e5c469e140cc",
+    "Schedule6": "87fef87d2c151c0976c1ad916e2e12741aece96ffdeed0c25f1c2c84dac44b3a",
+    "Sixth": "6f8fa3d3f177de7c614c3e6671828f4e827092a7669221743fc99f7b4393b32d",
+    "HighRows": "66b56d84d1d8b3788119585f2faec804c94447639016762d18ebc17689faf2da",
+    "Charts": "65f4d6e1519fcd1b9e27c69e311d93d1d43922e0e7baa8e4ba3fedaf928f0757",
+    "ChartStep": "9d1ee0905266f3520e877271da15422f458842915f78e039e8fdcb3c3ee82b4b",
+    "SixthEnd": "ce0bf7f5d4d57b6e9796577c83d831dbc35f690cdcd22e5450a413f7e600fae2",
+    "Mixed11": "dcef2dc55e05d16c5948540fed458ef5c0b37ab2844ffe2ca577eacf06375da4",
+    "Fifth": "feb2fee5c615be62c8126ba390c42e0503bf4e434d2a9d2332a28b6b1768aceb",
+    "Branches": "48ef8b53043651efdefb95d4f57da8bdf28d763d1facfc0b7ca422c179f81909",
+    "DelayFront": "df21a0d623b3a629bef8bd6cd5f2dc405ab63cf32dc27ea4787693550cfff390",
+    "PhasePair": "2b0130ecb81d747dab21154d5429fe9024c14a371911f68723049b75556fdc24",
+    "Stripe": "cacdf26d2f4f72b31e6165c11f2ec6d561e1df0afd3ff1280bd569f6f6a18c47",
+    "SecondEnd": "4c18cc08a08afca544276db5b6465af8bad769d79d4c1c7d64e379d543e0bad6",
+    "FirstStripe": "bbeadf9eda3883e2ffe6875bd986d67d46aace7edbc4ff18647bc0e6d4b6829a",
+    "LastStrip": "5c0414ff0e6da4c89183048e473e73112b267e803cc429192b9bfad55449f358",
+    "CarryOne": "1a1fbf8b2784f9e13f72e0bce0820e5523f57ed1caa6c5b92ae26e713b4c3f34",
+    "FirstEnd": "067356e8988756ef43fe1c754494748281eaf3edd5be23f212e2c6eba865b5b1",
+    "FifthFront": "fb9e8348320d774da5a18e2f58b3a433ab2c99b6ee1baea380d997c1c1774530",
+    "FifthEnd": "fe6660fabe347e0994eca9be7d66986d5d261e8c090e0555cd2d3b215dde7aa3",
+    "Coherent": "784e8a0147350737e6be2067991c2629502889b5a8978de1e8440d845beba214",
+    "LockBoth": "f04f1ed9b61d683716eda368b908e18037caf1728f7408970f43eea03c3903f5",
+    "ReduceSix": "1d2a28ccc82e5c33d1437ae9abf2df13dec6659d8f30f6e83cec9857b20dc74c",
+    "Joint": "e66a4d1ab5aea8cc5cdef1e960074a588bee6d315e94dcb6129343ffae3f0f66"
+  },
+  "steps": [
+    {
+      "stage": "version",
+      "cmd": [
+        "lean.exe",
+        "--version"
+      ],
+      "exit": 0,
+      "seconds": 0.078,
+      "stdout": "e4cf4bdb1b3f0e23893e26fe7858c82292ade6b9466e70a80dd4e994436d1407",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-1",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Basic.olean",
+        "PureGame/Basic.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.469,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-2",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Stretch.olean",
+        "Stretch.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.031,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-3",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Local.olean",
+        "Local.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.907,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-4",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/RigidityTree.olean",
+        "PureGame/RigidityTree.lean"
+      ],
+      "exit": 0,
+      "seconds": 37.562,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-5",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Rigidity.olean",
+        "PureGame/Rigidity.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.047,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-6",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Thirteen.olean",
+        "Thirteen.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.735,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-7",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Palette.olean",
+        "Palette.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.015,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-8",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Five.olean",
+        "PureGame/Five.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.844,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-9",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Profiles.olean",
+        "Profiles.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.125,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-10",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Height.olean",
+        "Height.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.093,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-11",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Other.olean",
+        "PureGame/Other.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.485,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-12",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Spectrum.olean",
+        "Spectrum.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.204,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-13",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Reflect.olean",
+        "Reflect.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.843,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-14",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Exclusions.olean",
+        "Exclusions.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.922,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-15",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Six.olean",
+        "Six.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.25,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-16",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Growth.olean",
+        "Growth.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.062,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-17",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Wall.olean",
+        "Wall.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.922,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-18",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Budget.olean",
+        "Budget.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.812,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-19",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "First.olean",
+        "First.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.703,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-20",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Right.olean",
+        "Right.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.719,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-21",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Pin.olean",
+        "Pin.lean"
+      ],
+      "exit": 0,
+      "seconds": 54.25,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-22",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CaseFour.olean",
+        "CaseFour.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.157,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-23",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Bound.olean",
+        "Bound.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.907,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-24",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Expand.olean",
+        "Expand.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.781,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-25",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Mixed.olean",
+        "Mixed.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.86,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-26",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Arithmetic.olean",
+        "Arithmetic.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.875,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-27",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Main.olean",
+        "Main.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.235,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-28",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "TwinWall.olean",
+        "TwinWall.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.329,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-29",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FourGrid.olean",
+        "FourGrid.lean"
+      ],
+      "exit": 0,
+      "seconds": 7.188,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-30",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Gap.olean",
+        "Gap.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.407,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-31",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Cross.olean",
+        "Cross.lean"
+      ],
+      "exit": 0,
+      "seconds": 4.985,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-32",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "SeedLift.olean",
+        "SeedLift.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.094,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-33",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Wings.olean",
+        "Wings.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.64,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-34",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Priority.olean",
+        "Priority.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.953,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-35",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Multiple.olean",
+        "Multiple.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.312,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-36",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Result.olean",
+        "Result.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.985,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-37",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Rotate.olean",
+        "Rotate.lean"
+      ],
+      "exit": 0,
+      "seconds": 35.968,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-38",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "AlignedExact.olean",
+        "AlignedExact.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.125,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-39",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "AlignedFamily.olean",
+        "AlignedFamily.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.032,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-40",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Rules.olean",
+        "Rules.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.578,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-41",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Template.olean",
+        "Template.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.922,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-42",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Ports.olean",
+        "Ports.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.734,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-43",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "BinaryCut.olean",
+        "BinaryCut.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.485,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-44",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Digits.olean",
+        "Counter/Digits.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.235,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-45",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Game.olean",
+        "Counter/Game.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.703,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-46",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "TwinLayout.olean",
+        "TwinLayout.lean"
+      ],
+      "exit": 0,
+      "seconds": 8.109,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-47",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "TwinRules.olean",
+        "TwinRules.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.859,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-48",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Layout.olean",
+        "Counter/Layout.lean"
+      ],
+      "exit": 0,
+      "seconds": 14.5,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-49",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Rules.olean",
+        "Counter/Rules.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.828,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-50",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Counter/Period.olean",
+        "Counter/Period.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.672,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-51",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "TwinPeriod.olean",
+        "TwinPeriod.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.672,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-52",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Block.olean",
+        "Block.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.766,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-53",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Few.olean",
+        "Few.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.578,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-54",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Solo.olean",
+        "Solo.lean"
+      ],
+      "exit": 0,
+      "seconds": 4.0,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-55",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Four.olean",
+        "Four.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.734,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-56",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Sharp.olean",
+        "Sharp.lean"
+      ],
+      "exit": 0,
+      "seconds": 9.234,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-57",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Transfer.olean",
+        "Transfer.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.547,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-58",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Families.olean",
+        "Families.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.75,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-59",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "EightCheck.olean",
+        "EightCheck.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.562,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-60",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "SixCore.olean",
+        "SixCore.lean"
+      ],
+      "exit": 0,
+      "seconds": 5.437,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-61",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Rightward.olean",
+        "Rightward.lean"
+      ],
+      "exit": 0,
+      "seconds": 47.75,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-62",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Front.olean",
+        "Front.lean"
+      ],
+      "exit": 0,
+      "seconds": 6.031,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-63",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Ribbon.olean",
+        "Ribbon.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.671,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-64",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Second.olean",
+        "Second.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.391,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-65",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Windows.olean",
+        "Windows.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.203,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-66",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PlusFour.olean",
+        "PlusFour.lean"
+      ],
+      "exit": 0,
+      "seconds": 12.297,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-67",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FourthStart.olean",
+        "FourthStart.lean"
+      ],
+      "exit": 0,
+      "seconds": 9.219,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-68",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FourthPhase.olean",
+        "FourthPhase.lean"
+      ],
+      "exit": 0,
+      "seconds": 14.343,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-69",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FourthGap.olean",
+        "FourthGap.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.656,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-70",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FourthEnd.olean",
+        "FourthEnd.lean"
+      ],
+      "exit": 0,
+      "seconds": 16.219,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-71",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "SmallRows.olean",
+        "SmallRows.lean"
+      ],
+      "exit": 0,
+      "seconds": 25.578,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-72",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Schedule6.olean",
+        "Schedule6.lean"
+      ],
+      "exit": 0,
+      "seconds": 8.079,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-73",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Sixth.olean",
+        "Sixth.lean"
+      ],
+      "exit": 0,
+      "seconds": 8.188,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-74",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "HighRows.olean",
+        "HighRows.lean"
+      ],
+      "exit": 0,
+      "seconds": 26.516,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-75",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Charts.olean",
+        "Charts.lean"
+      ],
+      "exit": 0,
+      "seconds": 5.015,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-76",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "ChartStep.olean",
+        "ChartStep.lean"
+      ],
+      "exit": 0,
+      "seconds": 15.078,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-77",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "SixthEnd.olean",
+        "SixthEnd.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.907,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-78",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Mixed11.olean",
+        "Mixed11.lean"
+      ],
+      "exit": 0,
+      "seconds": 9.406,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-79",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Fifth.olean",
+        "Fifth.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.813,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-80",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Branches.olean",
+        "Branches.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.266,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-81",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "DelayFront.olean",
+        "DelayFront.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.625,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-82",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PhasePair.olean",
+        "PhasePair.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.797,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-83",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Stripe.olean",
+        "Stripe.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.375,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-84",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "SecondEnd.olean",
+        "SecondEnd.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.313,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-85",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FirstStripe.olean",
+        "FirstStripe.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.953,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-86",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "LastStrip.olean",
+        "LastStrip.lean"
+      ],
+      "exit": 0,
+      "seconds": 15.515,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-87",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CarryOne.olean",
+        "CarryOne.lean"
+      ],
+      "exit": 0,
+      "seconds": 27.031,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-88",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FirstEnd.olean",
+        "FirstEnd.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.266,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-89",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FifthFront.olean",
+        "FifthFront.lean"
+      ],
+      "exit": 0,
+      "seconds": 2.282,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-90",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FifthEnd.olean",
+        "FifthEnd.lean"
+      ],
+      "exit": 0,
+      "seconds": 11.906,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-91",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Coherent.olean",
+        "Coherent.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.484,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-92",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "LockBoth.olean",
+        "LockBoth.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.391,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-93",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "ReduceSix.olean",
+        "ReduceSix.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.984,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "build-94",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Joint.olean",
+        "Joint.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.516,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "entries",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "EntryAudit.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.187,
+      "stdout": "20cdc8aa1ccc82b5e779ae6dbfb08c9bca12f400776a57bf5e65cb33aced2ae7",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "replay",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "--run",
+        "AtlasReplay.lean",
+        "Joint",
+        "PureGame.Basic",
+        "Stretch",
+        "Local",
+        "PureGame.RigidityTree",
+        "PureGame.Rigidity",
+        "Thirteen",
+        "Palette",
+        "PureGame.Five",
+        "Profiles",
+        "Height",
+        "PureGame.Other",
+        "Spectrum",
+        "Reflect",
+        "Exclusions",
+        "Six",
+        "Growth",
+        "Wall",
+        "Budget",
+        "First",
+        "Right",
+        "Pin",
+        "CaseFour",
+        "Bound",
+        "Expand",
+        "Mixed",
+        "Arithmetic",
+        "Main",
+        "TwinWall",
+        "FourGrid",
+        "Gap",
+        "Cross",
+        "SeedLift",
+        "Wings",
+        "Priority",
+        "Multiple",
+        "Result",
+        "Rotate",
+        "AlignedExact",
+        "AlignedFamily",
+        "Rules",
+        "Template",
+        "Ports",
+        "BinaryCut",
+        "Counter.Digits",
+        "Counter.Game",
+        "TwinLayout",
+        "TwinRules",
+        "Counter.Layout",
+        "Counter.Rules",
+        "Counter.Period",
+        "TwinPeriod",
+        "Block",
+        "Few",
+        "Solo",
+        "Four",
+        "Sharp",
+        "Transfer",
+        "Families",
+        "EightCheck",
+        "SixCore",
+        "Rightward",
+        "Front",
+        "Ribbon",
+        "Second",
+        "Windows",
+        "PlusFour",
+        "FourthStart",
+        "FourthPhase",
+        "FourthGap",
+        "FourthEnd",
+        "SmallRows",
+        "Schedule6",
+        "Sixth",
+        "HighRows",
+        "Charts",
+        "ChartStep",
+        "SixthEnd",
+        "Mixed11",
+        "Fifth",
+        "Branches",
+        "DelayFront",
+        "PhasePair",
+        "Stripe",
+        "SecondEnd",
+        "FirstStripe",
+        "LastStrip",
+        "CarryOne",
+        "FirstEnd",
+        "FifthFront",
+        "FifthEnd",
+        "Coherent",
+        "LockBoth",
+        "ReduceSix",
+        "Joint"
+      ],
+      "exit": 0,
+      "seconds": 139.578,
+      "stdout": "8451f5f4a3f856f4402456759ca7b473596df25980344f8c3e5fec3f7f3e75ce",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "fresh",
+      "cmd": [
+        "leanchecker.exe",
+        "--fresh",
+        "--verbose",
+        "Joint"
+      ],
+      "exit": 0,
+      "seconds": 138.422,
+      "stdout": "03c7d9f7f42da0f5a51c02b6a82f137af05aaaa3445de207f69a51c0a1d6a626",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "distribution": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "axioms": {
+    "Oct.SeedLift.diff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Oct.SeedLift.strip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Oct.SeedLift.forced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Oct.SeedLift.four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Seven.eight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Twin.ToFew.feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Twin.ToFour.feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Oct.fourSharp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Oct.family": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.liveStep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.compare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.copy12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.rotate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.prefixBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.smallImplies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.dividesCase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.sg_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.outcome": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Aligned8.family": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EightCheck.project": [],
+    "EightCheck.onlySeven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EightCheck.z4Bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EightCheck.z7Bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EightCheck.eightIff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EightCheck.residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.Field.close": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.sumClose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.PlusTwo.firstWindow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.PlusTwo.width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.oddWidth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZSix.firstCut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.secondCut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.third": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.fourth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.Mixed11.boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.Mixed11.strip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.Mixed11.aligned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.TwoFour.fit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.TwoFour.grid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.sixth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ZSix.main": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "coverage": {
+    "modules": 94,
+    "physical": 3723,
+    "unique": 3723,
+    "theorems": 3347,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "copies": 0,
+    "rechecked": 0,
+    "companions": 3
+  },
+  "name_matches": [
+    "AX\tPureGame.RigidityTree\tPureGame.Rigidity.exception\tdefinition\t#[]",
+    "REPLAY\tPureGame.RigidityTree\tPureGame.Rigidity.exception",
+    "AX\tPureGame.Rigidity\tPureGame.Rigidity.exception.eq_1\ttheorem\t#[]",
+    "REPLAY\tPureGame.Rigidity\tPureGame.Rigidity.exception.eq_1",
+    "AX\tBinaryCut\tBinaryCut.exception._proof_1_4\ttheorem\t#[propext, Quot.sound]",
+    "REPLAY\tBinaryCut\tBinaryCut.exception._proof_1_4",
+    "AX\tBinaryCut\tBinaryCut.exception._proof_1_2\ttheorem\t#[propext, Quot.sound]",
+    "REPLAY\tBinaryCut\tBinaryCut.exception._proof_1_2",
+    "AX\tBinaryCut\tBinaryCut.exception._proof_1_3\ttheorem\t#[propext, Quot.sound]",
+    "REPLAY\tBinaryCut\tBinaryCut.exception._proof_1_3",
+    "AX\tBinaryCut\tBinaryCut.exception._proof_1_1\ttheorem\t#[propext, Quot.sound]",
+    "REPLAY\tBinaryCut\tBinaryCut.exception._proof_1_1",
+    "AX\tBinaryCut\tBinaryCut.exception\ttheorem\t#[propext, Quot.sound]",
+    "REPLAY\tBinaryCut\tBinaryCut.exception"
+  ]
+}

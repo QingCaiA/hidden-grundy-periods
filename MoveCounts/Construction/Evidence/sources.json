@@ -1,0 +1,238 @@
+{
+  "public_archive": {
+    "sha256": "60e6c966167d01b90426651da54c1c1a4ae5d07cf1e9a249cb2f3cb6e780a59b",
+    "doi": "10.5281/zenodo.25748777"
+  },
+  "lean": {
+    "BinaryCut.lean": {
+      "sha256": "0d3991a90b02c050a646db09db0252ca155084fef38c790e3bcec494239aba53",
+      "source": "this proof or adaptation"
+    },
+    "Block.lean": {
+      "sha256": "4a79acd22c4bea2c12210658a0adc28a7d1693c2ce707e7430964b625aae65a0",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Block.lean",
+      "public_equal": true
+    },
+    "Budget.lean": {
+      "sha256": "323c6050264142bf020fed920d6b16fb0738ded800e486a9b0a9b5d31a13610d",
+      "source": "this proof or adaptation"
+    },
+    "Columns.lean": {
+      "sha256": "90cb1762b76db47a7082e67a6c37c6a1f36821e003cb12eb238986d357eae861",
+      "source": "this proof or adaptation"
+    },
+    "Counter/Data.lean": {
+      "sha256": "0fe6e060441c69c9c6ab8927891d49e6fb45d55bc9200987145fc25eef3a293c",
+      "counter": "10.5281/zenodo.25128189 local release"
+    },
+    "Counter/Digits.lean": {
+      "sha256": "d1b71c4d4bce0a7733be68c98c7b8817420dba237e509af3948b739dbddf3d42",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Counter/Digits.lean",
+      "public_equal": true,
+      "counter": "10.5281/zenodo.25128189 local release"
+    },
+    "Counter/Game.lean": {
+      "sha256": "38900aeaabad5b8fc96a8178a82ac4f160172f3100c8190a6e4fc2bc4f581a26",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Counter/Game.lean",
+      "public_equal": true,
+      "counter": "10.5281/zenodo.25128189 local release"
+    },
+    "Counter/Inverse.lean": {
+      "sha256": "bd9d7eb75fc4521390211337167b404cda9d98ae5fef5c31ce4937cf8f6dc767",
+      "counter": "10.5281/zenodo.25128189 local release"
+    },
+    "Counter/Layout.lean": {
+      "sha256": "3492b8c81a35f14be29bf3cff11011523e3a022e68aeae2183cd4ad794782a12",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Counter/Layout.lean",
+      "public_equal": true,
+      "counter": "10.5281/zenodo.25128189 local release"
+    },
+    "Counter/Period.lean": {
+      "sha256": "3db56a4309c2f36c80450f17af7e1bb0856f2a233c110efc1b4b23a76ea1227b",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Counter/Period.lean",
+      "public_equal": true,
+      "counter": "10.5281/zenodo.25128189 local release"
+    },
+    "Counter/Prefix.lean": {
+      "sha256": "ee11c32cdc2103734a0abef99a05357879f5c1eba5ba39c9ce3d4ec891ef4647",
+      "counter": "10.5281/zenodo.25128189 local release"
+    },
+    "Counter/Rules.lean": {
+      "sha256": "91a1b5227d4281c2db9f6dd39097ec3abf3d16266ccf81c7d612cd875c7876e4",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Counter/Rules.lean",
+      "public_equal": true,
+      "counter": "10.5281/zenodo.25128189 local release"
+    },
+    "ExactCost.lean": {
+      "sha256": "71a7eab3c8f4bc43b4ea29346b603df27271a394767c224612ac44006198fbe6",
+      "source": "this proof or adaptation"
+    },
+    "Families.lean": {
+      "sha256": "11bf4345a90de483b1a893eefe38cee74531027bfef1e3cf64d46731b739355b",
+      "source": "this proof or adaptation"
+    },
+    "Few.lean": {
+      "sha256": "a032646435b3a5aeca86ef985614c6b3cd6a692d6493f2b4009a241209b39cf0",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Few.lean",
+      "public_equal": true
+    },
+    "Four.lean": {
+      "sha256": "7310fbdba677b3e037febbde766e3f8c1fe67e70047f21dca32af8d080a46ab0",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Four.lean",
+      "public_equal": true
+    },
+    "Main.lean": {
+      "sha256": "95b3fe46fa867dc7e835b6360cac71e3be58a53c7eb32eaa6d66684237cf9212",
+      "source": "this proof or adaptation"
+    },
+    "Ports.lean": {
+      "sha256": "dba5bcec65e9dd674cff1571af82469f2818f4acca01758cfbc15c1a0bd4989d",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Ports.lean",
+      "public_equal": true
+    },
+    "Pullback.lean": {
+      "sha256": "ba034d0b94a3366e8f1e315d647968124c4d0fa6e3f5313a93d1a0e5ed0cd1c2",
+      "source": "this proof or adaptation"
+    },
+    "PureGame/Basic.lean": {
+      "sha256": "6066971c6bf95cd8dc249ab89a346611f382d0624ee2e77e6c28fd0dd7d7e5ca",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/PureGame/Basic.lean",
+      "public_equal": true
+    },
+    "Rank.lean": {
+      "sha256": "261aaefa4d5776a42ea0e51fd9151f998375741ccd4d9dbdd385c02a65d004fa",
+      "source": "this proof or adaptation"
+    },
+    "Replay.lean": {
+      "sha256": "3d3fcb1263c3e2daf4c25bf2bc8d765ee5b53d06251266f5fd1b8f96969714c0",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Replay.lean",
+      "public_equal": true
+    },
+    "Rules.lean": {
+      "sha256": "74d923237847947f32750fdebd1b1395bb7fe7f136ef90f219b654fa0f7636e7",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Rules.lean",
+      "public_equal": true
+    },
+    "Sharp.lean": {
+      "sha256": "df803e4e9ae644b598a95be38ee11f8277e41b854c952ae7a03cf866b1dd21b0",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Sharp.lean",
+      "public_equal": true
+    },
+    "Solo.lean": {
+      "sha256": "4ed336282b52b78eaa988ed14de85099c99b4f63047bd5202ebd0503a6681071",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Solo.lean",
+      "public_equal": true
+    },
+    "Template.lean": {
+      "sha256": "c60b18341a9c966251e93a5054c34c06d040bc31fc7f83a16f889d9de2f98618",
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "public": "PurePeriods/Height/Lean/Template.lean",
+      "public_equal": true
+    },
+    "Transfer.lean": {
+      "sha256": "27383441448c4462b9f60c8dd962aa66289762a7c47b85d611f18983325e22e2",
+      "source": "this proof or adaptation"
+    },
+    "TwinInverse.lean": {
+      "sha256": "df273c84df73f388b88f3f559ea7087e08a662bfa4d277e5e53627b9649b793e",
+      "source": "this proof or adaptation"
+    },
+    "TwinLayout.lean": {
+      "sha256": "1356c9b761e2655deebec7b13e5f872320572052f6bf668c4273576bbc498652",
+      "source": "this proof or adaptation"
+    },
+    "TwinPeriod.lean": {
+      "sha256": "573bb2f32ef0fce03f2b839484136d1cb14a7bb375af626e39021b78acc324ce",
+      "source": "this proof or adaptation"
+    },
+    "TwinRules.lean": {
+      "sha256": "9dfe17b43b40c4ad8f3132a6e6839a064ea7bb130679989f6bdcfe6ea17a00e2",
+      "source": "this proof or adaptation"
+    }
+  },
+  "seven": {
+    "source": "A-R16-R35-20261229-SEVEN",
+    "receipt": {
+      "status": "PASS",
+      "inputs": 31,
+      "objects": 27,
+      "commands": 62,
+      "summary": "REPLAY PASS modules=27 entries=980 unique=980 copies=0 public=172 private=10 theorem_slots=877 generated_rec=0 axioms=Classical.choice,Quot.sound,propext",
+      "identical": {
+        "audit.txt": "1b73e31baa68a20fb9c3f0f3f19efe44f01edc325151fd894a102de091901544",
+        "inventory.tsv": "720cb63bf96e9cd58783b223cf90c10f2d661acc455bef2137ea68a1a8d14dc4",
+        "replay.txt": "c718369f260dd974f82c19baaa1018e18d7ce3396b20b9b23c04319ed6fcb5e3",
+        "version.txt": "e4cf4bdb1b3f0e23893e26fe7858c82292ade6b9466e70a80dd4e994436d1407",
+        "fresh.txt": "c6637184297fbd9c51adb73b88873e72a05741eff5d6eec0dd15936025921bc4",
+        "edges.tsv": "bbf7a256fed0d3ce82a3226377897b204bb4749021da03c43b634c053a17988e"
+      }
+    },
+    "sha256": {
+      "Growth.lean": "3e2489798e50e2f0566024f5b7eab5c81545b7443c52663147b7e87c904bf9f3",
+      "Main.lean": "46210f5f7bb623cb5d6bd2d288c6b04884e0600513a9c0421a0fd58d8b472c44",
+      "Bound.lean": "c6e59f563beef2922cab671cf099251b28cd76d97662e2ce3f0c18f7534e9ee0",
+      "PureGame/Basic.lean": "6066971c6bf95cd8dc249ab89a346611f382d0624ee2e77e6c28fd0dd7d7e5ca"
+    }
+  },
+  "additional": [
+    {
+      "source": "A-R16-20261229-PAIR25",
+      "file": "Inverse.lean",
+      "sha256": "f33fe47a8f337cd66d24a3be0a75f7ca06b8ecfe319f1b2d3e6d75b835c37a2c"
+    },
+    {
+      "source": "A-R16-20261229-PAIR25",
+      "file": "Cost.lean",
+      "sha256": "da3b7717899853c38bcdb5e04bf54246354a2a9ac5359bd9146735a0f1a53a80"
+    },
+    {
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "file": "Instances.lean",
+      "sha256": "d03bc2b371cc485d46430172920ae72abce897d187044f70184e717e2385efcc"
+    },
+    {
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "file": "Main.lean",
+      "sha256": "2e585f2c34a1fee110bc5b0aec0b6e8946dc5d285335f2df950a84abf69b269d"
+    },
+    {
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "file": "Reflect.lean",
+      "sha256": "a52d814f912ca48fb7f30298bd66e6d3ff0c1d3ce58b5a6447336b0bd5a41204"
+    },
+    {
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "file": "Exclusions.lean",
+      "sha256": "b076ebfebb36adef644a0cdca1ec580628a220ba46a9e02e80a65295c47b2613"
+    },
+    {
+      "source": "A-R16-R35-20261229-HEIGHT5",
+      "file": "Palette.lean",
+      "sha256": "c48d3c3809fffa72994f364df83870ab5b11beefb76677c4983f626916a570b2"
+    },
+    {
+      "source": "A-R16-R35-20261229-T1BOUND",
+      "file": "Palette.lean",
+      "sha256": "c48d3c3809fffa72994f364df83870ab5b11beefb76677c4983f626916a570b2"
+    },
+    {
+      "source": "A-R16-R35-20261229-T1BOUND",
+      "file": "Six.lean",
+      "sha256": "c1533221100fe82ed273ae91dfdd964f0fe530f75f9b9cc0594f9c31c3792b4a"
+    }
+  ]
+}

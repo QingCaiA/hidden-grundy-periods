@@ -1,0 +1,1028 @@
+$ lean -j1 -DwarningAsError=true --run Replay.lean Gate Rules Template PureGame.Basic Ports Block Four Few BinaryCut Rank Columns Gate
+MODULE	Rules	29
+MODULE	Template	41
+MODULE	PureGame.Basic	11
+MODULE	Ports	59
+MODULE	BinaryCut	33
+MODULE	Rank	32
+MODULE	Block	48
+MODULE	Four	40
+MODULE	Columns	75
+MODULE	Few	28
+MODULE	Gate	74
+DELTA	470
+GRAPH nodes=2394 axioms=#[propext, Classical.choice, Quot.sound]
+AX	Rules	R16.Reach	definition	#[]
+REPLAY	Rules	R16.Reach
+AX	Rules	R16.sg_unique	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.sg_unique
+AX	Rules	R16.Tail	definition	#[]
+REPLAY	Rules	R16.Tail
+AX	Rules	R16.Out	definition	#[]
+REPLAY	Rules	R16.Out
+AX	Rules	R16.separated._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.separated._proof_1_1
+AX	Rules	R16.Spec	definition	#[]
+REPLAY	Rules	R16.Spec
+AX	Rules	R16.avoids	theorem	#[]
+REPLAY	Rules	R16.avoids
+AX	Rules	R16.solve.eq_def	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.solve.eq_def
+AX	Rules	R16.coverIdx	theorem	#[propext]
+REPLAY	Rules	R16.coverIdx
+AX	Rules	R16.solved	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.solved
+AX	Rules	R16.solved._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.solved._proof_1_4
+AX	Rules	R16.prefix_unique._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.prefix_unique._proof_1_2
+AX	Rules	R16.SG	definition	#[]
+REPLAY	Rules	R16.SG
+AX	Rules	R16.Rule	definition	#[]
+REPLAY	Rules	R16.Rule
+AX	Rules	R16.prefix_unique._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.prefix_unique._proof_1_1
+AX	Rules	R16.witness	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.witness
+AX	Rules	R16.cut	theorem	#[propext]
+REPLAY	Rules	R16.cut
+AX	Rules	R16.solve._proof_1	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.solve._proof_1
+AX	Rules	R16.solved._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.solved._proof_1_2
+AX	Rules	R16.solved._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.solved._proof_1_3
+AX	Rules	R16.Pos	definition	#[]
+REPLAY	Rules	R16.Pos
+AX	Rules	R16.separated	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.separated
+AX	Rules	R16.Rep	definition	#[]
+REPLAY	Rules	R16.Rep
+AX	Rules	R16.solve.eq_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.solve.eq_1
+AX	Rules	R16.Bits	definition	#[]
+REPLAY	Rules	R16.Bits
+AX	Rules	R16.Hit	definition	#[]
+REPLAY	Rules	R16.Hit
+AX	Rules	R16.sg_unique._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.sg_unique._proof_1_1
+AX	Rules	R16.solve	definition	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rules	R16.solve
+AX	Rules	R16.prefix_unique	theorem	#[propext, Quot.sound]
+REPLAY	Rules	R16.prefix_unique
+AX	Template	R16.certify._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_15
+AX	Template	R16.Test.lower	theorem	#[]
+REPLAY	Template	R16.Test.lower
+AX	Template	R16.certify._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_2
+AX	Template	R16.certify._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_3
+AX	Template	R16.Test.fixed	theorem	#[]
+REPLAY	Template	R16.Test.fixed
+AX	Template	R16.aligned._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.aligned._proof_1_1
+AX	Template	R16.Test.recOn	definition	#[]
+REPLAY	Template	R16.Test.recOn
+AX	Template	R16.Test.small	theorem	#[]
+REPLAY	Template	R16.Test.small
+AX	Template	R16.Table	definition	#[]
+REPLAY	Template	R16.Table
+AX	Template	R16.certify._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_13
+AX	Template	R16.certify._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_10
+AX	Template	R16.certify._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_12
+AX	Template	R16.certify._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_16
+AX	Template	R16.Test.rec	recursor	#[]
+REPLAY	Template	R16.Test.rec
+AX	Template	R16.certify._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_9
+AX	Template	R16.Test	inductive	#[]
+REPLAY	Template	R16.Test
+AX	Template	R16.certify._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_11
+AX	Template	R16.certify._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_14
+AX	Template	R16.Test.offset	theorem	#[]
+REPLAY	Template	R16.Test.offset
+AX	Template	R16.certify._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_6
+AX	Template	R16.Test.casesOn	definition	#[]
+REPLAY	Template	R16.Test.casesOn
+AX	Template	R16.certify._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_8
+AX	Template	R16.value_bound	theorem	#[]
+REPLAY	Template	R16.value_bound
+AX	Template	R16.encode	definition	#[]
+REPLAY	Template	R16.encode
+AX	Template	R16.Test.mk._flat_ctor	definition	#[]
+REPLAY	Template	R16.Test.mk._flat_ctor
+AX	Template	R16.valid	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.valid
+AX	Template	R16.Test.shifted	theorem	#[]
+REPLAY	Template	R16.Test.shifted
+AX	Template	R16.certify._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_5
+AX	Template	R16.Test.bound	theorem	#[]
+REPLAY	Template	R16.Test.bound
+AX	Template	R16.Test.width	theorem	#[]
+REPLAY	Template	R16.Test.width
+AX	Template	R16.valid._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.valid._proof_1_1
+AX	Template	R16.aligned._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.aligned._proof_1_2
+AX	Template	R16.aligned._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.aligned._proof_1_3
+AX	Template	R16.aligned	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.aligned
+AX	Template	R16.Test.mk	constructor	#[]
+REPLAY	Template	R16.Test.mk
+AX	Template	R16.certify._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_1
+AX	Template	R16.certify	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Template	R16.certify
+AX	Template	R16.certify._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_4
+AX	Template	R16.moves	definition	#[]
+REPLAY	Template	R16.moves
+AX	Template	R16.certify._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Template	R16.certify._proof_1_7
+AX	Template	R16.enc_cell	theorem	#[propext]
+REPLAY	Template	R16.enc_cell
+AX	PureGame.Basic	PureGame.IsSG	definition	#[]
+REPLAY	PureGame.Basic	PureGame.IsSG
+AX	PureGame.Basic	PureGame.Hit	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Hit
+AX	PureGame.Basic	PureGame.unique	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Basic	PureGame.unique
+AX	PureGame.Basic	PureGame.Least	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Least
+AX	PureGame.Basic	PureGame.IsLoss	definition	#[]
+REPLAY	PureGame.Basic	PureGame.IsLoss
+AX	PureGame.Basic	PureGame.unique._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	PureGame.Basic	PureGame.unique._proof_1_1
+AX	PureGame.Basic	PureGame.Positive	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Positive
+AX	PureGame.Basic	PureGame.Bounded	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Bounded
+AX	PureGame.Basic	PureGame.Pure	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Pure
+AX	PureGame.Basic	PureGame.liftMoves	definition	#[]
+REPLAY	PureGame.Basic	PureGame.liftMoves
+AX	PureGame.Basic	PureGame.Tail	definition	#[]
+REPLAY	PureGame.Basic	PureGame.Tail
+AX	Ports	Ports.certify._proof_1_20	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_20
+AX	Ports	Ports.bridge	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Ports	Ports.bridge
+AX	Ports	Ports.certify._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_7
+AX	Ports	Ports.certify._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_17
+AX	Ports	Ports.certify._proof_1_22	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_22
+AX	Ports	Ports.certify._proof_1_24	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_24
+AX	Ports	Ports.valid	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.valid
+AX	Ports	Ports.sync	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.sync
+AX	Ports	Ports.certify._proof_1_23	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_23
+AX	Ports	Ports.certify._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_10
+AX	Ports	Ports.certify._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_16
+AX	Ports	Ports.Test.fixed	theorem	#[]
+REPLAY	Ports	Ports.Test.fixed
+AX	Ports	Ports.shifted_cut	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.shifted_cut
+AX	Ports	Ports.certify._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_12
+AX	Ports	Ports.certify._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_2
+AX	Ports	Ports.certify._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_3
+AX	Ports	Ports.certify._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_11
+AX	Ports	Ports.Test.recOn	definition	#[]
+REPLAY	Ports	Ports.Test.recOn
+AX	Ports	Ports.sync._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.sync._proof_1_1
+AX	Ports	Ports.certify	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Ports	Ports.certify
+AX	Ports	Ports.Test.rec	recursor	#[]
+REPLAY	Ports	Ports.Test.rec
+AX	Ports	Ports.shifted_cut._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.shifted_cut._proof_1_2
+AX	Ports	Ports.shifted_cut._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.shifted_cut._proof_1_3
+AX	Ports	Ports.certify._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_6
+AX	Ports	Ports.certify._proof_1_19	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_19
+AX	Ports	Ports.Test.small	theorem	#[]
+REPLAY	Ports	Ports.Test.small
+AX	Ports	Ports.certify._proof_1_25	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_25
+AX	Ports	Ports.certify._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_5
+AX	Ports	Ports.certify._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_18
+AX	Ports	Ports.Test.shifted	theorem	#[]
+REPLAY	Ports	Ports.Test.shifted
+AX	Ports	Ports.certify._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_13
+AX	Ports	Ports.certify._proof_1_21	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_21
+AX	Ports	Ports.value_bound	theorem	#[]
+REPLAY	Ports	Ports.value_bound
+AX	Ports	Ports.certify._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_9
+AX	Ports	Ports.shifted_cut._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.shifted_cut._proof_1_4
+AX	Ports	Ports.Test.offset	theorem	#[]
+REPLAY	Ports	Ports.Test.offset
+AX	Ports	Ports.shifted_cut._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.shifted_cut._proof_1_1
+AX	Ports	Ports.certify._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_14
+AX	Ports	Ports.Test.width	theorem	#[]
+REPLAY	Ports	Ports.Test.width
+AX	Ports	Ports.sync._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.sync._proof_1_3
+AX	Ports	Ports.sync._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.sync._proof_1_2
+AX	Ports	Ports.Test	inductive	#[]
+REPLAY	Ports	Ports.Test
+AX	Ports	Ports.certify._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_1
+AX	Ports	Ports.certify._proof_1_26	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_26
+AX	Ports	Ports.certify._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_8
+AX	Ports	Ports.Test.bound	theorem	#[]
+REPLAY	Ports	Ports.Test.bound
+AX	Ports	Ports.shifted_cut._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.shifted_cut._proof_1_5
+AX	Ports	Ports.moves	definition	#[]
+REPLAY	Ports	Ports.moves
+AX	Ports	Ports.Test.mk._flat_ctor	definition	#[]
+REPLAY	Ports	Ports.Test.mk._flat_ctor
+AX	Ports	Ports.valid._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.valid._proof_1_1
+AX	Ports	Ports.sync._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.sync._proof_1_4
+AX	Ports	Ports.Test.mk	constructor	#[]
+REPLAY	Ports	Ports.Test.mk
+AX	Ports	Ports.certify._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_15
+AX	Ports	Ports.bridge._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.bridge._proof_1_1
+AX	Ports	Ports.Test.casesOn	definition	#[]
+REPLAY	Ports	Ports.Test.casesOn
+AX	Ports	Ports.Test.lower	theorem	#[]
+REPLAY	Ports	Ports.Test.lower
+AX	Ports	Ports.certify._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.certify._proof_1_4
+AX	Ports	Ports.bridge._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.bridge._proof_1_3
+AX	Ports	Ports.bridge._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Ports	Ports.bridge._proof_1_2
+AX	BinaryCut	BinaryCut.obstruction._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_4
+AX	BinaryCut	_private.BinaryCut.0.BinaryCut.first._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	_private.BinaryCut.0.BinaryCut.first._proof_1_1
+AX	BinaryCut	BinaryCut.exception._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.exception._proof_1_4
+AX	BinaryCut	BinaryCut.earlier._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.earlier._proof_1_2
+AX	BinaryCut	BinaryCut.earlier._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.earlier._proof_1_3
+AX	BinaryCut	BinaryCut.obstruction._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_9
+AX	BinaryCut	BinaryCut.obstruction._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_11
+AX	BinaryCut	BinaryCut.obstruction._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_2
+AX	BinaryCut	BinaryCut.obstruction._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_3
+AX	BinaryCut	BinaryCut.obstruction._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_8
+AX	BinaryCut	_private.BinaryCut.0.BinaryCut.overlap	theorem	#[]
+REPLAY	BinaryCut	_private.BinaryCut.0.BinaryCut.overlap
+AX	BinaryCut	BinaryCut.obstruction	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction
+AX	BinaryCut	BinaryCut.dichotomy._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.dichotomy._proof_1_1
+AX	BinaryCut	BinaryCut.exception._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.exception._proof_1_2
+AX	BinaryCut	BinaryCut.exception._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.exception._proof_1_3
+AX	BinaryCut	BinaryCut.dichotomy._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.dichotomy._proof_1_2
+AX	BinaryCut	BinaryCut.exception._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.exception._proof_1_1
+AX	BinaryCut	BinaryCut.obstruction._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_13
+AX	BinaryCut	BinaryCut.dichotomy	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.dichotomy
+AX	BinaryCut	BinaryCut.obstruction._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_10
+AX	BinaryCut	BinaryCut.obstruction._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_12
+AX	BinaryCut	BinaryCut.earlier	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.earlier
+AX	BinaryCut	_private.BinaryCut.0.BinaryCut.overlap._proof_1_1	theorem	#[]
+REPLAY	BinaryCut	_private.BinaryCut.0.BinaryCut.overlap._proof_1_1
+AX	BinaryCut	BinaryCut.obstruction._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_1
+AX	BinaryCut	BinaryCut.obstruction._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_14
+AX	BinaryCut	BinaryCut.obstruction._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_6
+AX	BinaryCut	BinaryCut.obstruction._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_7
+AX	BinaryCut	BinaryCut.earlier._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.earlier._proof_1_1
+AX	BinaryCut	BinaryCut.obstruction._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_5
+AX	BinaryCut	_private.BinaryCut.0.BinaryCut.first	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	BinaryCut	_private.BinaryCut.0.BinaryCut.first
+AX	BinaryCut	BinaryCut.obstruction._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.obstruction._proof_1_15
+AX	BinaryCut	BinaryCut.transfer	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.transfer
+AX	BinaryCut	BinaryCut.exception	theorem	#[propext, Quot.sound]
+REPLAY	BinaryCut	BinaryCut.exception
+AX	Rank	_private.Rank.0.Rank.uniform._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.uniform._proof_1_2
+AX	Rank	_private.Rank.0.Rank.uniform._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.uniform._proof_1_3
+AX	Rank	Rank.stabilize._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_8
+AX	Rank	Rank.stabilize._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_1
+AX	Rank	Rank.stabilize	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rank	Rank.stabilize
+AX	Rank	Rank.stabilize._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_14
+AX	Rank	Rank.stabilize._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_9
+AX	Rank	_private.Rank.0.Rank.settle._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.settle._proof_1_1
+AX	Rank	Rank.stabilize._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_13
+AX	Rank	_private.Rank.0.Rank.settle._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.settle._proof_1_6
+AX	Rank	Rank.stabilize._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_5
+AX	Rank	Rank.mirror	definition	#[]
+REPLAY	Rank	Rank.mirror
+AX	Rank	_private.Rank.0.Rank.uniform._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.uniform._proof_1_6
+AX	Rank	_private.Rank.0.Rank.settle._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.settle._proof_1_2
+AX	Rank	_private.Rank.0.Rank.settle._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.settle._proof_1_3
+AX	Rank	_private.Rank.0.Rank.settle._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.settle._proof_1_5
+AX	Rank	Rank.stabilize._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_6
+AX	Rank	Rank.same_start	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rank	Rank.same_start
+AX	Rank	_private.Rank.0.Rank.settle	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.settle
+AX	Rank	_private.Rank.0.Rank.uniform._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.uniform._proof_1_5
+AX	Rank	Rank.stabilize._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_11
+AX	Rank	Rank.stabilize._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_2
+AX	Rank	Rank.stabilize._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_3
+AX	Rank	Rank.stabilize._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_10
+AX	Rank	Rank.stabilize._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_12
+AX	Rank	_private.Rank.0.Rank.settle._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.settle._proof_1_4
+AX	Rank	_private.Rank.0.Rank.uniform._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.uniform._proof_1_1
+AX	Rank	_private.Rank.0.Rank.uniform	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.uniform
+AX	Rank	_private.Rank.0.Rank.uniform._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.uniform._proof_1_4
+AX	Rank	Rank.stabilize._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_7
+AX	Rank	Rank.stabilize._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rank	Rank.stabilize._proof_1_4
+AX	Rank	_private.Rank.0.Rank.settle._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Rank	_private.Rank.0.Rank.settle._proof_1_7
+AX	Block	PureExp.decode._proof_1_1	theorem	#[]
+REPLAY	Block	PureExp.decode._proof_1_1
+AX	Block	PureExp.period._proof_1_1	theorem	#[]
+REPLAY	Block	PureExp.period._proof_1_1
+AX	Block	PureExp.marker	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.marker
+AX	Block	PureExp.profile	definition	#[]
+REPLAY	Block	PureExp.profile
+AX	Block	PureExp.profile_dvd._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd._proof_1_1
+AX	Block	PureExp.bridge._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.bridge._proof_1_2
+AX	Block	PureExp.bridge._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.bridge._proof_1_3
+AX	Block	PureExp.general._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.general._proof_1_1
+AX	Block	PureExp.certificate._proof_1_5	theorem	#[]
+REPLAY	Block	PureExp.certificate._proof_1_5
+AX	Block	PureExp.zero._proof_1_1	theorem	#[]
+REPLAY	Block	PureExp.zero._proof_1_1
+AX	Block	PureExp.zero	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.zero
+AX	Block	PureExp.pure_profile._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Block	PureExp.pure_profile._proof_1_1
+AX	Block	PureExp.pure_profile	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Block	PureExp.pure_profile
+AX	Block	PureExp.marker._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.marker._proof_1_2
+AX	Block	PureExp.marker._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.marker._proof_1_3
+AX	Block	PureExp.decode	theorem	#[propext]
+REPLAY	Block	PureExp.decode
+AX	Block	PureExp.profile_least	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Block	PureExp.profile_least
+AX	Block	PureExp.period	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.period
+AX	Block	PureExp.certificate._proof_1_1	theorem	#[]
+REPLAY	Block	PureExp.certificate._proof_1_1
+AX	Block	PureExp.certificate._proof_1_2	theorem	#[]
+REPLAY	Block	PureExp.certificate._proof_1_2
+AX	Block	PureExp.certificate._proof_1_3	theorem	#[]
+REPLAY	Block	PureExp.certificate._proof_1_3
+AX	Block	PureExp.block	definition	#[]
+REPLAY	Block	PureExp.block
+AX	Block	PureExp.profile_dvd._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd._proof_1_4
+AX	Block	PureExp.block.match_1	definition	#[]
+REPLAY	Block	PureExp.block.match_1
+AX	Block	PureExp.fixed	definition	#[]
+REPLAY	Block	PureExp.fixed
+AX	Block	PureExp.marker._proof_1_1	theorem	#[]
+REPLAY	Block	PureExp.marker._proof_1_1
+AX	Block	PureExp.at_cell	theorem	#[propext]
+REPLAY	Block	PureExp.at_cell
+AX	Block	PureExp.period._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.period._proof_1_4
+AX	Block	PureExp.zero._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.zero._proof_1_2
+AX	Block	PureExp.zero._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.zero._proof_1_3
+AX	Block	PureExp.certificate	theorem	#[]
+REPLAY	Block	PureExp.certificate
+AX	Block	PureExp.certificate._proof_1_4	theorem	#[]
+REPLAY	Block	PureExp.certificate._proof_1_4
+AX	Block	PureExp.general._proof_1_2	theorem	#[]
+REPLAY	Block	PureExp.general._proof_1_2
+AX	Block	PureExp.profile_dvd._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd._proof_1_3
+AX	Block	PureExp.profile_dvd._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd._proof_1_2
+AX	Block	PureExp.bridge	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Block	PureExp.bridge
+AX	Block	PureExp.bridge._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.bridge._proof_1_1
+AX	Block	PureExp.profile_dvd	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd
+AX	Block	PureExp.code	definition	#[]
+REPLAY	Block	PureExp.code
+AX	Block	PureExp.instDecidableProfile	definition	#[]
+REPLAY	Block	PureExp.instDecidableProfile
+AX	Block	PureExp.period._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.period._proof_1_5
+AX	Block	PureExp.decode._proof_1_2	theorem	#[]
+REPLAY	Block	PureExp.decode._proof_1_2
+AX	Block	PureExp.period._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.period._proof_1_2
+AX	Block	PureExp.period._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.period._proof_1_3
+AX	Block	PureExp.move	definition	#[]
+REPLAY	Block	PureExp.move
+AX	Block	PureExp.general	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Block	PureExp.general
+AX	Block	PureExp.profile_dvd._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Block	PureExp.profile_dvd._proof_1_5
+AX	Block	PureExp.lift	definition	#[]
+REPLAY	Block	PureExp.lift
+AX	Four	Height13.Four.instDecidableProfile	definition	#[]
+REPLAY	Four	Height13.Four.instDecidableProfile
+AX	Four	Height13.Four.block.match_5	definition	#[]
+REPLAY	Four	Height13.Four.block.match_5
+AX	Four	Height13.Four.pure_profile	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Four	Height13.Four.pure_profile
+AX	Four	Height13.Four.general._proof_1_2	theorem	#[]
+REPLAY	Four	Height13.Four.general._proof_1_2
+AX	Four	Height13.Four.certificate._proof_1_5	theorem	#[]
+REPLAY	Four	Height13.Four.certificate._proof_1_5
+AX	Four	Height13.Four.profile_dvd._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.profile_dvd._proof_1_3
+AX	Four	Height13.Four.lift	definition	#[]
+REPLAY	Four	Height13.Four.lift
+AX	Four	Height13.Four.profile_dvd._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.profile_dvd._proof_1_2
+AX	Four	Height13.Four.profile_least	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Four	Height13.Four.profile_least
+AX	Four	Height13.Four.decode	theorem	#[propext]
+REPLAY	Four	Height13.Four.decode
+AX	Four	Height13.Four.period	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.period
+AX	Four	Height13.Four.zero._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.zero._proof_1_2
+AX	Four	Height13.Four.zero._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.zero._proof_1_3
+AX	Four	Height13.Four.profile	definition	#[]
+REPLAY	Four	Height13.Four.profile
+AX	Four	Height13.Four.period._proof_1_2	theorem	#[]
+REPLAY	Four	Height13.Four.period._proof_1_2
+AX	Four	Height13.Four.period._proof_1_3	theorem	#[]
+REPLAY	Four	Height13.Four.period._proof_1_3
+AX	Four	Height13.Four.certificate._proof_1_6	theorem	#[]
+REPLAY	Four	Height13.Four.certificate._proof_1_6
+AX	Four	Height13.Four.decode._proof_1_2	theorem	#[]
+REPLAY	Four	Height13.Four.decode._proof_1_2
+AX	Four	Height13.Four.fixed	definition	#[]
+REPLAY	Four	Height13.Four.fixed
+AX	Four	Height13.Four.profile_dvd._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.profile_dvd._proof_1_4
+AX	Four	Height13.Four.zero	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.zero
+AX	Four	Height13.Four.certificate	theorem	#[]
+REPLAY	Four	Height13.Four.certificate
+AX	Four	Height13.Four.period._proof_1_1	theorem	#[]
+REPLAY	Four	Height13.Four.period._proof_1_1
+AX	Four	Height13.Four.profile_dvd	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.profile_dvd
+AX	Four	Height13.Four.block.match_1	definition	#[]
+REPLAY	Four	Height13.Four.block.match_1
+AX	Four	Height13.Four.decode._proof_1_1	theorem	#[]
+REPLAY	Four	Height13.Four.decode._proof_1_1
+AX	Four	Height13.Four.code	definition	#[]
+REPLAY	Four	Height13.Four.code
+AX	Four	Height13.Four.certificate._proof_1_4	theorem	#[]
+REPLAY	Four	Height13.Four.certificate._proof_1_4
+AX	Four	Height13.Four.block	definition	#[]
+REPLAY	Four	Height13.Four.block
+AX	Four	Height13.Four.zero._proof_1_1	theorem	#[]
+REPLAY	Four	Height13.Four.zero._proof_1_1
+AX	Four	Height13.Four.profile_dvd._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.profile_dvd._proof_1_1
+AX	Four	Height13.Four.block.match_3	definition	#[]
+REPLAY	Four	Height13.Four.block.match_3
+AX	Four	Height13.Four.general._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.general._proof_1_1
+AX	Four	Height13.Four.general	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Four	Height13.Four.general
+AX	Four	Height13.Four.offsets	definition	#[]
+REPLAY	Four	Height13.Four.offsets
+AX	Four	Height13.Four.pure_profile._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Four	Height13.Four.pure_profile._proof_1_1
+AX	Four	Height13.Four.profile_dvd._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Four	Height13.Four.profile_dvd._proof_1_5
+AX	Four	Height13.Four.certificate._proof_1_2	theorem	#[]
+REPLAY	Four	Height13.Four.certificate._proof_1_2
+AX	Four	Height13.Four.certificate._proof_1_3	theorem	#[]
+REPLAY	Four	Height13.Four.certificate._proof_1_3
+AX	Four	Height13.Four.certificate._proof_1_1	theorem	#[]
+REPLAY	Four	Height13.Four.certificate._proof_1_1
+AX	Columns	Rank.D7	definition	#[]
+REPLAY	Columns	Rank.D7
+AX	Columns	Rank.seven	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.seven
+AX	Columns	Rank.act4	definition	#[]
+REPLAY	Columns	Rank.act4
+AX	Columns	Rank.seven._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_11
+AX	Columns	Rank.mask._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_14
+AX	Columns	Rank.four._proof_1_11	theorem	#[]
+REPLAY	Columns	Rank.four._proof_1_11
+AX	Columns	Rank.P7	definition	#[propext]
+REPLAY	Columns	Rank.P7
+AX	Columns	Rank.covered	definition	#[]
+REPLAY	Columns	Rank.covered
+AX	Columns	Rank.OrderTest	definition	#[]
+REPLAY	Columns	Rank.OrderTest
+AX	Columns	Rank.by_columns._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.by_columns._proof_1_2
+AX	Columns	Rank.mask._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_9
+AX	Columns	Rank.four._proof_1_19	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_19
+AX	Columns	Rank.four._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_6
+AX	Columns	Rank.by_columns._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.by_columns._proof_1_3
+AX	Columns	Rank.mask._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_10
+AX	Columns	Rank.mask._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_12
+AX	Columns	Rank.mask._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_16
+AX	Columns	Rank.mask._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_2
+AX	Columns	Rank.mask._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_3
+AX	Columns	Rank.seven._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_4
+AX	Columns	Rank.four._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_7
+AX	Columns	Rank.four._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_17
+AX	Columns	Rank.seven._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_9
+AX	Columns	Rank.D4.eq_1	theorem	#[]
+REPLAY	Columns	Rank.D4.eq_1
+AX	Columns	Rank.mask._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_4
+AX	Columns	Height13.Four.profile.eq_1	theorem	#[]
+REPLAY	Columns	Height13.Four.profile.eq_1
+AX	Columns	Rank.four._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_15
+AX	Columns	Rank.mask._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_15
+AX	Columns	Rank.D4	definition	#[]
+REPLAY	Columns	Rank.D4
+AX	Columns	Rank.four._proof_1_4	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_4
+AX	Columns	PureExp.profile.eq_1	theorem	#[]
+REPLAY	Columns	PureExp.profile.eq_1
+AX	Columns	Rank.Mask	definition	#[]
+REPLAY	Columns	Rank.Mask
+AX	Columns	Rank.mask	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.mask
+AX	Columns	Rank.mask._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_7
+AX	Columns	Rank.mask._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_17
+AX	Columns	Rank.F4.eq_1	theorem	#[]
+REPLAY	Columns	Rank.F4.eq_1
+AX	Columns	Rank.cell7	definition	#[propext]
+REPLAY	Columns	Rank.cell7
+AX	Columns	Rank.by_columns	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.by_columns
+AX	Columns	Rank.seven._proof_1_15	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_15
+AX	Columns	Rank.finiteSide	definition	#[]
+REPLAY	Columns	Rank.finiteSide
+AX	Columns	Rank.cell4	definition	#[propext]
+REPLAY	Columns	Rank.cell4
+AX	Columns	Rank.act7	definition	#[]
+REPLAY	Columns	Rank.act7
+AX	Columns	Rank.seven._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_5
+AX	Columns	Rank.four._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_3
+AX	Columns	Rank.mask._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_1
+AX	Columns	Rank.F4	definition	#[]
+REPLAY	Columns	Rank.F4
+AX	Columns	Rank.four._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_10
+AX	Columns	Rank.four._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_16
+AX	Columns	Rank.four._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_12
+AX	Columns	Rank.seven._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_13
+AX	Columns	Rank.mask._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_8
+AX	Columns	Rank.P4	definition	#[propext]
+REPLAY	Columns	Rank.P4
+AX	Columns	Rank.four._proof_1_9	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_9
+AX	Columns	Rank.mask._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_6
+AX	Columns	Rank.by_columns._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.by_columns._proof_1_1
+AX	Columns	Rank.seven._proof_1_7	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_7
+AX	Columns	Rank.I4	definition	#[propext]
+REPLAY	Columns	Rank.I4
+AX	Columns	Rank.mask._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_11
+AX	Columns	Rank.four._proof_1_14	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_14
+AX	Columns	Rank.seven._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_14
+AX	Columns	Rank.mask._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_5
+AX	Columns	Rank.seven._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_1
+AX	Columns	Rank.phase	definition	#[]
+REPLAY	Columns	Rank.phase
+AX	Columns	Rank.four	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.four
+AX	Columns	Rank.seven._proof_1_8	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_8
+AX	Columns	Rank.mask._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.mask._proof_1_13
+AX	Columns	Rank.seven._proof_1_10	theorem	#[]
+REPLAY	Columns	Rank.seven._proof_1_10
+AX	Columns	Rank.seven._proof_1_16	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_16
+AX	Columns	Rank.four._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_13
+AX	Columns	Rank.Test	definition	#[]
+REPLAY	Columns	Rank.Test
+AX	Columns	Rank.seven._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_12
+AX	Columns	Rank.seven._proof_1_3	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_3
+AX	Columns	Rank.four._proof_1_5	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_5
+AX	Columns	Rank.seven._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.seven._proof_1_2
+AX	Columns	Rank.four._proof_1_18	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Columns	Rank.four._proof_1_18
+AX	Few	Height13.Few.decode._proof_1_1	theorem	#[]
+REPLAY	Few	Height13.Few.decode._proof_1_1
+AX	Few	Height13.Few.period._proof_1_1	theorem	#[]
+REPLAY	Few	Height13.Few.period._proof_1_1
+AX	Few	Height13.Few.certificate._proof_1_6	theorem	#[]
+REPLAY	Few	Height13.Few.certificate._proof_1_6
+AX	Few	Height13.Few.zero	theorem	#[propext, Quot.sound]
+REPLAY	Few	Height13.Few.zero
+AX	Few	Height13.Few.general._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Few	Height13.Few.general._proof_1_1
+AX	Few	Height13.Few.offsets	definition	#[]
+REPLAY	Few	Height13.Few.offsets
+AX	Few	Height13.Few.certificate._proof_1_5	theorem	#[]
+REPLAY	Few	Height13.Few.certificate._proof_1_5
+AX	Few	Height13.Few.zero._proof_1_1	theorem	#[]
+REPLAY	Few	Height13.Few.zero._proof_1_1
+AX	Few	Height13.Few.block	definition	#[]
+REPLAY	Few	Height13.Few.block
+AX	Few	Height13.Few.fixed	definition	#[]
+REPLAY	Few	Height13.Few.fixed
+AX	Few	Height13.Few.certificate._proof_1_1	theorem	#[]
+REPLAY	Few	Height13.Few.certificate._proof_1_1
+AX	Few	Height13.Few.certificate._proof_1_2	theorem	#[]
+REPLAY	Few	Height13.Few.certificate._proof_1_2
+AX	Few	Height13.Few.certificate._proof_1_3	theorem	#[]
+REPLAY	Few	Height13.Few.certificate._proof_1_3
+AX	Few	Height13.Few.certificate	theorem	#[]
+REPLAY	Few	Height13.Few.certificate
+AX	Few	Height13.Few.decode	theorem	#[propext]
+REPLAY	Few	Height13.Few.decode
+AX	Few	Height13.Few.period	theorem	#[propext, Quot.sound]
+REPLAY	Few	Height13.Few.period
+AX	Few	Height13.Few.block.match_3	definition	#[]
+REPLAY	Few	Height13.Few.block.match_3
+AX	Few	Height13.Few.code	definition	#[]
+REPLAY	Few	Height13.Few.code
+AX	Few	Height13.Few.zero._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Few	Height13.Few.zero._proof_1_2
+AX	Few	Height13.Few.zero._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Few	Height13.Few.zero._proof_1_3
+AX	Few	Height13.Few.certificate._proof_1_4	theorem	#[]
+REPLAY	Few	Height13.Few.certificate._proof_1_4
+AX	Few	Height13.Few.general._proof_1_2	theorem	#[]
+REPLAY	Few	Height13.Few.general._proof_1_2
+AX	Few	Height13.Few.general	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Few	Height13.Few.general
+AX	Few	Height13.Few.block.match_1	definition	#[]
+REPLAY	Few	Height13.Few.block.match_1
+AX	Few	Height13.Few.period._proof_1_3	theorem	#[]
+REPLAY	Few	Height13.Few.period._proof_1_3
+AX	Few	Height13.Few.decode._proof_1_2	theorem	#[]
+REPLAY	Few	Height13.Few.decode._proof_1_2
+AX	Few	Height13.Few.lift	definition	#[]
+REPLAY	Few	Height13.Few.lift
+AX	Few	Height13.Few.period._proof_1_2	theorem	#[]
+REPLAY	Few	Height13.Few.period._proof_1_2
+AX	Gate	Gate.exact._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.exact._proof_1_1
+AX	Gate	Gate.table._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_14
+AX	Gate	Gate.progression	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.progression
+AX	Gate	Height13.Few.fixed.eq_1	theorem	#[]
+REPLAY	Gate	Height13.Few.fixed.eq_1
+AX	Gate	Gate.members._proof_1_9	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.members._proof_1_9
+AX	Gate	Gate.drop48.eq_1	theorem	#[]
+REPLAY	Gate	Gate.drop48.eq_1
+AX	Gate	Gate.small.eq_1	theorem	#[]
+REPLAY	Gate	Gate.small.eq_1
+AX	Gate	Gate.table._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_9
+AX	Gate	Gate.table._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_12
+AX	Gate	Height13.Few.offsets.eq_1	theorem	#[]
+REPLAY	Gate	Height13.Few.offsets.eq_1
+AX	Gate	Gate.cutAt	definition	#[]
+REPLAY	Gate	Gate.cutAt
+AX	Gate	Gate.table._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_10
+AX	Gate	Rank.D7.eq_1	theorem	#[]
+REPLAY	Gate	Rank.D7.eq_1
+AX	Gate	Gate.table._proof_1_2	theorem	#[]
+REPLAY	Gate	Gate.table._proof_1_2
+AX	Gate	Gate.table._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_3
+AX	Gate	Gate.small	definition	#[]
+REPLAY	Gate	Gate.small
+AX	Gate	Gate.realized._proof_1_1	theorem	#[]
+REPLAY	Gate	Gate.realized._proof_1_1
+AX	Gate	Ports.moves.eq_1	theorem	#[]
+REPLAY	Gate	Ports.moves.eq_1
+AX	Gate	Height13.Few.lift.eq_1	theorem	#[]
+REPLAY	Gate	Height13.Few.lift.eq_1
+AX	Gate	Gate.realized	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.realized
+AX	Gate	Gate.add43	definition	#[]
+REPLAY	Gate	Gate.add43
+AX	Gate	Gate.edited.eq_1	theorem	#[]
+REPLAY	Gate	Gate.edited.eq_1
+AX	Gate	Gate.exact._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.exact._proof_1_8
+AX	Gate	Gate.times._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.times._proof_1_1
+AX	Gate	Gate.progression._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.progression._proof_1_2
+AX	Gate	Gate.progression._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.progression._proof_1_3
+AX	Gate	Gate.progression._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.progression._proof_1_5
+AX	Gate	Gate.drop48	definition	#[]
+REPLAY	Gate	Gate.drop48
+AX	Gate	Gate.digits	definition	#[]
+REPLAY	Gate	Gate.digits
+AX	Gate	Gate.exact	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.exact
+AX	Gate	Gate.table._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_4
+AX	Gate	Gate.shift._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.shift._proof_1_3
+AX	Gate	Gate.shift._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.shift._proof_1_2
+AX	Gate	Gate.add43.eq_1	theorem	#[]
+REPLAY	Gate	Gate.add43.eq_1
+AX	Gate	Gate.exact._proof_1_7	theorem	#[]
+REPLAY	Gate	Gate.exact._proof_1_7
+AX	Gate	Gate.shift._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.shift._proof_1_1
+AX	Gate	Gate.main	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.main
+AX	Gate	Gate.times	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.times
+AX	Gate	Gate.table._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_15
+AX	Gate	Gate.members._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.members._proof_1_4
+AX	Gate	Gate.obstruction	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.obstruction
+AX	Gate	Gate.progression._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.progression._proof_1_1
+AX	Gate	Gate.progression._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.progression._proof_1_4
+AX	Gate	Gate.table	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table
+AX	Gate	Gate.table._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_7
+AX	Gate	Gate.exact._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.exact._proof_1_4
+AX	Gate	Gate.obstruction._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.obstruction._proof_1_7
+AX	Gate	Gate.realized._proof_1_2	theorem	#[]
+REPLAY	Gate	Gate.realized._proof_1_2
+AX	Gate	Gate.edited	definition	#[]
+REPLAY	Gate	Gate.edited
+AX	Gate	Gate.realized._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.realized._proof_1_3
+AX	Gate	Gate.members._proof_1_12	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.members._proof_1_12
+AX	Gate	Gate.table._proof_1_1	theorem	#[]
+REPLAY	Gate	Gate.table._proof_1_1
+AX	Gate	Gate.obstruction._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.obstruction._proof_1_6
+AX	Gate	Gate.read	definition	#[]
+REPLAY	Gate	Gate.read
+AX	Gate	Gate.table._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_8
+AX	Gate	Gate.obstruction._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.obstruction._proof_1_8
+AX	Gate	Gate.members	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.members
+AX	Gate	Gate.table._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_6
+AX	Gate	Gate.obstruction._proof_1_3	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.obstruction._proof_1_3
+AX	Gate	Gate.obstruction._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.obstruction._proof_1_2
+AX	Gate	Gate.exact._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.exact._proof_1_5
+AX	Gate	Gate.shift	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.shift
+AX	Gate	Gate.separates._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.separates._proof_1_1
+AX	Gate	Gate.table._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_11
+AX	Gate	Gate.obstruction._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.obstruction._proof_1_5
+AX	Gate	Gate.exact._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.exact._proof_1_2
+AX	Gate	Gate.exact._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.exact._proof_1_3
+AX	Gate	Gate.table._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_5
+AX	Gate	Gate.realized._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.realized._proof_1_4
+AX	Gate	Gate.table._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.table._proof_1_13
+AX	Gate	Gate.separates	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.separates
+AX	Gate	Gate.members._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.members._proof_1_5
+AX	Gate	Gate.exact._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Gate	Gate.exact._proof_1_6
+AX	Gate	Gate.members._proof_1_13	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Gate	Gate.members._proof_1_13
+PASS modules=11 entries=470 unique=470 copies=0
+internal stderr_bytes=0
+replay exit 0
+SOURCE	public	Rules	R16.witness	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rules	R16.solved	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rules	R16.prefix_unique	[Quot.sound,propext]
+SOURCE	public	Rules	R16.avoids	[]
+SOURCE	public	Rules	R16.sg_unique	[Quot.sound,propext]
+SOURCE	public	Rules	R16.cut	[propext]
+SOURCE	public	Rules	R16.coverIdx	[propext]
+SOURCE	public	Rules	R16.separated	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Template	R16.enc_cell	[propext]
+SOURCE	public	Template	R16.valid	[Quot.sound,propext]
+SOURCE	public	Template	R16.value_bound	[]
+SOURCE	public	Template	R16.certify	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Template	R16.aligned	[Quot.sound,propext]
+SOURCE	public	PureGame.Basic	PureGame.unique	[Quot.sound,propext]
+SOURCE	public	Ports	Ports.valid	[Quot.sound,propext]
+SOURCE	public	Ports	Ports.value_bound	[]
+SOURCE	public	Ports	Ports.certify	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Ports	Ports.bridge	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Ports	Ports.shifted_cut	[Quot.sound,propext]
+SOURCE	public	Ports	Ports.sync	[Quot.sound,propext]
+SOURCE	public	Block	PureExp.certificate	[]
+SOURCE	public	Block	PureExp.at_cell	[propext]
+SOURCE	public	Block	PureExp.decode	[propext]
+SOURCE	public	Block	PureExp.zero	[Quot.sound,propext]
+SOURCE	public	Block	PureExp.pure_profile	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Block	PureExp.profile_dvd	[Quot.sound,propext]
+SOURCE	public	Block	PureExp.profile_least	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Block	PureExp.marker	[Quot.sound,propext]
+SOURCE	public	Block	PureExp.period	[Quot.sound,propext]
+SOURCE	public	Block	PureExp.bridge	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Block	PureExp.general	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Four	Height13.Four.pure_profile	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Four	Height13.Four.profile_dvd	[Quot.sound,propext]
+SOURCE	public	Four	Height13.Four.profile_least	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Four	Height13.Four.certificate	[]
+SOURCE	public	Four	Height13.Four.decode	[propext]
+SOURCE	public	Four	Height13.Four.zero	[Quot.sound,propext]
+SOURCE	public	Four	Height13.Four.period	[Quot.sound,propext]
+SOURCE	public	Four	Height13.Four.general	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Few	Height13.Few.certificate	[]
+SOURCE	public	Few	Height13.Few.decode	[propext]
+SOURCE	public	Few	Height13.Few.zero	[Quot.sound,propext]
+SOURCE	public	Few	Height13.Few.period	[Quot.sound,propext]
+SOURCE	public	Few	Height13.Few.general	[Classical.choice,Quot.sound,propext]
+SOURCE	private	BinaryCut	_private.BinaryCut.0.BinaryCut.first	[Classical.choice,Quot.sound,propext]
+SOURCE	private	BinaryCut	_private.BinaryCut.0.BinaryCut.overlap	[]
+SOURCE	public	BinaryCut	BinaryCut.obstruction	[Classical.choice,Quot.sound,propext]
+SOURCE	public	BinaryCut	BinaryCut.earlier	[Quot.sound,propext]
+SOURCE	public	BinaryCut	BinaryCut.dichotomy	[Classical.choice,Quot.sound,propext]
+SOURCE	public	BinaryCut	BinaryCut.transfer	[Classical.choice,Quot.sound,propext]
+SOURCE	public	BinaryCut	BinaryCut.exception	[Quot.sound,propext]
+SOURCE	private	Rank	_private.Rank.0.Rank.settle	[Classical.choice,Quot.sound,propext]
+SOURCE	private	Rank	_private.Rank.0.Rank.uniform	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rank	Rank.stabilize	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rank	Rank.same_start	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Columns	Rank.mask	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Columns	Rank.by_columns	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Columns	Rank.seven	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Columns	Rank.four	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Gate	Gate.obstruction	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Gate	Gate.separates	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Gate	Gate.times	[Quot.sound,propext]
+SOURCE	public	Gate	Gate.progression	[Quot.sound,propext]
+SOURCE	public	Gate	Gate.shift	[Quot.sound,propext]
+SOURCE	public	Gate	Gate.members	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Gate	Gate.table	[Quot.sound,propext]
+SOURCE	public	Gate	Gate.realized	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Gate	Gate.exact	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Gate	Gate.main	[Classical.choice,Quot.sound,propext]
+inventory.tsv sha256 17253935cdff4abe92698f15d591a85d591f1e948c555baf8454099138d41aad
+REPLAY PASS modules=11 entries=470 unique=470 copies=0 public=65 private=4 theorem_slots=385 generated_rec=0 axioms=Classical.choice,Quot.sound,propext

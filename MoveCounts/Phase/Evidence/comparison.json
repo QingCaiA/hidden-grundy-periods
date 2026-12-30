@@ -1,0 +1,28 @@
+{
+  "audit": "PASS",
+  "coverage": {
+    "modules": 94,
+    "physical": 3723,
+    "unique": 3723,
+    "theorems": 3347,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "copies": 0,
+    "rechecked": 0,
+    "companions": 3
+  },
+  "matching_objects": 94,
+  "matching_steps": 98,
+  "extra_signatures": 221,
+  "independent_cases": {
+    "all": 907264,
+    "pure": 40254,
+    "pre": 710311,
+    "prePure": 31216,
+    "over3": 0,
+    "heaps": 3701047766
+  }
+}

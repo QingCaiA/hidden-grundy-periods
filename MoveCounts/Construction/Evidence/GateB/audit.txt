@@ -1,0 +1,252 @@
+def Gate.drop48 : R16.Rule → Nat → Prop :=
+fun T s => Height13.Few.lift T s ∧ s ≠ 48
+def Gate.add43 : R16.Rule → Nat → Prop :=
+fun T s => Height13.Few.lift T s ∨ s = 43
+def Gate.edited : Bool → R16.Rule → Nat → Prop :=
+fun b T => if b = true then Gate.add43 T else Gate.drop48 T
+def Gate.cutAt : Bool → Nat :=
+fun b => if b = true then 128 else 0
+def Gate.small : Bool → List Nat :=
+fun b => if b = true then [2, 3, 5, 8, 11, 17, 41, 43, 48, 74, 80] else [2, 3, 5, 8, 11, 17, 41, 74, 80]
+def Gate.read : Bool → Nat → Nat :=
+fun b n =>
+  have a := Gate.cutAt b;
+  have k := if n < a then n else a + (n - a) % 91;
+  Gate.digits b >>> (4 * k) % 16
+def Gate.digits : Bool → Nat :=
+fun b =>
+  if b = true then
+    191394415686966254769268860213309726089534886192095309299740119691771821590618668645781782384612418836225939852407202529191203482933163089267626895616294899369424077217638948891352924645034026346133721994745518678245893859056383741081670708318019300469432398254336
+  else 14431482400506953048940675689945040992254043774949162368625096830201998991398581475381805029059913190324965632
+R16.witness {T : R16.Rule} {p : R16.Bits} {i : Nat} (h : R16.Out T p) (hn : p i = false) : R16.Hit T p i
+'R16.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+R16.solved {T : R16.Rule} (h : R16.Pos T) : R16.Out T (R16.solve T)
+'R16.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+R16.prefix_unique {T : R16.Rule} {p q : R16.Bits} {L : Nat} (ht : R16.Pos T)
+  (a : ∀ (i : Nat), i < L → (p i = true ↔ ¬R16.Hit T p i)) (b : ∀ (i : Nat), i < L → (q i = true ↔ ¬R16.Hit T q i))
+  (i : Nat) : i < L → p i = q i
+'R16.prefix_unique' depends on axioms: [propext, Quot.sound]
+R16.avoids {S : R16.Rule} {g : Nat → Nat} (h : R16.SG S g) {s j i : Nat} (hs : S s) (e : s + j = i) : g j ≠ g i
+'R16.avoids' does not depend on any axioms
+R16.sg_unique {S : R16.Rule} {g h : Nat → Nat} (hs : R16.Pos S) (a : R16.SG S g) (b : R16.SG S h) : g = h
+'R16.sg_unique' depends on axioms: [propext, Quot.sound]
+R16.cut {B r : Nat} (hb : 0 < B) (hr : r < B) (i : Nat) : (B * i + r) / B = i ∧ (B * i + r) % B = r
+'R16.cut' depends on axioms: [propext]
+R16.coverIdx (B n : Nat) : B * (n / B) + n % B = n
+'R16.coverIdx' depends on axioms: [propext]
+R16.separated {B : Nat} {p : Nat → Prop} {g : Nat → Nat} {d N : Nat} (hb : 0 < B)
+  (hg : ∀ (n : Nat), g n = 0 ↔ p (n % B)) (rotate : ∀ (k : Fin B), ↑k ≠ 0 → ∃ r, p ↑r ∧ ¬p ((↑r + ↑k) % B))
+  (rep : R16.Rep g d N) : B ∣ d
+'R16.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+R16.enc_cell {B : Nat} {w : R16.Table} {p : R16.Bits} (hb : 0 < B) (i r : Nat) (hr : r < B) :
+  R16.encode B w p (B * i + r) = w (p i) r
+'R16.enc_cell' depends on axioms: [propext]
+R16.valid {B D H : Nat} {w : R16.Table} {F : List Nat} {T : R16.Rule} (c : R16.Test B D H F w) (ht : R16.Pos T) :
+  R16.Pos (R16.moves B D F T)
+'R16.valid' depends on axioms: [propext, Quot.sound]
+R16.value_bound {B D H : Nat} {w : R16.Table} {F : List Nat} (c : R16.Test B D H F w) (p : R16.Bits) (n : Nat) :
+  R16.encode B w p n ≤ H
+'R16.value_bound' does not depend on any axioms
+R16.certify {B D H : Nat} {w : R16.Table} {F : List Nat} {T : R16.Rule} {p : R16.Bits} (c : R16.Test B D H F w)
+  (ht : R16.Pos T) (hp : R16.Out T p) : R16.SG (R16.moves B D F T) (R16.encode B w p)
+'R16.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+R16.aligned {B : Nat} {w : R16.Table} (hb : 0 < B) (last : ∀ (x y : Bool), w x (B - 1) = w y (B - 1) → x = y)
+  (p : R16.Bits) (q N : Nat) : R16.Rep (R16.encode B w p) (B * q) N ↔ R16.Rep p q (N / B)
+'R16.aligned' depends on axioms: [propext, Quot.sound]
+PureGame.unique {S : Nat → Prop} {g h : Nat → Nat} (hs : PureGame.Positive S) (hg : PureGame.IsSG S g)
+  (hh : PureGame.IsSG S h) : g = h
+'PureGame.unique' depends on axioms: [propext, Quot.sound]
+Ports.valid {B H : Nat} {w : R16.Table} {F ds : List Nat} {T : R16.Rule} (c : Ports.Test B H F ds w) (ht : R16.Pos T) :
+  R16.Pos (Ports.moves B F ds T)
+'Ports.valid' depends on axioms: [propext, Quot.sound]
+Ports.value_bound {B H : Nat} {w : R16.Table} {F ds : List Nat} (c : Ports.Test B H F ds w) (p : R16.Bits) (n : Nat) :
+  R16.encode B w p n ≤ H
+'Ports.value_bound' does not depend on any axioms
+Ports.certify {B H : Nat} {w : R16.Table} {F ds : List Nat} {T : R16.Rule} {p : R16.Bits} (c : Ports.Test B H F ds w)
+  (ht : R16.Pos T) (one : T 1) (hp : R16.Out T p) : R16.SG (Ports.moves B F ds T) (R16.encode B w p)
+'Ports.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ports.bridge {B H : Nat} {w : R16.Table} {F ds : List Nat} {T : R16.Rule} {p : R16.Bits} (c : Ports.Test B H F ds w)
+  (ht : R16.Pos T) (one : T 1) (hp : R16.Out T p) : PureGame.IsSG (Ports.moves B F ds T) (R16.encode B w p)
+'Ports.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ports.shifted_cut {B : Nat} {w : R16.Table} {e u : Nat} (eq : e + 1 + u = B)
+  (last : ∀ (x y : Bool), w x e = w y e → x = y) (rest : ∀ (x y : Bool) (j : Fin B), e < ↑j → w x ↑j = w y ↑j)
+  (p : R16.Bits) (q N : Nat) : R16.Rep (R16.encode B w p) (B * q) N ↔ R16.Rep p q ((N + u) / B)
+'Ports.shifted_cut' depends on axioms: [propext, Quot.sound]
+Ports.sync {B : Nat} {w : R16.Table} {a b c : Nat} (hb : 0 < B) (ha : a < B) (hb' : b < B) (hc : c < B) (div : 13 ∣ B)
+  (mark :
+    ∀ (r : Fin B),
+      ↑r % 13 = 0 →
+        ∀ (x y z : Bool),
+          (w x a = if ↑r + a < B then w y (↑r + a) else w z (↑r + a - B)) →
+            (w x b = if ↑r + b < B then w y (↑r + b) else w z (↑r + b - B)) →
+              (w x c = if ↑r + c < B then w y (↑r + c) else w z (↑r + c - B)) → ↑r = 0)
+  (p : R16.Bits) {d N : Nat} (rep : R16.Rep (R16.encode B w p) d N) (hd : 13 ∣ d) : B ∣ d
+'Ports.sync' depends on axioms: [propext, Quot.sound]
+PureExp.certificate : R16.Test 117 24 10 PureExp.fixed PureExp.block
+'PureExp.certificate' does not depend on any axioms
+PureExp.at_cell (p : R16.Bits) (i r : Nat) (hr : r < 117) : PureExp.code p (117 * i + r) = PureExp.block (p i) r
+'PureExp.at_cell' depends on axioms: [propext]
+PureExp.decode (p : R16.Bits) (i : Nat) :
+  (PureExp.code p (117 * i + 90) = 7 ↔ p i = true) ∧ (PureExp.code p (117 * i + 116) = 8 ↔ p i = true)
+'PureExp.decode' depends on axioms: [propext]
+PureExp.zero (p : R16.Bits) (n : Nat) : PureExp.code p n = 0 ↔ PureExp.profile n
+'PureExp.zero' depends on axioms: [propext, Quot.sound]
+PureExp.pure_profile : PureGame.Pure PureExp.profile 13
+'PureExp.pure_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.profile_dvd {d : Nat} (h : PureGame.Tail PureExp.profile d) : 13 ∣ d
+'PureExp.profile_dvd' depends on axioms: [propext, Quot.sound]
+PureExp.profile_least : PureGame.Least PureExp.profile 13
+'PureExp.profile_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.marker (p : R16.Bits) (n : Nat) : n % 13 = 6 ∧ PureExp.code p n = 9 ↔ n % 117 = 110
+'PureExp.marker' depends on axioms: [propext, Quot.sound]
+PureExp.period (p : R16.Bits) (d N : Nat) : R16.Rep (PureExp.code p) d N ↔ ∃ q, d = 117 * q ∧ R16.Rep p q (N / 117)
+'PureExp.period' depends on axioms: [propext, Quot.sound]
+PureExp.bridge {T : R16.Rule} {p : R16.Bits} (ht : R16.Pos T) (hp : R16.Out T p) :
+  PureGame.IsSG (PureExp.lift T) (PureExp.code p)
+'PureExp.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+PureExp.general {T : R16.Rule} {p : R16.Bits} (ht : R16.Pos T) (hp : R16.Out T p) :
+  PureGame.Positive (PureExp.lift T) ∧
+    PureGame.IsSG (PureExp.lift T) (PureExp.code p) ∧
+      (∀ (g : Nat → Nat), PureGame.IsSG (PureExp.lift T) g → g = PureExp.code p) ∧
+        (fun n => PureExp.code p n = 0) = PureExp.profile ∧
+          (∀ (n : Nat), PureExp.code p n ≤ 10) ∧
+            PureExp.code p 112 = 10 ∧
+              (∀ (i : Nat), PureExp.code p (117 * i + 90) = 7 ↔ p i = true) ∧
+                ∀ (d N : Nat), R16.Rep (PureExp.code p) d N ↔ ∃ q, d = 117 * q ∧ R16.Rep p q (N / 117)
+'PureExp.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+Height13.Four.pure_profile : PureGame.Pure Height13.Four.profile 13
+'Height13.Four.pure_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Height13.Four.profile_dvd {d : Nat} (h : PureGame.Tail Height13.Four.profile d) : 13 ∣ d
+'Height13.Four.profile_dvd' depends on axioms: [propext, Quot.sound]
+Height13.Four.profile_least : PureGame.Least Height13.Four.profile 13
+'Height13.Four.profile_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+Height13.Four.certificate : Ports.Test 104 6 Height13.Four.fixed Height13.Four.offsets Height13.Four.block
+'Height13.Four.certificate' does not depend on any axioms
+Height13.Four.decode (p : R16.Bits) (i : Nat) : Height13.Four.code p (104 * i + 5) = 2 ↔ p i = true
+'Height13.Four.decode' depends on axioms: [propext]
+Height13.Four.zero (p : R16.Bits) (n : Nat) : Height13.Four.code p n = 0 ↔ Height13.Four.profile n
+'Height13.Four.zero' depends on axioms: [propext, Quot.sound]
+Height13.Four.period (p : R16.Bits) (d N : Nat) :
+  R16.Rep (Height13.Four.code p) d N ↔ ∃ q, d = 104 * q ∧ R16.Rep p q ((N + 26) / 104)
+'Height13.Four.period' depends on axioms: [propext, Quot.sound]
+Height13.Four.general {T : R16.Rule} {p : R16.Bits} (ht : R16.Pos T) (one : T 1) (hp : R16.Out T p) :
+  PureGame.Positive (Height13.Four.lift T) ∧
+    PureGame.IsSG (Height13.Four.lift T) (Height13.Four.code p) ∧
+      (∀ (g : Nat → Nat), PureGame.IsSG (Height13.Four.lift T) g → g = Height13.Four.code p) ∧
+        (fun n => Height13.Four.code p n = 0) = Height13.Four.profile ∧
+          (∀ (n : Nat), Height13.Four.code p n ≤ 6) ∧
+            Height13.Four.code p 90 = 6 ∧
+              (∀ (i : Nat), Height13.Four.code p (104 * i + 5) = 2 ↔ p i = true) ∧
+                ∀ (d N : Nat), R16.Rep (Height13.Four.code p) d N ↔ ∃ q, d = 104 * q ∧ R16.Rep p q ((N + 26) / 104)
+'Height13.Four.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+Height13.Few.certificate : Ports.Test 91 7 Height13.Few.fixed Height13.Few.offsets Height13.Few.block
+'Height13.Few.certificate' does not depend on any axioms
+Height13.Few.decode (p : R16.Bits) (i : Nat) : Height13.Few.code p (91 * i + 36) = 5 ↔ p i = true
+'Height13.Few.decode' depends on axioms: [propext]
+Height13.Few.zero (p : R16.Bits) (n : Nat) : Height13.Few.code p n = 0 ↔ PureExp.profile n
+'Height13.Few.zero' depends on axioms: [propext, Quot.sound]
+Height13.Few.period (p : R16.Bits) (d N : Nat) :
+  R16.Rep (Height13.Few.code p) d N ↔ ∃ q, d = 91 * q ∧ R16.Rep p q ((N + 0) / 91)
+'Height13.Few.period' depends on axioms: [propext, Quot.sound]
+Height13.Few.general {T : R16.Rule} {p : R16.Bits} (ht : R16.Pos T) (one : T 1) (hp : R16.Out T p) :
+  PureGame.Positive (Height13.Few.lift T) ∧
+    PureGame.IsSG (Height13.Few.lift T) (Height13.Few.code p) ∧
+      (∀ (g : Nat → Nat), PureGame.IsSG (Height13.Few.lift T) g → g = Height13.Few.code p) ∧
+        (fun n => Height13.Few.code p n = 0) = PureExp.profile ∧
+          (∀ (n : Nat), Height13.Few.code p n ≤ 7) ∧
+            Height13.Few.code p 90 = 7 ∧
+              (∀ (i : Nat), Height13.Few.code p (91 * i + 36) = 5 ↔ p i = true) ∧
+                ∀ (d N : Nat), R16.Rep (Height13.Few.code p) d N ↔ ∃ q, d = 91 * q ∧ R16.Rep p q ((N + 0) / 91)
+'Height13.Few.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+BinaryCut.obstruction {B e u d N : Nat} {p : R16.Bits} {w : R16.Table} (eq : e + 1 + u = B)
+  (last : ∀ (x y : Bool), w x e = w y e → x = y) (rest : ∀ (x y : Bool) (j : Fin B), e < ↑j → w x ↑j = w y ↑j)
+  (hd : R16.Rep (R16.encode B w p) d N) (mis : ¬B ∣ d) : R16.Rep p 2 N
+'BinaryCut.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+BinaryCut.earlier {d N : Nat} {f : Nat → Nat} {r a : Nat} (h : R16.Rep f d N) (g : R16.Rep f r a) : R16.Rep f r N
+'BinaryCut.earlier' depends on axioms: [propext, Quot.sound]
+BinaryCut.dichotomy {B e u d N : Nat} {p : R16.Bits} {w : R16.Table} (eq : e + 1 + u = B)
+  (last : ∀ (x y : Bool), w x e = w y e → x = y) (rest : ∀ (x y : Bool) (j : Fin B), e < ↑j → w x ↑j = w y ↑j)
+  (hd : R16.Rep (R16.encode B w p) d N) : B ∣ d ∨ R16.Rep p 2 ((N + u) / B)
+'BinaryCut.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+BinaryCut.transfer {B e u d N : Nat} {p : R16.Bits} {w : R16.Table} (eq : e + 1 + u = B)
+  (last : ∀ (x y : Bool), w x e = w y e → x = y) (rest : ∀ (x y : Bool) (j : Fin B), e < ↑j → w x ↑j = w y ↑j)
+  (non : ¬R16.Rep p 2 ((N + u) / B)) : R16.Rep (R16.encode B w p) d N ↔ ∃ q, d = B * q ∧ R16.Rep p q ((N + u) / B)
+'BinaryCut.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+BinaryCut.exception :
+  have f := fun i => decide (i % 2 = 0);
+  have w := fun x r => if x = true then r % 2 else (r + 1) % 2;
+  w true 2 ≠ w false 2 ∧ R16.Rep (R16.encode 3 w f) 2 0 ∧ ¬3 ∣ 2
+'BinaryCut.exception' depends on axioms: [propext, Quot.sound]
+Rank.stabilize {S : R16.Rule} {g R : Nat → Nat} {q M A : Nat} (sg : R16.SG S g) (hq : 0 < q)
+  (per : ∀ (n : Nat), R (n + q) = R n) (ground : ∀ (n : Nat), A ≤ n → R n = 0 → g (n + q) = g n)
+  (edges :
+    ∀ (j s : Nat),
+      S s → R (j + s) ≠ 0 → s ≤ M ∧ R j < R (j + s) ∨ Rank.mirror S q s ∨ ∀ (y : Nat), y + q = j + s → g j ≠ g y) :
+  R16.Tail g q
+'Rank.stabilize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rank.same_start {S : R16.Rule} {g R : Nat → Nat} {q M A d N : Nat} (sg : R16.SG S g) (hq : 0 < q)
+  (per : ∀ (n : Nat), R (n + q) = R n) (ground : ∀ (n : Nat), A ≤ n → R n = 0 → g (n + q) = g n)
+  (edges :
+    ∀ (j s : Nat),
+      S s → R (j + s) ≠ 0 → s ≤ M ∧ R j < R (j + s) ∨ Rank.mirror S q s ∨ ∀ (y : Nat), y + q = j + s → g j ≠ g y)
+  (hd : R16.Rep g d N) : R16.Rep g q N
+'Rank.same_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rank.mask {F A D : List Nat} {P₀ P : Rank.Mask} {S : R16.Rule} {g : Nat → Nat} (hs : R16.Pos S) (sg : R16.SG S g)
+  (base : ∀ (s : Nat), s ∈ F → S s) (small : ∀ (s : Nat), S s → s < 13 → s ∈ A) (safe : ∀ (s : Nat), S s → s % 13 ∈ D)
+  (test : Rank.Test F A D P₀ P) (i : Nat) : min (g i) 4 ∈ P (i % 13)
+'Rank.mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rank.by_columns {S : R16.Rule} {g : Nat → Nat} {q M : Nat} {D fw bw : List Nat} {act : Nat → Bool} {rev : Bool}
+  (sg : R16.SG S g) (hq : 0 < q) (mod : q % 13 = 0) (safe : ∀ (s : Nat), S s → s % 13 ∈ D)
+  (static : ∀ (n : Nat), Rank.phase act rev (n % 13) = 0 → g (n + q) = g n)
+  (off :
+    ∀ (j s : Nat),
+      S s →
+        act (j % 13) = false →
+          Rank.phase act rev ((j + s) % 13) ≠ 0 →
+            s ≤ M ∧ Rank.phase act rev (j % 13) < Rank.phase act rev ((j + s) % 13) ∨
+              Rank.mirror S q s ∨ ∀ (y : Nat), y + q = j + s → g j ≠ g y)
+  (check : Rank.OrderTest act D fw bw rev) (a : Rank.covered S q bw) (b : Rank.finiteSide S q M fw) : R16.Tail g q
+'Rank.by_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rank.seven {S : R16.Rule} {g : Nat → Nat} {q M : Nat} (hs : R16.Pos S) (sg : R16.SG S g)
+  (base : ∀ (s : Nat), s ∈ [2, 3, 5, 8] → S s) (ten : S 10 ∨ S 11) (safe : ∀ (s : Nat), S s → s % 13 ∈ Rank.D7)
+  (hq : 0 < q) (mod : q % 13 = 0)
+  (side :
+    Rank.covered S q [9, 11] ∧ Rank.finiteSide S q M [2, 4] ∨ Rank.covered S q [2, 4] ∧ Rank.finiteSide S q M [9, 11]) :
+  (∀ (n : Nat), g n = 0 ↔ PureExp.profile n) ∧ R16.Tail g q
+'Rank.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rank.four {S : R16.Rule} {g : Nat → Nat} {q M : Nat} (hs : R16.Pos S) (sg : R16.SG S g)
+  (base : ∀ (s : Nat), s ∈ Rank.F4 → S s) (not7 : ¬S 7) (safe : ∀ (s : Nat), S s → s % 13 ∈ Rank.D4) (hq : 0 < q)
+  (mod : q % 13 = 0)
+  (side : Rank.covered S q [6] ∧ Rank.finiteSide S q M [7] ∨ Rank.covered S q [7] ∧ Rank.finiteSide S q M [6]) :
+  (∀ (n : Nat), g n = 0 ↔ Height13.Four.profile n) ∧ R16.Tail g q
+'Rank.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gate.obstruction {T S : R16.Rule} {g : Nat → Nat} {M : Nat} (ht : R16.Pos T) (bd : ∀ (t : Nat), T t → t ≤ M)
+  (edit : S = Gate.drop48 T ∨ S = Gate.add43 T) (sg : R16.SG S g) :
+  (∀ (n : Nat), g n = 0 ↔ PureExp.profile n) ∧ R16.Tail g 91
+'Gate.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gate.separates {T S : R16.Rule} {g : Nat → Nat} {M : Nat} {p : R16.Bits} (ht : R16.Pos T)
+  (bd : ∀ (t : Nat), T t → t ≤ M) (non : ¬R16.Tail p 1) (edit : S = Gate.drop48 T ∨ S = Gate.add43 T)
+  (sg : R16.SG S g) : g ≠ Height13.Few.code p
+'Gate.separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gate.times {g : Nat → Nat} {q a : Nat} (h : R16.Rep g q a) {i : Nat} (lo : a ≤ i) (k : Nat) : g (i + q * k) = g i
+'Gate.times' depends on axioms: [propext, Quot.sound]
+Gate.progression {g : Nat → Nat} {q a s : Nat} (h : R16.Rep g q a) (big : a ≤ s)
+  (test : ∀ (i : Fin (a + q)), g ↑i ≠ g (↑i + s)) (j k : Nat) : g j ≠ g (j + (s + q * k))
+'Gate.progression' depends on axioms: [propext, Quot.sound]
+Gate.shift (b : Bool) : R16.Rep (Gate.read b) 91 (Gate.cutAt b)
+'Gate.shift' depends on axioms: [propext, Quot.sound]
+Gate.members (b : Bool) {T : R16.Rule} (ht : R16.Pos T) (one : T 1) (s : Nat) :
+  Gate.edited b T s ↔ s ∈ Gate.small b ∨ ∃ t, T t ∧ 2 ≤ t ∧ s = 91 * t - 50
+'Gate.members' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gate.table (b : Bool) : R16.SG (fun s => s ∈ Gate.small b) (Gate.read b)
+'Gate.table' depends on axioms: [propext, Quot.sound]
+Gate.realized (b : Bool) {T : R16.Rule} (ht : R16.Pos T) (one : T 1) :
+  R16.Pos (Gate.edited b T) ∧ R16.SG (Gate.edited b T) (Gate.read b)
+'Gate.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gate.exact (b : Bool) : R16.Spec (Gate.read b) 91 (Gate.cutAt b)
+'Gate.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gate.main {T : R16.Rule} (ht : R16.Pos T) (one : T 1) (b : Bool) :
+  R16.Pos (Gate.edited b T) ∧
+    R16.SG (Gate.edited b T) (Gate.read b) ∧
+      (∀ (g : Nat → Nat), R16.SG (Gate.edited b T) g → g = Gate.read b) ∧ R16.Spec (Gate.read b) 91 (Gate.cutAt b)
+'Gate.main' depends on axioms: [propext, Classical.choice, Quot.sound]

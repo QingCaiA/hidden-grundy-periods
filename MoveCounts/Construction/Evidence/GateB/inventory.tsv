@@ -1,0 +1,471 @@
+module	name	kind	axioms	sourceTheorem	replay
+BinaryCut	BinaryCut.dichotomy	theorem	Classical.choice,Quot.sound,propext	public	primary
+BinaryCut	BinaryCut.dichotomy._proof_1_1	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.dichotomy._proof_1_2	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.earlier	theorem	Quot.sound,propext	public	primary
+BinaryCut	BinaryCut.earlier._proof_1_1	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.earlier._proof_1_2	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.earlier._proof_1_3	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.exception	theorem	Quot.sound,propext	public	primary
+BinaryCut	BinaryCut.exception._proof_1_1	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.exception._proof_1_2	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.exception._proof_1_3	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.exception._proof_1_4	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction	theorem	Classical.choice,Quot.sound,propext	public	primary
+BinaryCut	BinaryCut.obstruction._proof_1_1	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_10	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_11	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_12	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_13	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_14	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_15	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_2	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_3	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_4	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_5	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_6	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_7	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_8	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.obstruction._proof_1_9	theorem	Quot.sound,propext		primary
+BinaryCut	BinaryCut.transfer	theorem	Classical.choice,Quot.sound,propext	public	primary
+BinaryCut	_private.BinaryCut.0.BinaryCut.first	theorem	Classical.choice,Quot.sound,propext	private	primary
+BinaryCut	_private.BinaryCut.0.BinaryCut.first._proof_1_1	theorem	Quot.sound,propext		primary
+BinaryCut	_private.BinaryCut.0.BinaryCut.overlap	theorem		private	primary
+BinaryCut	_private.BinaryCut.0.BinaryCut.overlap._proof_1_1	theorem			primary
+Block	PureExp.at_cell	theorem	propext	public	primary
+Block	PureExp.block	definition			primary
+Block	PureExp.block.match_1	definition			primary
+Block	PureExp.bridge	theorem	Classical.choice,Quot.sound,propext	public	primary
+Block	PureExp.bridge._proof_1_1	theorem	Quot.sound,propext		primary
+Block	PureExp.bridge._proof_1_2	theorem	Quot.sound,propext		primary
+Block	PureExp.bridge._proof_1_3	theorem	Quot.sound,propext		primary
+Block	PureExp.certificate	theorem		public	primary
+Block	PureExp.certificate._proof_1_1	theorem			primary
+Block	PureExp.certificate._proof_1_2	theorem			primary
+Block	PureExp.certificate._proof_1_3	theorem			primary
+Block	PureExp.certificate._proof_1_4	theorem			primary
+Block	PureExp.certificate._proof_1_5	theorem			primary
+Block	PureExp.code	definition			primary
+Block	PureExp.decode	theorem	propext	public	primary
+Block	PureExp.decode._proof_1_1	theorem			primary
+Block	PureExp.decode._proof_1_2	theorem			primary
+Block	PureExp.fixed	definition			primary
+Block	PureExp.general	theorem	Classical.choice,Quot.sound,propext	public	primary
+Block	PureExp.general._proof_1_1	theorem	Quot.sound,propext		primary
+Block	PureExp.general._proof_1_2	theorem			primary
+Block	PureExp.instDecidableProfile	definition			primary
+Block	PureExp.lift	definition			primary
+Block	PureExp.marker	theorem	Quot.sound,propext	public	primary
+Block	PureExp.marker._proof_1_1	theorem			primary
+Block	PureExp.marker._proof_1_2	theorem	Quot.sound,propext		primary
+Block	PureExp.marker._proof_1_3	theorem	Quot.sound,propext		primary
+Block	PureExp.move	definition			primary
+Block	PureExp.period	theorem	Quot.sound,propext	public	primary
+Block	PureExp.period._proof_1_1	theorem			primary
+Block	PureExp.period._proof_1_2	theorem	Quot.sound,propext		primary
+Block	PureExp.period._proof_1_3	theorem	Quot.sound,propext		primary
+Block	PureExp.period._proof_1_4	theorem	Quot.sound,propext		primary
+Block	PureExp.period._proof_1_5	theorem	Quot.sound,propext		primary
+Block	PureExp.profile	definition			primary
+Block	PureExp.profile_dvd	theorem	Quot.sound,propext	public	primary
+Block	PureExp.profile_dvd._proof_1_1	theorem	Quot.sound,propext		primary
+Block	PureExp.profile_dvd._proof_1_2	theorem	Quot.sound,propext		primary
+Block	PureExp.profile_dvd._proof_1_3	theorem	Quot.sound,propext		primary
+Block	PureExp.profile_dvd._proof_1_4	theorem	Quot.sound,propext		primary
+Block	PureExp.profile_dvd._proof_1_5	theorem	Quot.sound,propext		primary
+Block	PureExp.profile_least	theorem	Classical.choice,Quot.sound,propext	public	primary
+Block	PureExp.pure_profile	theorem	Classical.choice,Quot.sound,propext	public	primary
+Block	PureExp.pure_profile._proof_1_1	theorem	Classical.choice,Quot.sound,propext		primary
+Block	PureExp.zero	theorem	Quot.sound,propext	public	primary
+Block	PureExp.zero._proof_1_1	theorem			primary
+Block	PureExp.zero._proof_1_2	theorem	Quot.sound,propext		primary
+Block	PureExp.zero._proof_1_3	theorem	Quot.sound,propext		primary
+Columns	Height13.Four.profile.eq_1	theorem			primary
+Columns	PureExp.profile.eq_1	theorem			primary
+Columns	Rank.D4	definition			primary
+Columns	Rank.D4.eq_1	theorem			primary
+Columns	Rank.D7	definition			primary
+Columns	Rank.F4	definition			primary
+Columns	Rank.F4.eq_1	theorem			primary
+Columns	Rank.I4	definition	propext		primary
+Columns	Rank.Mask	definition			primary
+Columns	Rank.OrderTest	definition			primary
+Columns	Rank.P4	definition	propext		primary
+Columns	Rank.P7	definition	propext		primary
+Columns	Rank.Test	definition			primary
+Columns	Rank.act4	definition			primary
+Columns	Rank.act7	definition			primary
+Columns	Rank.by_columns	theorem	Classical.choice,Quot.sound,propext	public	primary
+Columns	Rank.by_columns._proof_1_1	theorem	Quot.sound,propext		primary
+Columns	Rank.by_columns._proof_1_2	theorem	Quot.sound,propext		primary
+Columns	Rank.by_columns._proof_1_3	theorem	Quot.sound,propext		primary
+Columns	Rank.cell4	definition	propext		primary
+Columns	Rank.cell7	definition	propext		primary
+Columns	Rank.covered	definition			primary
+Columns	Rank.finiteSide	definition			primary
+Columns	Rank.four	theorem	Classical.choice,Quot.sound,propext	public	primary
+Columns	Rank.four._proof_1_10	theorem	Quot.sound,propext		primary
+Columns	Rank.four._proof_1_11	theorem			primary
+Columns	Rank.four._proof_1_12	theorem	Quot.sound,propext		primary
+Columns	Rank.four._proof_1_13	theorem	Quot.sound,propext		primary
+Columns	Rank.four._proof_1_14	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.four._proof_1_15	theorem	Quot.sound,propext		primary
+Columns	Rank.four._proof_1_16	theorem	Quot.sound,propext		primary
+Columns	Rank.four._proof_1_17	theorem	Quot.sound,propext		primary
+Columns	Rank.four._proof_1_18	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.four._proof_1_19	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.four._proof_1_3	theorem	Quot.sound,propext		primary
+Columns	Rank.four._proof_1_4	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.four._proof_1_5	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.four._proof_1_6	theorem	Quot.sound,propext		primary
+Columns	Rank.four._proof_1_7	theorem	Quot.sound,propext		primary
+Columns	Rank.four._proof_1_9	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.mask	theorem	Classical.choice,Quot.sound,propext	public	primary
+Columns	Rank.mask._proof_1_1	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_10	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_11	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_12	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_13	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_14	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_15	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_16	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_17	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_2	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_3	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_4	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_5	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_6	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_7	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_8	theorem	Quot.sound,propext		primary
+Columns	Rank.mask._proof_1_9	theorem	Quot.sound,propext		primary
+Columns	Rank.phase	definition			primary
+Columns	Rank.seven	theorem	Classical.choice,Quot.sound,propext	public	primary
+Columns	Rank.seven._proof_1_1	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_10	theorem			primary
+Columns	Rank.seven._proof_1_11	theorem	Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_12	theorem	Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_13	theorem	Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_14	theorem	Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_15	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_16	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_2	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_3	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_4	theorem	Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_5	theorem	Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_7	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_8	theorem	Classical.choice,Quot.sound,propext		primary
+Columns	Rank.seven._proof_1_9	theorem	Quot.sound,propext		primary
+Few	Height13.Few.block	definition			primary
+Few	Height13.Few.block.match_1	definition			primary
+Few	Height13.Few.block.match_3	definition			primary
+Few	Height13.Few.certificate	theorem		public	primary
+Few	Height13.Few.certificate._proof_1_1	theorem			primary
+Few	Height13.Few.certificate._proof_1_2	theorem			primary
+Few	Height13.Few.certificate._proof_1_3	theorem			primary
+Few	Height13.Few.certificate._proof_1_4	theorem			primary
+Few	Height13.Few.certificate._proof_1_5	theorem			primary
+Few	Height13.Few.certificate._proof_1_6	theorem			primary
+Few	Height13.Few.code	definition			primary
+Few	Height13.Few.decode	theorem	propext	public	primary
+Few	Height13.Few.decode._proof_1_1	theorem			primary
+Few	Height13.Few.decode._proof_1_2	theorem			primary
+Few	Height13.Few.fixed	definition			primary
+Few	Height13.Few.general	theorem	Classical.choice,Quot.sound,propext	public	primary
+Few	Height13.Few.general._proof_1_1	theorem	Quot.sound,propext		primary
+Few	Height13.Few.general._proof_1_2	theorem			primary
+Few	Height13.Few.lift	definition			primary
+Few	Height13.Few.offsets	definition			primary
+Few	Height13.Few.period	theorem	Quot.sound,propext	public	primary
+Few	Height13.Few.period._proof_1_1	theorem			primary
+Few	Height13.Few.period._proof_1_2	theorem			primary
+Few	Height13.Few.period._proof_1_3	theorem			primary
+Few	Height13.Few.zero	theorem	Quot.sound,propext	public	primary
+Few	Height13.Few.zero._proof_1_1	theorem			primary
+Few	Height13.Few.zero._proof_1_2	theorem	Quot.sound,propext		primary
+Few	Height13.Few.zero._proof_1_3	theorem	Quot.sound,propext		primary
+Four	Height13.Four.block	definition			primary
+Four	Height13.Four.block.match_1	definition			primary
+Four	Height13.Four.block.match_3	definition			primary
+Four	Height13.Four.block.match_5	definition			primary
+Four	Height13.Four.certificate	theorem		public	primary
+Four	Height13.Four.certificate._proof_1_1	theorem			primary
+Four	Height13.Four.certificate._proof_1_2	theorem			primary
+Four	Height13.Four.certificate._proof_1_3	theorem			primary
+Four	Height13.Four.certificate._proof_1_4	theorem			primary
+Four	Height13.Four.certificate._proof_1_5	theorem			primary
+Four	Height13.Four.certificate._proof_1_6	theorem			primary
+Four	Height13.Four.code	definition			primary
+Four	Height13.Four.decode	theorem	propext	public	primary
+Four	Height13.Four.decode._proof_1_1	theorem			primary
+Four	Height13.Four.decode._proof_1_2	theorem			primary
+Four	Height13.Four.fixed	definition			primary
+Four	Height13.Four.general	theorem	Classical.choice,Quot.sound,propext	public	primary
+Four	Height13.Four.general._proof_1_1	theorem	Quot.sound,propext		primary
+Four	Height13.Four.general._proof_1_2	theorem			primary
+Four	Height13.Four.instDecidableProfile	definition			primary
+Four	Height13.Four.lift	definition			primary
+Four	Height13.Four.offsets	definition			primary
+Four	Height13.Four.period	theorem	Quot.sound,propext	public	primary
+Four	Height13.Four.period._proof_1_1	theorem			primary
+Four	Height13.Four.period._proof_1_2	theorem			primary
+Four	Height13.Four.period._proof_1_3	theorem			primary
+Four	Height13.Four.profile	definition			primary
+Four	Height13.Four.profile_dvd	theorem	Quot.sound,propext	public	primary
+Four	Height13.Four.profile_dvd._proof_1_1	theorem	Quot.sound,propext		primary
+Four	Height13.Four.profile_dvd._proof_1_2	theorem	Quot.sound,propext		primary
+Four	Height13.Four.profile_dvd._proof_1_3	theorem	Quot.sound,propext		primary
+Four	Height13.Four.profile_dvd._proof_1_4	theorem	Quot.sound,propext		primary
+Four	Height13.Four.profile_dvd._proof_1_5	theorem	Quot.sound,propext		primary
+Four	Height13.Four.profile_least	theorem	Classical.choice,Quot.sound,propext	public	primary
+Four	Height13.Four.pure_profile	theorem	Classical.choice,Quot.sound,propext	public	primary
+Four	Height13.Four.pure_profile._proof_1_1	theorem	Classical.choice,Quot.sound,propext		primary
+Four	Height13.Four.zero	theorem	Quot.sound,propext	public	primary
+Four	Height13.Four.zero._proof_1_1	theorem			primary
+Four	Height13.Four.zero._proof_1_2	theorem	Quot.sound,propext		primary
+Four	Height13.Four.zero._proof_1_3	theorem	Quot.sound,propext		primary
+Gate	Gate.add43	definition			primary
+Gate	Gate.add43.eq_1	theorem			primary
+Gate	Gate.cutAt	definition			primary
+Gate	Gate.digits	definition			primary
+Gate	Gate.drop48	definition			primary
+Gate	Gate.drop48.eq_1	theorem			primary
+Gate	Gate.edited	definition			primary
+Gate	Gate.edited.eq_1	theorem			primary
+Gate	Gate.exact	theorem	Classical.choice,Quot.sound,propext	public	primary
+Gate	Gate.exact._proof_1_1	theorem	Quot.sound,propext		primary
+Gate	Gate.exact._proof_1_2	theorem	Quot.sound,propext		primary
+Gate	Gate.exact._proof_1_3	theorem	Quot.sound,propext		primary
+Gate	Gate.exact._proof_1_4	theorem	Quot.sound,propext		primary
+Gate	Gate.exact._proof_1_5	theorem	Quot.sound,propext		primary
+Gate	Gate.exact._proof_1_6	theorem	Quot.sound,propext		primary
+Gate	Gate.exact._proof_1_7	theorem			primary
+Gate	Gate.exact._proof_1_8	theorem	Quot.sound,propext		primary
+Gate	Gate.main	theorem	Classical.choice,Quot.sound,propext	public	primary
+Gate	Gate.members	theorem	Classical.choice,Quot.sound,propext	public	primary
+Gate	Gate.members._proof_1_12	theorem	Classical.choice,Quot.sound,propext		primary
+Gate	Gate.members._proof_1_13	theorem	Classical.choice,Quot.sound,propext		primary
+Gate	Gate.members._proof_1_4	theorem	Quot.sound,propext		primary
+Gate	Gate.members._proof_1_5	theorem	Quot.sound,propext		primary
+Gate	Gate.members._proof_1_9	theorem	Classical.choice,Quot.sound,propext		primary
+Gate	Gate.obstruction	theorem	Classical.choice,Quot.sound,propext	public	primary
+Gate	Gate.obstruction._proof_1_2	theorem	Classical.choice,Quot.sound,propext		primary
+Gate	Gate.obstruction._proof_1_3	theorem	Classical.choice,Quot.sound,propext		primary
+Gate	Gate.obstruction._proof_1_5	theorem	Quot.sound,propext		primary
+Gate	Gate.obstruction._proof_1_6	theorem	Quot.sound,propext		primary
+Gate	Gate.obstruction._proof_1_7	theorem	Quot.sound,propext		primary
+Gate	Gate.obstruction._proof_1_8	theorem	Quot.sound,propext		primary
+Gate	Gate.progression	theorem	Quot.sound,propext	public	primary
+Gate	Gate.progression._proof_1_1	theorem	Quot.sound,propext		primary
+Gate	Gate.progression._proof_1_2	theorem	Quot.sound,propext		primary
+Gate	Gate.progression._proof_1_3	theorem	Quot.sound,propext		primary
+Gate	Gate.progression._proof_1_4	theorem	Quot.sound,propext		primary
+Gate	Gate.progression._proof_1_5	theorem	Quot.sound,propext		primary
+Gate	Gate.read	definition			primary
+Gate	Gate.realized	theorem	Classical.choice,Quot.sound,propext	public	primary
+Gate	Gate.realized._proof_1_1	theorem			primary
+Gate	Gate.realized._proof_1_2	theorem			primary
+Gate	Gate.realized._proof_1_3	theorem	Quot.sound,propext		primary
+Gate	Gate.realized._proof_1_4	theorem	Quot.sound,propext		primary
+Gate	Gate.separates	theorem	Classical.choice,Quot.sound,propext	public	primary
+Gate	Gate.separates._proof_1_1	theorem	Quot.sound,propext		primary
+Gate	Gate.shift	theorem	Quot.sound,propext	public	primary
+Gate	Gate.shift._proof_1_1	theorem	Quot.sound,propext		primary
+Gate	Gate.shift._proof_1_2	theorem	Quot.sound,propext		primary
+Gate	Gate.shift._proof_1_3	theorem	Quot.sound,propext		primary
+Gate	Gate.small	definition			primary
+Gate	Gate.small.eq_1	theorem			primary
+Gate	Gate.table	theorem	Quot.sound,propext	public	primary
+Gate	Gate.table._proof_1_1	theorem			primary
+Gate	Gate.table._proof_1_10	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_11	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_12	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_13	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_14	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_15	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_2	theorem			primary
+Gate	Gate.table._proof_1_3	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_4	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_5	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_6	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_7	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_8	theorem	Quot.sound,propext		primary
+Gate	Gate.table._proof_1_9	theorem	Quot.sound,propext		primary
+Gate	Gate.times	theorem	Quot.sound,propext	public	primary
+Gate	Gate.times._proof_1_1	theorem	Quot.sound,propext		primary
+Gate	Height13.Few.fixed.eq_1	theorem			primary
+Gate	Height13.Few.lift.eq_1	theorem			primary
+Gate	Height13.Few.offsets.eq_1	theorem			primary
+Gate	Ports.moves.eq_1	theorem			primary
+Gate	Rank.D7.eq_1	theorem			primary
+Ports	Ports.Test	inductive			primary
+Ports	Ports.Test.bound	theorem			primary
+Ports	Ports.Test.casesOn	definition			primary
+Ports	Ports.Test.fixed	theorem			primary
+Ports	Ports.Test.lower	theorem			primary
+Ports	Ports.Test.mk	constructor			primary
+Ports	Ports.Test.mk._flat_ctor	definition			primary
+Ports	Ports.Test.offset	theorem			primary
+Ports	Ports.Test.rec	recursor			primary
+Ports	Ports.Test.recOn	definition			primary
+Ports	Ports.Test.shifted	theorem			primary
+Ports	Ports.Test.small	theorem			primary
+Ports	Ports.Test.width	theorem			primary
+Ports	Ports.bridge	theorem	Classical.choice,Quot.sound,propext	public	primary
+Ports	Ports.bridge._proof_1_1	theorem	Quot.sound,propext		primary
+Ports	Ports.bridge._proof_1_2	theorem	Quot.sound,propext		primary
+Ports	Ports.bridge._proof_1_3	theorem	Quot.sound,propext		primary
+Ports	Ports.certify	theorem	Classical.choice,Quot.sound,propext	public	primary
+Ports	Ports.certify._proof_1_1	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_10	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_11	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_12	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_13	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_14	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_15	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_16	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_17	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_18	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_19	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_2	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_20	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_21	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_22	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_23	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_24	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_25	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_26	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_3	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_4	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_5	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_6	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_7	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_8	theorem	Quot.sound,propext		primary
+Ports	Ports.certify._proof_1_9	theorem	Quot.sound,propext		primary
+Ports	Ports.moves	definition			primary
+Ports	Ports.shifted_cut	theorem	Quot.sound,propext	public	primary
+Ports	Ports.shifted_cut._proof_1_1	theorem	Quot.sound,propext		primary
+Ports	Ports.shifted_cut._proof_1_2	theorem	Quot.sound,propext		primary
+Ports	Ports.shifted_cut._proof_1_3	theorem	Quot.sound,propext		primary
+Ports	Ports.shifted_cut._proof_1_4	theorem	Quot.sound,propext		primary
+Ports	Ports.shifted_cut._proof_1_5	theorem	Quot.sound,propext		primary
+Ports	Ports.sync	theorem	Quot.sound,propext	public	primary
+Ports	Ports.sync._proof_1_1	theorem	Quot.sound,propext		primary
+Ports	Ports.sync._proof_1_2	theorem	Quot.sound,propext		primary
+Ports	Ports.sync._proof_1_3	theorem	Quot.sound,propext		primary
+Ports	Ports.sync._proof_1_4	theorem	Quot.sound,propext		primary
+Ports	Ports.valid	theorem	Quot.sound,propext	public	primary
+Ports	Ports.valid._proof_1_1	theorem	Quot.sound,propext		primary
+Ports	Ports.value_bound	theorem		public	primary
+PureGame.Basic	PureGame.Bounded	definition			primary
+PureGame.Basic	PureGame.Hit	definition			primary
+PureGame.Basic	PureGame.IsLoss	definition			primary
+PureGame.Basic	PureGame.IsSG	definition			primary
+PureGame.Basic	PureGame.Least	definition			primary
+PureGame.Basic	PureGame.Positive	definition			primary
+PureGame.Basic	PureGame.Pure	definition			primary
+PureGame.Basic	PureGame.Tail	definition			primary
+PureGame.Basic	PureGame.liftMoves	definition			primary
+PureGame.Basic	PureGame.unique	theorem	Quot.sound,propext	public	primary
+PureGame.Basic	PureGame.unique._proof_1_1	theorem	Quot.sound,propext		primary
+Rank	Rank.mirror	definition			primary
+Rank	Rank.same_start	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rank	Rank.stabilize	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rank	Rank.stabilize._proof_1_1	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_10	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_11	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_12	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_13	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_14	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_2	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_3	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_4	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_5	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_6	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_7	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_8	theorem	Quot.sound,propext		primary
+Rank	Rank.stabilize._proof_1_9	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.settle	theorem	Classical.choice,Quot.sound,propext	private	primary
+Rank	_private.Rank.0.Rank.settle._proof_1_1	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.settle._proof_1_2	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.settle._proof_1_3	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.settle._proof_1_4	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.settle._proof_1_5	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.settle._proof_1_6	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.settle._proof_1_7	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.uniform	theorem	Classical.choice,Quot.sound,propext	private	primary
+Rank	_private.Rank.0.Rank.uniform._proof_1_1	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.uniform._proof_1_2	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.uniform._proof_1_3	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.uniform._proof_1_4	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.uniform._proof_1_5	theorem	Quot.sound,propext		primary
+Rank	_private.Rank.0.Rank.uniform._proof_1_6	theorem	Quot.sound,propext		primary
+Rules	R16.Bits	definition			primary
+Rules	R16.Hit	definition			primary
+Rules	R16.Out	definition			primary
+Rules	R16.Pos	definition			primary
+Rules	R16.Reach	definition			primary
+Rules	R16.Rep	definition			primary
+Rules	R16.Rule	definition			primary
+Rules	R16.SG	definition			primary
+Rules	R16.Spec	definition			primary
+Rules	R16.Tail	definition			primary
+Rules	R16.avoids	theorem		public	primary
+Rules	R16.coverIdx	theorem	propext	public	primary
+Rules	R16.cut	theorem	propext	public	primary
+Rules	R16.prefix_unique	theorem	Quot.sound,propext	public	primary
+Rules	R16.prefix_unique._proof_1_1	theorem	Quot.sound,propext		primary
+Rules	R16.prefix_unique._proof_1_2	theorem	Quot.sound,propext		primary
+Rules	R16.separated	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rules	R16.separated._proof_1_1	theorem	Quot.sound,propext		primary
+Rules	R16.sg_unique	theorem	Quot.sound,propext	public	primary
+Rules	R16.sg_unique._proof_1_1	theorem	Quot.sound,propext		primary
+Rules	R16.solve	definition	Classical.choice,Quot.sound,propext		primary
+Rules	R16.solve._proof_1	theorem	Quot.sound,propext		primary
+Rules	R16.solve.eq_1	theorem	Classical.choice,Quot.sound,propext		primary
+Rules	R16.solve.eq_def	theorem	Classical.choice,Quot.sound,propext		primary
+Rules	R16.solved	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rules	R16.solved._proof_1_2	theorem	Quot.sound,propext		primary
+Rules	R16.solved._proof_1_3	theorem	Quot.sound,propext		primary
+Rules	R16.solved._proof_1_4	theorem	Quot.sound,propext		primary
+Rules	R16.witness	theorem	Classical.choice,Quot.sound,propext	public	primary
+Template	R16.Table	definition			primary
+Template	R16.Test	inductive			primary
+Template	R16.Test.bound	theorem			primary
+Template	R16.Test.casesOn	definition			primary
+Template	R16.Test.fixed	theorem			primary
+Template	R16.Test.lower	theorem			primary
+Template	R16.Test.mk	constructor			primary
+Template	R16.Test.mk._flat_ctor	definition			primary
+Template	R16.Test.offset	theorem			primary
+Template	R16.Test.rec	recursor			primary
+Template	R16.Test.recOn	definition			primary
+Template	R16.Test.shifted	theorem			primary
+Template	R16.Test.small	theorem			primary
+Template	R16.Test.width	theorem			primary
+Template	R16.aligned	theorem	Quot.sound,propext	public	primary
+Template	R16.aligned._proof_1_1	theorem	Quot.sound,propext		primary
+Template	R16.aligned._proof_1_2	theorem	Quot.sound,propext		primary
+Template	R16.aligned._proof_1_3	theorem	Quot.sound,propext		primary
+Template	R16.certify	theorem	Classical.choice,Quot.sound,propext	public	primary
+Template	R16.certify._proof_1_1	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_10	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_11	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_12	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_13	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_14	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_15	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_16	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_2	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_3	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_4	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_5	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_6	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_7	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_8	theorem	Quot.sound,propext		primary
+Template	R16.certify._proof_1_9	theorem	Quot.sound,propext		primary
+Template	R16.enc_cell	theorem	propext	public	primary
+Template	R16.encode	definition			primary
+Template	R16.moves	definition			primary
+Template	R16.valid	theorem	Quot.sound,propext	public	primary
+Template	R16.valid._proof_1_1	theorem	Quot.sound,propext		primary
+Template	R16.value_bound	theorem		public	primary

@@ -1,3 +1,15 @@
+## [How many moves can hide an exponential Grundy period behind a least outcome period of 13?](MoveCounts/README.md)
+
+最小纯胜负周期为 13 时，隐藏从堆零起成立的指数级 SG 周期需要至少 8 步，39 步足够
+
+For ordinary normal-play subtraction from one heap, fix the entire outcome word with least period 13. Require the least eventual Sprague–Grundy period p to hold from heap zero and to satisfy 2^M ≤ p^c along a family with unbounded largest move M and fixed positive integers c and k, where k is the number of distinct positive moves. With at most seven moves we prove p ≤ max(13, 2M + 8). For losing residues 0, 1 and 7 modulo 13 and c = 12194, a family with 37 fixed moves and two moves varying together has M = 12194n − 3417 and p = 12194n · 2^n for n ≥ 2. Minimizing k over fixed outcome words of least period 13 gives a range of 8 to 39 moves. The exact minimum and the eight-move case remain open.
+
+Research software and technical report. The verification notes specify the scope of formal proofs, finite checks and written arguments. AI systems assisted with research, drafting and review. This record makes no claim of priority or human peer review.
+
+[Report and source](MoveCounts/README.md) · [Previous snapshot](https://github.com/QingCaiA/hidden-grundy-periods/tree/1b7e1bf17376248801230e0e3ff9d5749e647213)
+
+---
+
 ## [Exponentially long Grundy periods starting at heap zero with a fixed outcome sequence](PurePeriods/README.md)
 
 固定胜负序列下从零起的指数级 Grundy 周期，最小胜负周期 13 与最小可达统一值上界 5

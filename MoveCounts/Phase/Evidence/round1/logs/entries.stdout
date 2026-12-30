@@ -1,0 +1,202 @@
+Oct.SeedLift.diff {d a b i j k l : Nat} (ab : a < b) (cap : i * a ≤ d + a) (ka : k * a ≤ i * a)
+  (edge : i * a + j * b = k * a + l * b + a + d ∨ i * a + j * b = k * a + l * b + b + d) : Oct.Span a b (a + d)
+'Oct.SeedLift.diff' depends on axioms: [propext, Quot.sound]
+Oct.SeedLift.strip {g : Nat → Nat} {d a b : Nat} (G : Oct.Grid g d a b) (ab : a < b) (gap : ¬Oct.Span a b (a + d))
+  (n : Nat) (h : Oct.X g n = 2) : ∃ i j, n = i * a + j * b ∧ i * a ≤ d
+'Oct.SeedLift.strip' depends on axioms: [propext, Quot.sound]
+Oct.SeedLift.forced {g : Nat → Nat} {d a b : Nat} (G : Oct.Grid g d a b) (ab : a < b) : Oct.X g (a + d) = 2
+'Oct.SeedLift.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Oct.SeedLift.four {g : Nat → Nat} {L : List Nat} {p M : Nat} (hs : PureGame.Positive (Delay.mem L))
+  (sg : PureGame.IsSG (Delay.mem L) g) (pr : PureGame.Rigidity.Prefix (Delay.mem L) PureGame.Rigidity.choice4)
+  (safe : PureGame.Rigidity.Avoids (Delay.mem L) [0, 1, 3, 4, 9, 10, 12]) (ub : ∀ (s : Nat), Delay.mem L s → s ≤ M)
+  (pu : PureGame.Pure g p) (least : PureGame.Least g p) (small : L.length ≤ 8) : p ≤ max 13 (2 * M + 8)
+'Oct.SeedLift.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seven.eight {W : Nat → Prop} {k c : Nat} (h : Delay.Hides W k c) : 8 ≤ k
+'Seven.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Twin.ToFew.feasible : Height13.Feasible PureExp.profile 39 7 12194
+'Twin.ToFew.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Twin.ToFour.feasible : Height13.Feasible Height13.Four.profile 73 6 13936
+'Twin.ToFour.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Oct.fourSharp {L : List Nat} {g : Nat → Nat} {M p : Nat} (hs : PureGame.Positive (Delay.mem L))
+  (sg : PureGame.IsSG (Delay.mem L) g) (pr : PureGame.Rigidity.Prefix (Delay.mem L) PureGame.Rigidity.choice4)
+  (safe : PureGame.Rigidity.Avoids (Delay.mem L) [0, 1, 3, 4, 9, 10, 12]) (ub : ∀ (s : Nat), Delay.mem L s → s ≤ M)
+  (pu : PureGame.Pure g p) (least : PureGame.Least g p) (small : L.length ≤ 8) :
+  p ≤ max 13 (M + 6) ∨
+    ∃ d a b,
+      Oct.Layout (Delay.mem L) d a b ∧
+        Oct.Span a b (a + d) ∧ PureGame.Pure g (13 * (a + d)) ∧ p = 13 * (a + d) ∧ b ∣ a + d ∧ p + 38 ≤ 2 * M
+'Oct.fourSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Oct.family {W : Nat → Prop} {c : Nat} (h : Delay.Hides W 8 c) :
+  W = Oct.WordAt 7 ∧
+    ∀ (N : Nat),
+      ∃ L g M p,
+        N ≤ M ∧
+          M ∈ L ∧
+            L.Nodup ∧
+              L.length = 8 ∧
+                (∀ (s : Nat), s ∈ L → 0 < s ∧ s ≤ M) ∧
+                  PureGame.IsSG (Delay.mem L) g ∧
+                    (fun n => g n = 0) = W ∧
+                      PureGame.Pure g p ∧
+                        PureGame.Least g p ∧ 2 ^ M ≤ p ^ c ∧ Oct.Remains (Delay.mem L) ∧ max 13 (2 * M + 8) < p
+'Oct.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.liveStep {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (R : Aligned8.rule S a b) (B : Aligned8.Frame S g)
+  {n k : Nat} (lo : 3 ≤ k) (lt : k < g n) :
+  ∃ m s,
+    m + s = n ∧
+      g m = k ∧
+        (n % 13 = 6 ∧ (s = 13 * a - 4 ∨ s = 13 * (a + b) - 4) ∨
+          n % 13 = 8 ∧ (s = 2 ∨ s = 13 * b + 2 ∨ s = 13 * a - 4 ∨ s = 13 * (a + b) - 4) ∨
+            (n % 13 = 10 ∨ n % 13 = 12) ∧ (s = 2 ∨ s = 13 * b + 2))
+'Aligned8.liveStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.compare {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (R : Aligned8.rule S a b) (B : Aligned8.Frame S g)
+  {n q : Nat} (h : (n % 13 = 8 ∨ n % 13 = 10) ∧ q = 13 * (a + b) - 2 ∨ n % 13 = 6 ∧ q = 13 * b + 4) : g (n + q) ≤ g n
+'Aligned8.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.copy12 {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (R : Aligned8.rule S a b) (B : Aligned8.Frame S g)
+  {n : Nat} (hn : n % 13 = 12) : g (n + (13 * a - 6)) = g n
+'Aligned8.copy12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.rotate {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (R : Aligned8.rule S a b) (B : Aligned8.Frame S g)
+  (n : Nat) (h : Aligned8.primary n) : g (n + Aligned8.turn a b n) = g n
+'Aligned8.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.three {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (R : Aligned8.rule S a b) (B : Aligned8.Frame S g) (n : Nat)
+  (n3 : n % 13 = 6 ∨ n % 13 = 8 ∨ n % 13 = 10) : g (n + 13 * (2 * a + 3 * b)) = g n
+'Aligned8.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.period {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (R : Aligned8.rule S a b) (sg : PureGame.IsSG S g) :
+  PureGame.Pure g (13 * (2 * a + 3 * b))
+'Aligned8.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.linear {S : Nat → Prop} {g : Nat → Nat} {a b p M : Nat} (R : Aligned8.rule S a b) (sg : PureGame.IsSG S g)
+  (least : PureGame.Least g p) (ub : ∀ (s : Nat), S s → s ≤ M) : p ∣ 13 * (2 * a + 3 * b) ∧ p + 1 ≤ 3 * M
+'Aligned8.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.prefixBound {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (R : Aligned8.rule S a b) (B : Aligned8.Frame S g)
+  (n : Nat) (col : n % 13 = 6) (lim : n < 13 * (a + 2 * b)) : g n ≤ 4
+'Aligned8.prefixBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.smallImplies {S : Nat → Prop} {g : Nat → Nat} {a b p : Nat} (R : Aligned8.rule S a b) (sg : PureGame.IsSG S g)
+  (pu : PureGame.Pure g p) (short : 2 * p ≤ 13 * (2 * a + 3 * b)) : 2 * a ∣ b
+'Aligned8.smallImplies' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.dividesCase {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (R : Aligned8.rule S a b) (sg : PureGame.IsSG S g)
+  (ok : 2 * a ∣ b) : g = Delay.Flip.g a
+'Aligned8.dividesCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.formula {S : Nat → Prop} {g : Nat → Nat} {a b : Nat} (R : Aligned8.rule S a b) (sg : PureGame.IsSG S g) :
+  PureGame.Rigidity.Losses g 7 ∧ Delay.Spec g (if 2 * a ∣ b then 26 * a else 13 * (2 * a + 3 * b)) 0
+'Aligned8.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.sg_exists {S : Nat → Prop} (hs : PureGame.Positive S) : ∃ g, PureGame.IsSG S g
+'Aligned8.sg_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.outcome {g : Nat → Nat} (ls : PureGame.Rigidity.Losses g 7) :
+  PureGame.Pure (fun n => g n = 0) 13 ∧ PureGame.Least (fun n => g n = 0) 13
+'Aligned8.outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aligned8.family {a b : Nat} (ha : 1 ≤ a) (hb : 1 ≤ b) :
+  have T := Aligned8.steps a b;
+  have M := 13 * (a + b) - 4;
+  T.Nodup ∧
+    T.length = 8 ∧
+      M ∈ T ∧
+        (∀ (s : Nat), s ∈ T → 0 < s ∧ s ≤ M) ∧
+          ∃ g,
+            PureGame.IsSG (Delay.mem T) g ∧
+              (∀ (f : Nat → Nat), PureGame.IsSG (Delay.mem T) f → f = g) ∧
+                PureGame.Rigidity.Losses g 7 ∧
+                  PureGame.Pure (fun n => g n = 0) 13 ∧
+                    PureGame.Least (fun n => g n = 0) 13 ∧
+                      Delay.Spec g (Aligned8.exactPeriod a b) 0 ∧ Aligned8.exactPeriod a b + 1 ≤ 3 * M
+'Aligned8.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+EightCheck.project {W : Nat → Prop} {k H c : Nat} (a : Height13.Feasible W k H c) : Delay.Hides W k c
+'EightCheck.project' does not depend on any axioms
+EightCheck.onlySeven {W : Nat → Prop} {k c : Nat} (h : Delay.Hides W k c) (small : k ≤ 8) : W = PureExp.profile
+'EightCheck.onlySeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+EightCheck.z4Bounds :
+  (∀ (k c : Nat), Delay.Hides Height13.Four.profile k c → 9 ≤ k) ∧ Delay.Hides Height13.Four.profile 73 13936
+'EightCheck.z4Bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+EightCheck.z7Bounds : (∀ (k c : Nat), Delay.Hides PureExp.profile k c → 8 ≤ k) ∧ Delay.Hides PureExp.profile 39 12194
+'EightCheck.z7Bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+EightCheck.eightIff : (∃ W c, Delay.Hides W 8 c) ↔ ∃ c, Delay.Hides PureExp.profile 8 c
+'EightCheck.eightIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EightCheck.residual {W : Nat → Prop} {c : Nat} (h : Delay.Hides W 8 c) :
+  W = PureExp.profile ∧
+    ∀ (N : Nat),
+      ∃ L g M p,
+        N ≤ M ∧
+          M ∈ L ∧
+            L.Nodup ∧
+              L.length = 8 ∧
+                (∀ (s : Nat), s ∈ L → 0 < s ∧ s ≤ M) ∧
+                  PureGame.IsSG (Delay.mem L) g ∧
+                    (fun n => g n = 0) = W ∧
+                      PureGame.Pure g p ∧
+                        PureGame.Least g p ∧
+                          2 ^ M ≤ p ^ c ∧
+                            Oct.Remains (Delay.mem L) ∧ 3 * M < p ∧ ∀ (a b : Nat), ¬Aligned8.rule (Delay.mem L) a b
+'EightCheck.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Field.close {S : Nat → Prop} {g : Nat → Nat} (F : ZSix.Field S g) {q : Nat} (hq : 0 < q)
+  (size : ∀ (s : Nat), S s → s < 13 * q)
+  (wall :
+    ∀ (i j c d s : Nat),
+      i < q →
+        j < q →
+          Seven.Live c → Seven.Live d → S s → 13 * i + c + s = 13 * (j + q) + d → g (13 * i + c) ≠ g (13 * j + d)) :
+  PureGame.Pure g (13 * q)
+'ZSix.Field.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.sumClose {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (F : ZSix.Field S g) {u v : Nat} (ha : Seven.Nine S a)
+  (ps : Oct.Pieces S Delay.ten a u v) (hu : 0 < u) (hv : 0 < v) (e : u + v = 13 * (b + r)) (hb : a < b)
+  (last : ∀ (i : Nat), b + r ≤ i + a → i < b + r → ZSix.Z g i ≠ 3 ∧ ZSix.W g i ≠ 4) : PureGame.Pure g (13 * (b + r))
+'ZSix.sumClose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.firstWindow {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v)
+  (tag : v = 13 * b - 4) (hi : i < b) (low : b ≤ i + a) : ZSix.X g i = 3 ∨ ZSix.Z g i = 3
+'ZSix.PlusTwo.firstWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.width {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (ra : r ≤ a)
+  (le : b - a ≤ r) :
+  ∃ P,
+    (∀ (d : Nat), 1 ≤ d → d + (b - a) ≤ r → (P d ↔ ¬P (d + (b - a)))) ∧
+      (∀ (d : Nat), 1 ≤ d → d ≤ b - a → P d) ∧ ∀ (d : Nat), d ≤ r → r < d + (b - a) → P d
+'ZSix.PlusTwo.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.oddWidth {d t : Nat} (hd : 0 < d) (dt : d ≤ t) (P : Nat → Prop)
+  (flip : ∀ (i : Nat), 1 ≤ i → i + d ≤ t → (P i ↔ ¬P (i + d))) (front : ∀ (i : Nat), 1 ≤ i → i ≤ d → P i)
+  (last : ∀ (i : Nat), i ≤ t → t < i + d → P i) : ∃ k, t = d * (2 * k + 1)
+'ZSix.oddWidth' depends on axioms: [propext, Quot.sound]
+ZSix.firstCut {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (ra : r ≤ a) :
+  (∃ k, r = (b - a) * (2 * k + 1)) ∨ 3 * a + r ≤ b
+'ZSix.firstCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.second {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2))
+  (band : ZSix.Band g a b) : PureGame.Pure g (13 * (b + r))
+'ZSix.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.secondCut {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2)) (ra : r ≤ a)
+  (short : b ≤ 2 * a + r) : PureGame.Pure g (13 * (b + r))
+'ZSix.secondCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.third {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Plus S g a r b (13 * b - 4)) :
+  PureGame.Pure g (13 * (b + r))
+'ZSix.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.fourth {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Fourth S g a r b) :
+  PureGame.Pure g (13 * (a + r + b))
+'ZSix.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.boundary {S : Nat → Prop} {g : Nat → Nat} {a b r d : Nat} (D : ZSix.Mixed11 S g a r b) (hd : 1 ≤ d)
+  (dr : d < r) (db : d < b) : ¬(ZSix.Y g (b - d) = 4 ∧ ZSix.Z g (b - d - 1) = 3)
+'ZSix.Mixed11.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.strip {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) (pa : 2 ≤ a) (pr : 2 ≤ r)
+  (pb : 2 ≤ b) : a + r ≤ b + 1 ∨ 2 * r ≤ b
+'ZSix.Mixed11.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.aligned {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) (e : b + 1 = a + r) :
+  PureGame.Pure g (13 * (a + r))
+'ZSix.Mixed11.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.fit {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) :
+  ZSix.Schedule.Fit a r b ∨ 2 ≤ r ∧ r < a ∧ b % (a + r + 1) = r - 1
+'ZSix.TwoFour.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.grid {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (C : ZSix.Chart a r b)
+  (ra : r < a) (i : Nat) :
+  (ZSix.X g i = 3 ↔ C.X3 i) ∧
+    (ZSix.Y g i = 3 ↔ C.Y3 i) ∧
+      (ZSix.Z g i = 3 ↔ C.Z3 i) ∧
+        (ZSix.W g i = 3 ↔ C.W3 i) ∧
+          (ZSix.X g i = 4 ↔ C.X4 i) ∧ (ZSix.Y g i = 4 ↔ C.Y4 i) ∧ (ZSix.Z g i = 4 ↔ C.Z4 i) ∧ (ZSix.W g i = 4 ↔ C.W4 i)
+'ZSix.TwoFour.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.sixth {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) : False
+'ZSix.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.residual {W : Nat → Prop} {c : Nat} (h : Delay.Hides W 8 c) :
+  W = PureExp.profile ∧ ZSix.Trials W c fun S g => ZSix.OneLeft S g ∨ ZSix.TwoLeft S g ∨ ZSix.FiveLeft S g
+'ZSix.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.main (W : Nat → Prop) (c : Nat) :
+  Delay.Hides W 8 c ↔
+    W = PureExp.profile ∧
+      0 < c ∧
+        PureGame.Pure W 13 ∧
+          PureGame.Least W 13 ∧
+            (ZSix.Trials W c ZSix.OneLeft ∨ ZSix.Trials W c ZSix.TwoLeft ∨ ZSix.Trials W c ZSix.FiveLeft)
+'ZSix.main' depends on axioms: [propext, Classical.choice, Quot.sound]

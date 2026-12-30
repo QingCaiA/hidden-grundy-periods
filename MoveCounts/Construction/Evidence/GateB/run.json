@@ -1,0 +1,264 @@
+{
+  "order": [
+    "Rules",
+    "Template",
+    "PureGame.Basic",
+    "Ports",
+    "Block",
+    "Four",
+    "Few",
+    "BinaryCut",
+    "Rank",
+    "Columns",
+    "Gate"
+  ],
+  "source": {
+    "Rules.lean": "74d923237847947f32750fdebd1b1395bb7fe7f136ef90f219b654fa0f7636e7",
+    "Template.lean": "c60b18341a9c966251e93a5054c34c06d040bc31fc7f83a16f889d9de2f98618",
+    "PureGame\\Basic.lean": "6066971c6bf95cd8dc249ab89a346611f382d0624ee2e77e6c28fd0dd7d7e5ca",
+    "Ports.lean": "dba5bcec65e9dd674cff1571af82469f2818f4acca01758cfbc15c1a0bd4989d",
+    "Block.lean": "4a79acd22c4bea2c12210658a0adc28a7d1693c2ce707e7430964b625aae65a0",
+    "Four.lean": "7310fbdba677b3e037febbde766e3f8c1fe67e70047f21dca32af8d080a46ab0",
+    "Few.lean": "a032646435b3a5aeca86ef985614c6b3cd6a692d6493f2b4009a241209b39cf0",
+    "BinaryCut.lean": "0d3991a90b02c050a646db09db0252ca155084fef38c790e3bcec494239aba53",
+    "Rank.lean": "261aaefa4d5776a42ea0e51fd9151f998375741ccd4d9dbdd385c02a65d004fa",
+    "Columns.lean": "90cb1762b76db47a7082e67a6c37c6a1f36821e003cb12eb238986d357eae861",
+    "Gate.lean": "cb20095d0db89c691204d8e7c46f5f0e3db9005a107d258515e1036b5eb5df5b",
+    "Replay.lean": "3d3fcb1263c3e2daf4c25bf2bc8d765ee5b53d06251266f5fd1b8f96969714c0",
+    "check_replay.py": "6a852f55b2add853003b7e5a5676fe450c307092bbe98506c322b5873173949a",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "objects": {
+    "Rules": "9497d21dad425f18f10c34a480e323ccb9ed5114fcf659daf5a758961eb120ed",
+    "Template": "924d01702ae7c9f69dac58c1f6ef924dbd2b71a4053c460291f15ce0f19317a5",
+    "PureGame.Basic": "36a8951ce1514faa995821b53553f129a48d84e5136918506ba04d050080459a",
+    "Ports": "bd3be604b12b6973413a14d1bc3c574992134bde402347209e6646527d1a60c2",
+    "Block": "6fd3de2c50447d45dcdaf1501431bc78fac6b66f5b0c9c63177934e9cc8c9d6d",
+    "Four": "43949f8924449e2719213a18aa075c9764106ae6e143a760297b296246a2e858",
+    "Few": "f623dcc8cc3ff1d57542d645f8848bea2e5f1a5fee91e37e4ac70f7a880bc3ac",
+    "BinaryCut": "3108ac2f71c3ab0d1e07f9fe27b7bb31b486af83f3b8351ef827e473a493b539",
+    "Rank": "51a5c60c20b1275b8b810aa93080597f8b9158c08dd9e3ef8ff8a2c8e5352ddb",
+    "Columns": "22681a8eef2e4090ecc253409aa3ebf2f2c53d86a80436dca4b093ba123f049a",
+    "Gate": "7ec5684dd52d07ee297a21535e85fc441577ff595c9d3e0d9ea2550b68025775"
+  },
+  "verifier": "6d5a7cb0028c448596cb411c273562d5b4cba703d83d368832a34a4155f07119",
+  "lean": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "checker": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853",
+  "commands": [
+    {
+      "name": "version",
+      "cmd": [
+        "lean.exe",
+        "--version"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 104
+    },
+    {
+      "name": "Rules",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Rules.olean",
+        "Rules.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "Template",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Template.olean",
+        "Template.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "PureGame.Basic",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Basic.olean",
+        "PureGame/Basic.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "Ports",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Ports.olean",
+        "Ports.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "Block",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Block.olean",
+        "Block.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "Four",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Four.olean",
+        "Four.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "Few",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Few.olean",
+        "Few.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "BinaryCut",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "BinaryCut.olean",
+        "BinaryCut.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "Rank",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Rank.olean",
+        "Rank.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "Columns",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Columns.olean",
+        "Columns.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "Gate",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Gate.olean",
+        "Gate.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 0
+    },
+    {
+      "name": "audit",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "Audit.lean"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 18618
+    },
+    {
+      "name": "replay",
+      "cmd": [
+        "python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "check_replay.py",
+        "Gate",
+        "Rules",
+        "Template",
+        "PureGame.Basic",
+        "Ports",
+        "Block",
+        "Four",
+        "Few",
+        "BinaryCut",
+        "Rank",
+        "Columns",
+        "Gate"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 51248
+    },
+    {
+      "name": "fresh",
+      "cmd": [
+        "leanchecker.exe",
+        "--fresh",
+        "--verbose",
+        "Gate"
+      ],
+      "exit": 0,
+      "stderr": 0,
+      "stdout": 28
+    }
+  ],
+  "summary": "REPLAY PASS modules=11 entries=470 unique=470 copies=0 public=65 private=4 theorem_slots=385 generated_rec=0 axioms=Classical.choice,Quot.sound,propext",
+  "status": "PASS"
+}

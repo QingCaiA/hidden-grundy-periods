@@ -1,0 +1,1015 @@
+def ZSix.OneLeft : (Nat → Prop) → (Nat → Nat) → Prop :=
+fun S g =>
+  ∃ a r b,
+    ZSix.PlusTwo S g a r b (13 * b - 4) ∧
+      a < r ∧ b ≠ a + r ∧ b % (2 * (a + r)) ≠ a ∧ ∀ (i : Nat), i < b → b ≤ i + a → ZSix.X g i = 3 ∨ ZSix.Z g i = 3
+def ZSix.TwoLeft : (Nat → Prop) → (Nat → Nat) → Prop :=
+fun S g =>
+  ∃ a r b,
+    ZSix.PlusTwo S g a r b (13 * b - 2) ∧
+      a < r ∧
+        ¬ZSix.Band g a b ∧
+          (∃ c, 0 < c ∧ c < a ∧ (b + c) % (2 * (a + r)) = 0) ∧
+            (∀ (i : Nat), i < b → b ≤ i + a → ZSix.X g i = 3 → ZSix.Z g i = 4) ∧
+              ∀ (i : Nat), i < b → b ≤ i + a → b ≤ i + r → ZSix.Z g i = 3 → ZSix.W g (i + r - b) = 3
+def ZSix.FiveLeft : (Nat → Prop) → (Nat → Nat) → Prop :=
+fun S g =>
+  ∃ a r b,
+    ZSix.Mixed11 S g a r b ∧
+      b + 1 ≠ a + r ∧
+        (2 ≤ a → 2 ≤ r → 2 ≤ b → a + r ≤ b ∨ 2 * r ≤ b) ∧
+          (∀ (d : Nat), 1 ≤ d → d < r → d < b → ¬(ZSix.Y g (b - d) = 4 ∧ ZSix.Z g (b - d - 1) = 3)) ∧
+            (r < a → b % (a + r + 1) ≠ a + r - 1 ∧ (2 ≤ r → b % (a + r + 1) ≤ 1 ∨ 2 * r ≤ b % (a + r + 1)))
+def ZSix.Trials : (Nat → Prop) → Nat → ZSix.Kind → Prop :=
+fun W c R =>
+  ∀ (N : Nat),
+    ∃ L g M p,
+      N ≤ M ∧
+        M ∈ L ∧
+          L.Nodup ∧
+            L.length = 8 ∧
+              (∀ (s : Nat), s ∈ L → 0 < s ∧ s ≤ M) ∧
+                PureGame.IsSG (Delay.mem L) g ∧
+                  (fun n => g n = 0) = W ∧
+                    PureGame.Pure g p ∧
+                      PureGame.Least g p ∧
+                        2 ^ M ≤ p ^ c ∧
+                          Oct.Remains (Delay.mem L) ∧
+                            3 * M < p ∧ (∀ (a b : Nat), ¬Aligned8.rule (Delay.mem L) a b) ∧ R (Delay.mem L) g
+def ZSix.Band : (Nat → Nat) → Nat → Nat → Prop :=
+fun g a b => ∀ (i : Nat), i < b → b ≤ i + a → ZSix.X g i = 4
+structure ZSix.PlusTwo (S : Nat → Prop) (g : Nat → Nat) (a r b v : Nat) : Prop
+number of parameters: 6
+parents:
+  ZSix.PlusTwo.toField : ZSix.Field S g
+fields:
+  Seven.Board.pos : PureGame.Positive S
+  Seven.Board.mex : PureGame.IsSG S g
+  Seven.Board.two : S 2
+  Seven.Board.safe : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]
+  Seven.Board.high : ∀ (n : Nat), 3 ≤ g n ↔ Seven.Live (n % 13)
+  Seven.Board.cycle : ∃ p, PureGame.Pure g p
+  ZSix.Field.tab : ∀ (n : Nat), min (g n) 4 ∈ Delay.P7 (n % 13)
+  ZSix.PlusTwo.ha : Seven.Nine S a
+  ZSix.PlusTwo.hr : 0 < r
+  ZSix.PlusTwo.hb : a < b
+  ZSix.PlusTwo.ps : Oct.Pieces S Delay.ten a (13 * r + 2) v
+  ZSix.PlusTwo.tag : v = 13 * b - 4 ∨ v = 13 * b - 2
+  ZSix.PlusTwo.lead : Oct.Lead a (13 * r + 2) v
+constructor:
+  ZSix.PlusTwo.mk {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (toField : ZSix.Field S g) (ha : Seven.Nine S a)
+    (hr : 0 < r) (hb : a < b) (ps : Oct.Pieces S Delay.ten a (13 * r + 2) v) (tag : v = 13 * b - 4 ∨ v = 13 * b - 2)
+    (lead : Oct.Lead a (13 * r + 2) v) : ZSix.PlusTwo S g a r b v
+field notation resolution order:
+  ZSix.PlusTwo, ZSix.Field, Seven.Board
+structure ZSix.Mixed11 (S : Nat → Prop) (g : Nat → Nat) (a r b : Nat) : Prop
+number of parameters: 5
+parents:
+  ZSix.Mixed11.toField : ZSix.Field S g
+fields:
+  Seven.Board.pos : PureGame.Positive S
+  Seven.Board.mex : PureGame.IsSG S g
+  Seven.Board.two : S 2
+  Seven.Board.safe : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]
+  Seven.Board.high : ∀ (n : Nat), 3 ≤ g n ↔ Seven.Live (n % 13)
+  Seven.Board.cycle : ∃ p, PureGame.Pure g p
+  ZSix.Field.tab : ∀ (n : Nat), min (g n) 4 ∈ Delay.P7 (n % 13)
+  ZSix.Mixed11.ha : Seven.Nine S a
+  ZSix.Mixed11.hr : 0 < r
+  ZSix.Mixed11.hb : 0 < b
+  ZSix.Mixed11.ps : Oct.Pieces S Delay.eleven a (13 * r + 4) (13 * b + 2)
+constructor:
+  ZSix.Mixed11.mk {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (toField : ZSix.Field S g) (ha : Seven.Nine S a)
+    (hr : 0 < r) (hb : 0 < b) (ps : Oct.Pieces S Delay.eleven a (13 * r + 4) (13 * b + 2)) : ZSix.Mixed11 S g a r b
+field notation resolution order:
+  ZSix.Mixed11, ZSix.Field, Seven.Board
+structure ZSix.Plus (S : Nat → Prop) (g : Nat → Nat) (a r b v : Nat) : Prop
+number of parameters: 6
+parents:
+  ZSix.Plus.toField : ZSix.Field S g
+fields:
+  Seven.Board.pos : PureGame.Positive S
+  Seven.Board.mex : PureGame.IsSG S g
+  Seven.Board.two : S 2
+  Seven.Board.safe : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]
+  Seven.Board.high : ∀ (n : Nat), 3 ≤ g n ↔ Seven.Live (n % 13)
+  Seven.Board.cycle : ∃ p, PureGame.Pure g p
+  ZSix.Field.tab : ∀ (n : Nat), min (g n) 4 ∈ Delay.P7 (n % 13)
+  ZSix.Plus.ha : Seven.Nine S a
+  ZSix.Plus.hr : 0 < r
+  ZSix.Plus.hb : a < b
+  ZSix.Plus.ps : Oct.Pieces S Delay.ten a (13 * r + 4) v
+  ZSix.Plus.tag : v = 13 * b - 4 ∨ v = 13 * b - 2
+constructor:
+  ZSix.Plus.mk {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (toField : ZSix.Field S g) (ha : Seven.Nine S a)
+    (hr : 0 < r) (hb : a < b) (ps : Oct.Pieces S Delay.ten a (13 * r + 4) v) (tag : v = 13 * b - 4 ∨ v = 13 * b - 2) :
+    ZSix.Plus S g a r b v
+field notation resolution order:
+  ZSix.Plus, ZSix.Field, Seven.Board
+structure ZSix.TwoFour (S : Nat → Prop) (g : Nat → Nat) (a r b : Nat) : Prop
+number of parameters: 5
+parents:
+  ZSix.TwoFour.toField : ZSix.Field S g
+fields:
+  Seven.Board.pos : PureGame.Positive S
+  Seven.Board.mex : PureGame.IsSG S g
+  Seven.Board.two : S 2
+  Seven.Board.safe : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]
+  Seven.Board.high : ∀ (n : Nat), 3 ≤ g n ↔ Seven.Live (n % 13)
+  Seven.Board.cycle : ∃ p, PureGame.Pure g p
+  ZSix.Field.tab : ∀ (n : Nat), min (g n) 4 ∈ Delay.P7 (n % 13)
+  ZSix.TwoFour.ha : Seven.Nine S a
+  ZSix.TwoFour.hr : 0 < r
+  ZSix.TwoFour.rb : r < b
+  ZSix.TwoFour.ps : Oct.Pieces S Delay.eleven a (13 * r + 4) (13 * b + 4)
+constructor:
+  ZSix.TwoFour.mk {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (toField : ZSix.Field S g) (ha : Seven.Nine S a)
+    (hr : 0 < r) (rb : r < b) (ps : Oct.Pieces S Delay.eleven a (13 * r + 4) (13 * b + 4)) : ZSix.TwoFour S g a r b
+field notation resolution order:
+  ZSix.TwoFour, ZSix.Field, Seven.Board
+structure ZSix.Field (S : Nat → Prop) (g : Nat → Nat) : Prop
+number of parameters: 2
+parents:
+  ZSix.Field.toBoard : Seven.Board S g
+fields:
+  Seven.Board.pos : PureGame.Positive S
+  Seven.Board.mex : PureGame.IsSG S g
+  Seven.Board.two : S 2
+  Seven.Board.safe : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]
+  Seven.Board.high : ∀ (n : Nat), 3 ≤ g n ↔ Seven.Live (n % 13)
+  Seven.Board.cycle : ∃ p, PureGame.Pure g p
+  ZSix.Field.tab : ∀ (n : Nat), min (g n) 4 ∈ Delay.P7 (n % 13)
+constructor:
+  ZSix.Field.mk {S : Nat → Prop} {g : Nat → Nat} (toBoard : Seven.Board S g)
+    (tab : ∀ (n : Nat), min (g n) 4 ∈ Delay.P7 (n % 13)) : ZSix.Field S g
+field notation resolution order:
+  ZSix.Field, Seven.Board
+def Oct.Remains : (Nat → Prop) → Prop :=
+fun S =>
+  ∃ a u v,
+    Seven.Nine S a ∧
+      Oct.Wing u ∧
+        u ≠ v ∧
+          (Oct.Pieces S Delay.ten a u v ∧
+              Oct.Back a v ∧
+                ¬S 11 ∧
+                  (v % 13 = 11 → 13 * a - 2 < v) ∧
+                    Oct.Lead a u v ∧ (u % 13 = 4 → ¬Height13.Mirror S (13 * a - 4 + u) v) ∨
+            Oct.Pieces S Delay.eleven a u v ∧ Oct.Wing v ∧ u % 13 = 4 ∧ ¬S 10)
+def Oct.Lead : Nat → Nat → Nat → Prop :=
+fun a u v =>
+  ¬Seven.Fits a u ∧
+    ∃ i,
+      i < a ∧
+        (u % 13 = 2 → Seven.phase a (i + u / 13) = 4) ∧
+          (u % 13 = 4 → Seven.phase a (i + u / 13) = 3) ∧
+            ∀ (j : Nat),
+              j < a →
+                (v % 13 = 9 → Seven.phase a (j + (v / 13 + 1)) = 3 → i + u / 13 < j + (v / 13 + 1)) ∧
+                  (v % 13 = 11 → Seven.phase a (j + (v / 13 + 1)) = 4 → i + u / 13 < j + (v / 13 + 1))
+def Delay.Hides : (Nat → Prop) → Nat → Nat → Prop :=
+fun W k c =>
+  0 < c ∧
+    PureGame.Pure W 13 ∧
+      PureGame.Least W 13 ∧
+        ∀ (N : Nat),
+          ∃ S g M p,
+            N ≤ M ∧
+              M ∈ S ∧
+                S.Nodup ∧
+                  S.length = k ∧
+                    (∀ (s : Nat), s ∈ S → 0 < s ∧ s ≤ M) ∧
+                      PureGame.IsSG (Delay.mem S) g ∧
+                        (fun i => g i = 0) = W ∧ PureGame.Pure g p ∧ PureGame.Least g p ∧ 2 ^ M ≤ p ^ c
+def PureGame.Pure.{u} : {α : Sort u} → (Nat → α) → Nat → Prop :=
+fun {α} f d => 0 < d ∧ ∀ (n : Nat), f (n + d) = f n
+def PureGame.Least.{u} : {α : Sort u} → (Nat → α) → Nat → Prop :=
+fun {α} f d => PureGame.Tail f d ∧ ∀ (p : Nat), PureGame.Tail f p → d ≤ p
+def PureGame.IsSG : (Nat → Prop) → (Nat → Nat) → Prop :=
+fun S g =>
+  ∀ (n : Nat), (∀ (s : Nat), S s → s ≤ n → g (n - s) ≠ g n) ∧ ∀ (v : Nat), v < g n → ∃ s, S s ∧ s ≤ n ∧ g (n - s) = v
+ZSix.Chart.far {a r b : Nat} (self : ZSix.Chart a r b) (i : Nat) :
+  b ≤ i →
+    (self.m i + self.t i < r → a ≤ self.m (i - b)) ∧
+      (a ≤ self.m i → self.m (i - b) ≤ a) ∧
+        (r ≤ self.m i + self.t i →
+            self.m i + self.t i < a + r → self.m (i - b) < a ∨ self.m (i - b) + self.t (i - b) = a + r) ∧
+          (self.t i = 1 → r ≤ self.m i + 1 → self.m (i - b) + r = self.m i + 1) ∧
+            (self.m i + self.t i = a + r → 0 < self.m (i - b))
+'ZSix.Chart.far' does not depend on any axioms
+ZSix.Chart.lastBlock {a r b : Nat} (self : ZSix.Chart a r b) (i : Nat) :
+  self.t i = 1 → 2 ≤ r ∧ (r ≤ self.m i + 1 → b ≤ i)
+'ZSix.Chart.lastBlock' does not depend on any axioms
+ZSix.Chart.mk.inj {a r b : Nat} {m t : Nat → Nat}
+  {range : ∀ (i : Nat), t i ≤ 1 ∧ m i + t i ≤ a + r ∧ m i ≤ i ∧ (i < a + r + 1 → m i = i ∧ t i = 0)}
+  {lastBlock : ∀ (i : Nat), t i = 1 → 2 ≤ r ∧ (r ≤ m i + 1 → b ≤ i)}
+  {near :
+    ∀ (i d : Nat),
+      d ≤ a →
+        d ≤ i →
+          d ≤ m i ∧ m (i - d) + d = m i ∧ t (i - d) = t i ∨
+            m i < d ∧ m (i - d) + d + t (i - d) = m i + (a + r + 1) ∧ t i + t (i - d) ≤ 1}
+  {far :
+    ∀ (i : Nat),
+      b ≤ i →
+        (m i + t i < r → a ≤ m (i - b)) ∧
+          (a ≤ m i → m (i - b) ≤ a) ∧
+            (r ≤ m i + t i → m i + t i < a + r → m (i - b) < a ∨ m (i - b) + t (i - b) = a + r) ∧
+              (t i = 1 → r ≤ m i + 1 → m (i - b) + r = m i + 1) ∧ (m i + t i = a + r → 0 < m (i - b))}
+  {returnPos : ∃ q, 0 < q ∧ ∀ (n : Nat), m (q * n) = 0} {m✝ t✝ : Nat → Nat}
+  {range✝ : ∀ (i : Nat), t✝ i ≤ 1 ∧ m✝ i + t✝ i ≤ a + r ∧ m✝ i ≤ i ∧ (i < a + r + 1 → m✝ i = i ∧ t✝ i = 0)}
+  {lastBlock✝ : ∀ (i : Nat), t✝ i = 1 → 2 ≤ r ∧ (r ≤ m✝ i + 1 → b ≤ i)}
+  {near✝ :
+    ∀ (i d : Nat),
+      d ≤ a →
+        d ≤ i →
+          d ≤ m✝ i ∧ m✝ (i - d) + d = m✝ i ∧ t✝ (i - d) = t✝ i ∨
+            m✝ i < d ∧ m✝ (i - d) + d + t✝ (i - d) = m✝ i + (a + r + 1) ∧ t✝ i + t✝ (i - d) ≤ 1}
+  {far✝ :
+    ∀ (i : Nat),
+      b ≤ i →
+        (m✝ i + t✝ i < r → a ≤ m✝ (i - b)) ∧
+          (a ≤ m✝ i → m✝ (i - b) ≤ a) ∧
+            (r ≤ m✝ i + t✝ i → m✝ i + t✝ i < a + r → m✝ (i - b) < a ∨ m✝ (i - b) + t✝ (i - b) = a + r) ∧
+              (t✝ i = 1 → r ≤ m✝ i + 1 → m✝ (i - b) + r = m✝ i + 1) ∧ (m✝ i + t✝ i = a + r → 0 < m✝ (i - b))}
+  {returnPos✝ : ∃ q, 0 < q ∧ ∀ (n : Nat), m✝ (q * n) = 0} :
+  { m := m, t := t, range := range, lastBlock := lastBlock, near := near, far := far, returnPos := returnPos } =
+      { m := m✝, t := t✝, range := range✝, lastBlock := lastBlock✝, near := near✝, far := far✝,
+        returnPos := returnPos✝ } →
+    m = m✝ ∧ t = t✝
+'ZSix.Chart.mk.inj' does not depend on any axioms
+ZSix.Chart.mk.injEq {a r b : Nat} (m t : Nat → Nat)
+  (range : ∀ (i : Nat), t i ≤ 1 ∧ m i + t i ≤ a + r ∧ m i ≤ i ∧ (i < a + r + 1 → m i = i ∧ t i = 0))
+  (lastBlock : ∀ (i : Nat), t i = 1 → 2 ≤ r ∧ (r ≤ m i + 1 → b ≤ i))
+  (near :
+    ∀ (i d : Nat),
+      d ≤ a →
+        d ≤ i →
+          d ≤ m i ∧ m (i - d) + d = m i ∧ t (i - d) = t i ∨
+            m i < d ∧ m (i - d) + d + t (i - d) = m i + (a + r + 1) ∧ t i + t (i - d) ≤ 1)
+  (far :
+    ∀ (i : Nat),
+      b ≤ i →
+        (m i + t i < r → a ≤ m (i - b)) ∧
+          (a ≤ m i → m (i - b) ≤ a) ∧
+            (r ≤ m i + t i → m i + t i < a + r → m (i - b) < a ∨ m (i - b) + t (i - b) = a + r) ∧
+              (t i = 1 → r ≤ m i + 1 → m (i - b) + r = m i + 1) ∧ (m i + t i = a + r → 0 < m (i - b)))
+  (returnPos : ∃ q, 0 < q ∧ ∀ (n : Nat), m (q * n) = 0) (m✝ t✝ : Nat → Nat)
+  (range✝ : ∀ (i : Nat), t✝ i ≤ 1 ∧ m✝ i + t✝ i ≤ a + r ∧ m✝ i ≤ i ∧ (i < a + r + 1 → m✝ i = i ∧ t✝ i = 0))
+  (lastBlock✝ : ∀ (i : Nat), t✝ i = 1 → 2 ≤ r ∧ (r ≤ m✝ i + 1 → b ≤ i))
+  (near✝ :
+    ∀ (i d : Nat),
+      d ≤ a →
+        d ≤ i →
+          d ≤ m✝ i ∧ m✝ (i - d) + d = m✝ i ∧ t✝ (i - d) = t✝ i ∨
+            m✝ i < d ∧ m✝ (i - d) + d + t✝ (i - d) = m✝ i + (a + r + 1) ∧ t✝ i + t✝ (i - d) ≤ 1)
+  (far✝ :
+    ∀ (i : Nat),
+      b ≤ i →
+        (m✝ i + t✝ i < r → a ≤ m✝ (i - b)) ∧
+          (a ≤ m✝ i → m✝ (i - b) ≤ a) ∧
+            (r ≤ m✝ i + t✝ i → m✝ i + t✝ i < a + r → m✝ (i - b) < a ∨ m✝ (i - b) + t✝ (i - b) = a + r) ∧
+              (t✝ i = 1 → r ≤ m✝ i + 1 → m✝ (i - b) + r = m✝ i + 1) ∧ (m✝ i + t✝ i = a + r → 0 < m✝ (i - b)))
+  (returnPos✝ : ∃ q, 0 < q ∧ ∀ (n : Nat), m✝ (q * n) = 0) :
+  ({ m := m, t := t, range := range, lastBlock := lastBlock, near := near, far := far, returnPos := returnPos } =
+      { m := m✝, t := t✝, range := range✝, lastBlock := lastBlock✝, near := near✝, far := far✝,
+        returnPos := returnPos✝ }) =
+    (m = m✝ ∧ t = t✝)
+'ZSix.Chart.mk.injEq' depends on axioms: [propext]
+ZSix.Chart.mk.sizeOf_spec {a r b : Nat} (m t : Nat → Nat)
+  (range : ∀ (i : Nat), t i ≤ 1 ∧ m i + t i ≤ a + r ∧ m i ≤ i ∧ (i < a + r + 1 → m i = i ∧ t i = 0))
+  (lastBlock : ∀ (i : Nat), t i = 1 → 2 ≤ r ∧ (r ≤ m i + 1 → b ≤ i))
+  (near :
+    ∀ (i d : Nat),
+      d ≤ a →
+        d ≤ i →
+          d ≤ m i ∧ m (i - d) + d = m i ∧ t (i - d) = t i ∨
+            m i < d ∧ m (i - d) + d + t (i - d) = m i + (a + r + 1) ∧ t i + t (i - d) ≤ 1)
+  (far :
+    ∀ (i : Nat),
+      b ≤ i →
+        (m i + t i < r → a ≤ m (i - b)) ∧
+          (a ≤ m i → m (i - b) ≤ a) ∧
+            (r ≤ m i + t i → m i + t i < a + r → m (i - b) < a ∨ m (i - b) + t (i - b) = a + r) ∧
+              (t i = 1 → r ≤ m i + 1 → m (i - b) + r = m i + 1) ∧ (m i + t i = a + r → 0 < m (i - b)))
+  (returnPos : ∃ q, 0 < q ∧ ∀ (n : Nat), m (q * n) = 0) :
+  sizeOf { m := m, t := t, range := range, lastBlock := lastBlock, near := near, far := far, returnPos := returnPos } =
+    1 + sizeOf returnPos
+'ZSix.Chart.mk.sizeOf_spec' does not depend on any axioms
+ZSix.Chart.near {a r b : Nat} (self : ZSix.Chart a r b) (i d : Nat) :
+  d ≤ a →
+    d ≤ i →
+      d ≤ self.m i ∧ self.m (i - d) + d = self.m i ∧ self.t (i - d) = self.t i ∨
+        self.m i < d ∧ self.m (i - d) + d + self.t (i - d) = self.m i + (a + r + 1) ∧ self.t i + self.t (i - d) ≤ 1
+'ZSix.Chart.near' does not depend on any axioms
+ZSix.Chart.range {a r b : Nat} (self : ZSix.Chart a r b) (i : Nat) :
+  self.t i ≤ 1 ∧ self.m i + self.t i ≤ a + r ∧ self.m i ≤ i ∧ (i < a + r + 1 → self.m i = i ∧ self.t i = 0)
+'ZSix.Chart.range' does not depend on any axioms
+ZSix.Chart.returnPos {a r b : Nat} (self : ZSix.Chart a r b) : ∃ q, 0 < q ∧ ∀ (n : Nat), self.m (q * n) = 0
+'ZSix.Chart.returnPos' does not depend on any axioms
+ZSix.Chart.stepW3 {a r b : Nat} (C : ZSix.Chart a r b) (pr : 0 < r) (ra : r < a) (i : Nat) :
+  C.W3 i ↔ ¬(C.Z3 i ∨ r ≤ i ∧ C.Y3 (i - r) ∨ b ≤ i ∧ C.Y3 (i - b))
+'ZSix.Chart.stepW3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Chart.stepW4 {a r b : Nat} (C : ZSix.Chart a r b) (pr : 0 < r) (ra : r < a) (i : Nat) :
+  C.W4 i ↔ ¬C.W3 i ∧ ¬(C.Z4 i ∨ r ≤ i ∧ C.Y4 (i - r) ∨ b ≤ i ∧ C.Y4 (i - b))
+'ZSix.Chart.stepW4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Chart.stepX3 {a r b : Nat} (C : ZSix.Chart a r b) (pr : 0 < r) (ra : r < a) (i : Nat) :
+  C.X3 i ↔ ¬(a ≤ i ∧ C.Z3 (i - a) ∨ 1 ≤ i ∧ C.Y3 (i - 1))
+'ZSix.Chart.stepX3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Chart.stepX4 {a r b : Nat} (C : ZSix.Chart a r b) (pr : 0 < r) (ra : r < a) (i : Nat) :
+  C.X4 i ↔ ¬C.X3 i ∧ ¬(a ≤ i ∧ C.Z4 (i - a) ∨ 1 ≤ i ∧ C.Y4 (i - 1))
+'ZSix.Chart.stepX4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Chart.stepY3 {a r b : Nat} (C : ZSix.Chart a r b) (pr : 0 < r) (ra : r < a) (i : Nat) :
+  C.Y3 i ↔ ¬(C.X3 i ∨ a ≤ i ∧ C.W3 (i - a) ∨ 1 ≤ i ∧ C.Z3 (i - 1))
+'ZSix.Chart.stepY3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Chart.stepY4 {a r b : Nat} (C : ZSix.Chart a r b) (pr : 0 < r) (ra : r < a) (i : Nat) :
+  C.Y4 i ↔ ¬C.Y3 i ∧ ¬(C.X4 i ∨ a ≤ i ∧ C.W4 (i - a) ∨ 1 ≤ i ∧ C.Z4 (i - 1))
+'ZSix.Chart.stepY4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Chart.stepZ3 {a r b : Nat} (C : ZSix.Chart a r b) (pr : 0 < r) (ra : r < a) (i : Nat) :
+  C.Z3 i ↔ ¬(C.Y3 i ∨ 1 ≤ i ∧ C.W3 (i - 1) ∨ r ≤ i ∧ C.X3 (i - r) ∨ b ≤ i ∧ C.X3 (i - b))
+'ZSix.Chart.stepZ3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Chart.stepZ4 {a r b : Nat} (C : ZSix.Chart a r b) (pr : 0 < r) (ra : r < a) (i : Nat) :
+  C.Z4 i ↔ ¬C.Z3 i ∧ ¬(C.Y4 i ∨ 1 ≤ i ∧ C.W4 (i - 1) ∨ r ≤ i ∧ C.X4 (i - r) ∨ b ≤ i ∧ C.X4 (i - b))
+'ZSix.Chart.stepZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Field.close {S : Nat → Prop} {g : Nat → Nat} (F : ZSix.Field S g) {q : Nat} (hq : 0 < q)
+  (size : ∀ (s : Nat), S s → s < 13 * q)
+  (wall :
+    ∀ (i j c d s : Nat),
+      i < q →
+        j < q →
+          Seven.Live c → Seven.Live d → S s → 13 * i + c + s = 13 * (j + q) + d → g (13 * i + c) ≠ g (13 * j + d)) :
+  PureGame.Pure g (13 * q)
+'ZSix.Field.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Field.four {S : Nat → Prop} {g : Nat → Nat} {r i j : Nat} (F : ZSix.Field S g) (u : S (13 * r + 4))
+  (e : i + r = j) : ZSix.X g i ≠ ZSix.Z g j ∧ ZSix.Y g i ≠ ZSix.W g j
+'ZSix.Field.four' depends on axioms: [propext, Quot.sound]
+ZSix.Field.left {S : Nat → Prop} {g : Nat → Nat} {b i j : Nat} (F : ZSix.Field S g) (v : S (13 * b - 2)) (hb : 0 < b)
+  (e : i + b = j) : ZSix.Y g i ≠ ZSix.X g j ∧ ZSix.Z g i ≠ ZSix.Y g j ∧ ZSix.W g i ≠ ZSix.Z g j
+'ZSix.Field.left' depends on axioms: [propext, Quot.sound]
+ZSix.Field.line {S : Nat → Prop} {g : Nat → Nat} (F : ZSix.Field S g) (k : Nat) :
+  3 ≤ ZSix.X g k ∧
+    3 ≤ ZSix.Y g k ∧
+      3 ≤ ZSix.Z g k ∧ 3 ≤ ZSix.W g k ∧ ZSix.X g k ≠ ZSix.Y g k ∧ ZSix.Y g k ≠ ZSix.Z g k ∧ ZSix.Z g k ≠ ZSix.W g k
+'ZSix.Field.line' depends on axioms: [propext, Quot.sound]
+ZSix.Field.live {S : Nat → Prop} {g : Nat → Nat} (F : ZSix.Field S g) {x y s : Nat} (ss : S s)
+  (d : (x % 13 + s % 13) % 13 = y % 13) (same : g x = g y) : Seven.Live (x % 13) ∧ Seven.Live (y % 13)
+'ZSix.Field.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Field.nine {S : Nat → Prop} {g : Nat → Nat} {a i j : Nat} (F : ZSix.Field S g) (ha : Seven.Nine S a)
+  (e : i + a = j) : ZSix.Z g i ≠ ZSix.X g j ∧ ZSix.W g i ≠ ZSix.Y g j
+'ZSix.Field.nine' depends on axioms: [propext, Quot.sound]
+ZSix.Field.right {S : Nat → Prop} {g : Nat → Nat} {r i j : Nat} (F : ZSix.Field S g) (u : S (13 * r + 2))
+  (e : i + r = j) : ZSix.X g i ≠ ZSix.Y g j ∧ ZSix.Y g i ≠ ZSix.Z g j ∧ ZSix.Z g i ≠ ZSix.W g j
+'ZSix.Field.right' depends on axioms: [propext, Quot.sound]
+ZSix.Field.tab {S : Nat → Prop} {g : Nat → Nat} (self : ZSix.Field S g) (n : Nat) : min (g n) 4 ∈ Delay.P7 (n % 13)
+'ZSix.Field.tab' does not depend on any axioms
+ZSix.Field.toBoard {S : Nat → Prop} {g : Nat → Nat} (self : ZSix.Field S g) : Seven.Board S g
+'ZSix.Field.toBoard' does not depend on any axioms
+ZSix.Mixed11.aligned {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) (e : b + 1 = a + r) :
+  PureGame.Pure g (13 * (a + r))
+'ZSix.Mixed11.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.bitsBefore {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Mixed11 S g a r b) (ra : r < a)
+  (hi : i < b) :
+  have m := i % (a + r + 1);
+  (ZSix.X g i = 3 ↔ m < a) ∧
+    (ZSix.Y g i = 3 ↔ a ≤ m ∧ m < a + r) ∧
+      (ZSix.Z g i = 3 ↔ m < r) ∧
+        (ZSix.W g i = 3 ↔ r ≤ m ∧ m < a + r) ∧ (ZSix.Y g i = 4 ↔ m < a ∧ (0 < m ∨ i = 0)) ∧ (ZSix.W g i = 4 ↔ m < r)
+'ZSix.Mixed11.bitsBefore' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.boundary {S : Nat → Prop} {g : Nat → Nat} {a b r d : Nat} (D : ZSix.Mixed11 S g a r b) (hd : 1 ≤ d)
+  (dr : d < r) (db : d < b) : ¬(ZSix.Y g (b - d) = 4 ∧ ZSix.Z g (b - d - 1) = 3)
+'ZSix.Mixed11.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.congruent {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) (ra : r < a)
+  (mod : b % (a + r + 1) = a + r - 1) : PureGame.Pure g (13 * (b + 1))
+'ZSix.Mixed11.congruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.cutW3 {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Mixed11 S g a r b) (l : i < b) :
+  ZSix.W g i = 3 ↔ ¬(ZSix.Z g i = 3 ∨ r ≤ i ∧ ZSix.Y g (i - r) = 3)
+'ZSix.Mixed11.cutW3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.cutW4 {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Mixed11 S g a r b) (l : i < b) :
+  ZSix.W g i = 4 ↔ ZSix.W g i ≠ 3 ∧ ¬(ZSix.Z g i = 4 ∨ r ≤ i ∧ ZSix.Y g (i - r) = 4)
+'ZSix.Mixed11.cutW4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.cutX3 {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Mixed11 S g a r b) (_l : i < b) :
+  ZSix.X g i = 3 ↔ ¬(a ≤ i ∧ ZSix.Z g (i - a) = 3 ∨ 1 ≤ i ∧ ZSix.Y g (i - 1) = 3)
+'ZSix.Mixed11.cutX3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.cutX4 {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Mixed11 S g a r b) (_l : i < b) :
+  ZSix.X g i = 4 ↔ ZSix.X g i ≠ 3 ∧ ¬(a ≤ i ∧ ZSix.Z g (i - a) = 4 ∨ 1 ≤ i ∧ ZSix.Y g (i - 1) = 4)
+'ZSix.Mixed11.cutX4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.cutY3 {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Mixed11 S g a r b) (l : i < b) :
+  ZSix.Y g i = 3 ↔ ¬(ZSix.X g i = 3 ∨ a ≤ i ∧ ZSix.W g (i - a) = 3 ∨ 1 ≤ i ∧ ZSix.Z g (i - 1) = 3)
+'ZSix.Mixed11.cutY3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.cutY4 {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Mixed11 S g a r b) (l : i < b) :
+  ZSix.Y g i = 4 ↔ ZSix.Y g i ≠ 3 ∧ ¬(ZSix.X g i = 4 ∨ a ≤ i ∧ ZSix.W g (i - a) = 4 ∨ 1 ≤ i ∧ ZSix.Z g (i - 1) = 4)
+'ZSix.Mixed11.cutY4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.cutZ3 {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Mixed11 S g a r b) (l : i < b) :
+  ZSix.Z g i = 3 ↔ ¬(ZSix.Y g i = 3 ∨ 1 ≤ i ∧ ZSix.W g (i - 1) = 3 ∨ r ≤ i ∧ ZSix.X g (i - r) = 3)
+'ZSix.Mixed11.cutZ3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.cutZ4 {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Mixed11 S g a r b) (l : i < b) :
+  ZSix.Z g i = 4 ↔ ZSix.Z g i ≠ 3 ∧ ¬(ZSix.Y g i = 4 ∨ 1 ≤ i ∧ ZSix.W g (i - 1) = 4 ∨ r ≤ i ∧ ZSix.X g (i - r) = 4)
+'ZSix.Mixed11.cutZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.gapMod {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) (ra : r < a)
+  (pr : 2 ≤ r) : b % (a + r + 1) ≤ 1 ∨ 2 * r ≤ b % (a + r + 1)
+'ZSix.Mixed11.gapMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.getW {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) {i k : Nat} (hk : 3 ≤ k)
+  (h : k < ZSix.W g i) : ZSix.Z g i = k ∨ r ≤ i ∧ ZSix.Y g (i - r) = k ∨ b ≤ i ∧ ZSix.Z g (i - b) = k
+'ZSix.Mixed11.getW' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.getX {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) {i k : Nat} (hk : 3 ≤ k)
+  (h : k < ZSix.X g i) : a ≤ i ∧ ZSix.Z g (i - a) = k ∨ 1 ≤ i ∧ ZSix.Y g (i - 1) = k
+'ZSix.Mixed11.getX' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.getY {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) {i k : Nat} (hk : 3 ≤ k)
+  (h : k < ZSix.Y g i) :
+  ZSix.X g i = k ∨ a ≤ i ∧ ZSix.W g (i - a) = k ∨ 1 ≤ i ∧ ZSix.Z g (i - 1) = k ∨ b ≤ i ∧ ZSix.X g (i - b) = k
+'ZSix.Mixed11.getY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.getZ {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) {i k : Nat} (hk : 3 ≤ k)
+  (h : k < ZSix.Z g i) :
+  ZSix.Y g i = k ∨ 1 ≤ i ∧ ZSix.W g (i - 1) = k ∨ r ≤ i ∧ ZSix.X g (i - r) = k ∨ b ≤ i ∧ ZSix.Y g (i - b) = k
+'ZSix.Mixed11.getZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.ha {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (self : ZSix.Mixed11 S g a r b) : Seven.Nine S a
+'ZSix.Mixed11.ha' does not depend on any axioms
+ZSix.Mixed11.hb {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (self : ZSix.Mixed11 S g a r b) : 0 < b
+'ZSix.Mixed11.hb' does not depend on any axioms
+ZSix.Mixed11.head {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Mixed11 S g a r b) (hi : i < r) :
+  ZSix.Y g i ≠ 3 ∧ ZSix.Z g i = 3 ∧ ZSix.W g i = 4
+'ZSix.Mixed11.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.hr {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (self : ZSix.Mixed11 S g a r b) : 0 < r
+'ZSix.Mixed11.hr' does not depend on any axioms
+ZSix.Mixed11.pre {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) {B : Nat}
+  (C : ZSix.Chart a r B) (ra : r < a) (i : Nat) (l : i < b) (l' : i < B) :
+  (ZSix.X g i = 3 ↔ C.X3 i) ∧
+    (ZSix.Y g i = 3 ↔ C.Y3 i) ∧
+      (ZSix.Z g i = 3 ↔ C.Z3 i) ∧
+        (ZSix.W g i = 3 ↔ C.W3 i) ∧
+          (ZSix.X g i = 4 ↔ C.X4 i) ∧ (ZSix.Y g i = 4 ↔ C.Y4 i) ∧ (ZSix.Z g i = 4 ↔ C.Z4 i) ∧ (ZSix.W g i = 4 ↔ C.W4 i)
+'ZSix.Mixed11.pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.ps {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (self : ZSix.Mixed11 S g a r b) :
+  Oct.Pieces S Delay.eleven a (13 * r + 4) (13 * b + 2)
+'ZSix.Mixed11.ps' does not depend on any axioms
+ZSix.Mixed11.short {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) : S (13 * 1 - 2)
+'ZSix.Mixed11.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.strip {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) (pa : 2 ≤ a) (pr : 2 ≤ r)
+  (pb : 2 ≤ b) : a + r ≤ b + 1 ∨ 2 * r ≤ b
+'ZSix.Mixed11.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Mixed11.su {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) : S (13 * r + 4)
+'ZSix.Mixed11.su' does not depend on any axioms
+ZSix.Mixed11.sv {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Mixed11 S g a r b) : S (13 * b + 2)
+'ZSix.Mixed11.sv' does not depend on any axioms
+ZSix.Mixed11.toField {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (self : ZSix.Mixed11 S g a r b) : ZSix.Field S g
+'ZSix.Mixed11.toField' does not depend on any axioms
+ZSix.Plus.adjacent {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.Plus S g a r b v) (hi : i < b)
+  (ri : r ≤ i) (hx : ZSix.X g i ≠ 3) : ZSix.X g (i - r) = 3
+'ZSix.Plus.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.crossS {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < a) :
+  ZSix.Z g (b + r + i) ≠ ZSix.X g i ∧ ZSix.W g (b + r + i) ≠ ZSix.Y g i
+'ZSix.Plus.crossS' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.crossU {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < r) :
+  ZSix.X g (i + a + b) ≠ ZSix.Z g i ∧ ZSix.Y g (i + a + b) ≠ ZSix.W g i
+'ZSix.Plus.crossU' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.crossV {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < b) :
+  ZSix.Y g (i + a + r) ≠ ZSix.X g i ∧ ZSix.Z g (i + a + r) ≠ ZSix.Y g i ∧ ZSix.W g (i + a + r) ≠ ZSix.Z g i
+'ZSix.Plus.crossV' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.earlyPhase {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < b)
+  (lt : i < r) : ZSix.Z g i = Seven.phase a i
+'ZSix.Plus.earlyPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.extend {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < b) :
+  ZSix.Z g i = 3 ∧ ZSix.X g (i + a) = 4 ∧ ZSix.Y g (i + a) = 3 ∨
+    ZSix.Z g i ≠ 3 ∧ ZSix.X g (i + a) = 3 ∧ ZSix.Y g (i + a) = 4
+'ZSix.Plus.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.firstX {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.Plus S g a r b v) (hi : i < b)
+  (h : 3 < ZSix.X g i) : a ≤ i ∧ ZSix.Z g (i - a) = 3
+'ZSix.Plus.firstX' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.firstY {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.Plus S g a r b v) (hi : i < b) {k : Nat}
+  (hk : 3 ≤ k) (h : k < ZSix.Y g i) : ZSix.X g i = k ∨ a ≤ i ∧ ZSix.W g (i - a) = k
+'ZSix.Plus.firstY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.firstZ {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.Plus S g a r b v) (hi : i < b) {k : Nat}
+  (hk : 3 ≤ k) (h : k < ZSix.Z g i) : ZSix.Y g i = k ∨ r ≤ i ∧ ZSix.X g (i - r) = k
+'ZSix.Plus.firstZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.foldZ {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i + a + r < b) :
+  ZSix.Z g (i + a + r) = 3 ↔ ZSix.Z g i = 3
+'ZSix.Plus.foldZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.gap {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < b)
+  (low : b ≤ i + a) : ZSix.Z g i ≠ 3
+'ZSix.Plus.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.ha {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.Plus S g a r b v) : Seven.Nine S a
+'ZSix.Plus.ha' does not depend on any axioms
+ZSix.Plus.hb {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.Plus S g a r b v) : a < b
+'ZSix.Plus.hb' does not depend on any axioms
+ZSix.Plus.hr {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.Plus S g a r b v) : 0 < r
+'ZSix.Plus.hr' does not depend on any axioms
+ZSix.Plus.lastPair {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.Plus S g a r b v) (hi : i < b)
+  (hz : ZSix.Z g i ≠ 3) : ZSix.W g i = 3
+'ZSix.Plus.lastPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.lastW {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.Plus S g a r b v) {k : Nat} (hk : 3 ≤ k)
+  (h : k < ZSix.W g i) : ZSix.Z g i = k ∨ r ≤ i ∧ ZSix.Y g (i - r) = k
+'ZSix.Plus.lastW' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.modZ {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < b) :
+  ZSix.Z g i = 3 ↔ i % (a + r) < r ∧ Seven.phase a (i % (a + r)) = 3
+'ZSix.Plus.modZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.pair {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.Plus S g a r b v) (hi : i < b) :
+  ZSix.X g i = 3 ∧ ZSix.Y g i = 4 ∨ ZSix.X g i = 4 ∧ ZSix.Y g i = 3
+'ZSix.Plus.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.pairW {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < b) :
+  ZSix.W g (i + r) = ZSix.X g i
+'ZSix.Plus.pairW' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.ps {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.Plus S g a r b v) :
+  Oct.Pieces S Delay.ten a (13 * r + 4) v
+'ZSix.Plus.ps' does not depend on any axioms
+ZSix.Plus.residualPhase {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < b)
+  (hx : ZSix.X g i = 3) (hz : ZSix.Z g i ≠ 3) : r ≤ i % (a + r) ∧ Seven.phase a (i % (a + r)) = 3
+'ZSix.Plus.residualPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.separate {S : Nat → Prop} {g : Nat → Nat} {a b r i j : Nat} (D : ZSix.Fourth S g a r b) (hi : i < b)
+  (hx : ZSix.X g i = 3) (hz : ZSix.Z g i ≠ 3) (e : b + j = i + a + r) : Seven.phase a j = 3
+'ZSix.Plus.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.shiftB {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Fourth S g a r b) (le : b ≤ r) (k : Nat) :
+  Seven.phase a (k + b) = Seven.phase a k
+'ZSix.Plus.shiftB' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.shortWord {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < r) :
+  ZSix.X g i = Seven.phase a i ∧
+    ZSix.Y g i = 7 - Seven.phase a i ∧ ZSix.Z g i = Seven.phase a i ∧ ZSix.W g i = 7 - Seven.phase a i
+'ZSix.Plus.shortWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.small {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.Plus S g a r b v) : Seven.Thin S
+'ZSix.Plus.small' depends on axioms: [propext, Quot.sound]
+ZSix.Plus.startPair {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.Plus S g a r b v) (hi : i < b)
+  (hx : ZSix.X g i ≠ 3) : ZSix.Y g i = 3
+'ZSix.Plus.startPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.startZ {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.Plus S g a r b v) (hi : i < b)
+  (hz : ZSix.Z g i = 3) : ZSix.X g i = 3
+'ZSix.Plus.startZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.su {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.Plus S g a r b v) : S (13 * r + 4)
+'ZSix.Plus.su' does not depend on any axioms
+ZSix.Plus.sv {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.Plus S g a r b v) : S v
+'ZSix.Plus.sv' does not depend on any axioms
+ZSix.Plus.tag {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.Plus S g a r b v) :
+  v = 13 * b - 4 ∨ v = 13 * b - 2
+'ZSix.Plus.tag' does not depend on any axioms
+ZSix.Plus.toField {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.Plus S g a r b v) : ZSix.Field S g
+'ZSix.Plus.toField' does not depend on any axioms
+ZSix.Plus.xbit {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < a + r)
+  (ph : Seven.phase a i = 3) : ZSix.X g i = 3 ∧ ZSix.Y g i = 4
+'ZSix.Plus.xbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.xsrc {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : 3 < ZSix.X g i) :
+  a ≤ i ∧ ZSix.Z g (i - a) = 3 ∨ b ≤ i ∧ ZSix.Y g (i - b) = 3
+'ZSix.Plus.xsrc' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.ysrc {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : 4 < ZSix.Y g i) :
+  ZSix.X g i = 4 ∨ a ≤ i ∧ ZSix.W g (i - a) = 4 ∨ b ≤ i ∧ ZSix.Z g (i - b) = 4
+'ZSix.Plus.ysrc' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Plus.zone {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.Fourth S g a r b) (hi : i < a + r)
+  (ph : Seven.phase a i = 4) : ZSix.Z g i = 4
+'ZSix.Plus.zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.anti {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v)
+  (hi : i + a + r < b) : ZSix.X g (i + a + r) + ZSix.X g i = 7 ∧ ZSix.Z g (i + a + r) + ZSix.Z g i = 7
+'ZSix.PlusTwo.anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.back {S : Nat → Prop} {g : Nat → Nat} {a b r i j : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4))
+  (h : i + b = j) : ZSix.Z g i ≠ ZSix.X g j ∧ ZSix.W g i ≠ ZSix.Y g j
+'ZSix.PlusTwo.back' depends on axioms: [propext, Quot.sound]
+ZSix.PlusTwo.baseProfile {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4))
+  (ra : r ≤ a) (hi : i < b) :
+  (ZSix.X g i = 3 ↔ ZSix.Stripe.x a r i) ∧
+    (ZSix.Y g i = 3 ↔ ZSix.Stripe.y a r i) ∧
+      (ZSix.Z g i = 3 ↔ ZSix.Stripe.z a r i) ∧ (ZSix.W g i = 3 ↔ ZSix.Stripe.w a r i)
+'ZSix.PlusTwo.baseProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.baseW {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (i : Nat) :
+  ZSix.W g i = 3 ↔ ¬(ZSix.Z g i = 3 ∨ r ≤ i ∧ ZSix.Z g (i - r) = 3)
+'ZSix.PlusTwo.baseW' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.baseX {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (i : Nat) :
+  ZSix.X g i = 3 ↔ ¬(a ≤ i ∧ ZSix.Z g (i - a) = 3 ∨ b ≤ i ∧ ZSix.Z g (i - b) = 3)
+'ZSix.PlusTwo.baseX' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.baseY {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (i : Nat) :
+  ZSix.Y g i = 3 ↔
+    ¬(ZSix.X g i = 3 ∨ a ≤ i ∧ ZSix.W g (i - a) = 3 ∨ r ≤ i ∧ ZSix.X g (i - r) = 3 ∨ b ≤ i ∧ ZSix.W g (i - b) = 3)
+'ZSix.PlusTwo.baseY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.baseZ {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (i : Nat) :
+  ZSix.Z g i = 3 ↔ ¬(ZSix.Y g i = 3 ∨ r ≤ i ∧ ZSix.Y g (i - r) = 3)
+'ZSix.PlusTwo.baseZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.beforeL {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (ra : r ≤ a)
+  (hi : i < b) (lt : i < a + r) : ZSix.Z g i = 3
+'ZSix.PlusTwo.beforeL' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.block {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < b)
+  (l : i < a + r) : ZSix.X g i = Seven.phase a i ∧ ZSix.Z g i = if i < r then Seven.phase a i else 3
+'ZSix.PlusTwo.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.carry {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (ra : r ≤ a)
+  (i : Nat) :
+  (ZSix.X g (i + (b + a + 2 * r)) = 3 ↔ ZSix.X g i = 3) ∧
+    (ZSix.Y g (i + (b + a + 2 * r)) = 3 ↔ ZSix.Y g i = 3) ∧
+      (ZSix.Z g (i + (b + a + 2 * r)) = 3 ↔ ZSix.Z g i = 3) ∧ (ZSix.W g (i + (b + a + 2 * r)) = 3 ↔ ZSix.W g i = 3)
+'ZSix.PlusTwo.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.earlyWord {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < r) :
+  ZSix.X g i = Seven.phase a i ∧
+    ZSix.Y g i = 7 - Seven.phase a i ∧ ZSix.Z g i = Seven.phase a i ∧ ZSix.W g i = 7 - Seven.phase a i
+'ZSix.PlusTwo.earlyWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.emptyStrip {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v)
+  (tag : v = 13 * b - 4) (ra : r ≤ a) : b ≤ a + r ∨ 3 * a + r ≤ b
+'ZSix.PlusTwo.emptyStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.endX {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v)
+  (tag : v = 13 * b - 2) (hi : i < b) (low : b ≤ i + a) (hx : ZSix.X g i = 3) : ZSix.Z g i = 4
+'ZSix.PlusTwo.endX' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.firstWindow {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v)
+  (tag : v = 13 * b - 4) (hi : i < b) (low : b ≤ i + a) : ZSix.X g i = 3 ∨ ZSix.Z g i = 3
+'ZSix.PlusTwo.firstWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.forced {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < b)
+  (x : ZSix.X g i = 4) : a ≤ i ∧ ZSix.Z g (i - a) = 3
+'ZSix.PlusTwo.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.getW {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v) {i k : Nat}
+  (hk : 3 ≤ k) (h : k < ZSix.W g i) : ZSix.Z g i = k ∨ r ≤ i ∧ ZSix.Z g (i - r) = k
+'ZSix.PlusTwo.getW' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.getX {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v) {i k : Nat}
+  (hk : 3 ≤ k) (h : k < ZSix.X g i) :
+  a ≤ i ∧ ZSix.Z g (i - a) = k ∨
+    v = 13 * b - 4 ∧ b ≤ i ∧ ZSix.Z g (i - b) = k ∨ v = 13 * b - 2 ∧ b ≤ i ∧ ZSix.Y g (i - b) = k
+'ZSix.PlusTwo.getX' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.getY {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v) {i k : Nat}
+  (hk : 3 ≤ k) (h : k < ZSix.Y g i) :
+  ZSix.X g i = k ∨
+    a ≤ i ∧ ZSix.W g (i - a) = k ∨
+      r ≤ i ∧ ZSix.X g (i - r) = k ∨
+        v = 13 * b - 4 ∧ b ≤ i ∧ ZSix.W g (i - b) = k ∨ v = 13 * b - 2 ∧ b ≤ i ∧ ZSix.Z g (i - b) = k
+'ZSix.PlusTwo.getY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.getZ {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v) {i k : Nat}
+  (hk : 3 ≤ k) (h : k < ZSix.Z g i) :
+  ZSix.Y g i = k ∨ r ≤ i ∧ ZSix.Y g (i - r) = k ∨ v = 13 * b - 2 ∧ b ≤ i ∧ ZSix.W g (i - b) = k
+'ZSix.PlusTwo.getZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.guard {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2))
+  (hi : i < b) (low : b ≤ i + a) (on : b ≤ i + r) (z : ZSix.Z g i = 3) : ZSix.W g (i + r - b) = 3
+'ZSix.PlusTwo.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.ha {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.PlusTwo S g a r b v) : Seven.Nine S a
+'ZSix.PlusTwo.ha' does not depend on any axioms
+ZSix.PlusTwo.hb {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.PlusTwo S g a r b v) : a < b
+'ZSix.PlusTwo.hb' does not depend on any axioms
+ZSix.PlusTwo.hit {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v) (d : Nat) (p : 0 < d)
+  (da : d ≤ a) (dr : d ≤ r) (ph : Seven.phase a (r - d) = 3) : ∃ i, 4 < ZSix.Z g i
+'ZSix.PlusTwo.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.hr {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.PlusTwo S g a r b v) : 0 < r
+'ZSix.PlusTwo.hr' does not depend on any axioms
+ZSix.PlusTwo.inert {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v) (l : 2 * (a + r) ≤ b)
+  (fit : v = 13 * b - 2 ∧ b % (2 * (a + r)) = 0 ∨ v = 13 * b - 4 ∧ b % (2 * (a + r)) = a) : False
+'ZSix.PlusTwo.inert' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.initialX {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < b)
+  (l : i < a + r) : ZSix.X g i = Seven.phase a i
+'ZSix.PlusTwo.initialX' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.last {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2))
+  (band : ZSix.Band g a b) (hi : i < b) (low : b ≤ i + a) : ZSix.Z g (i + r) ≠ 3 ∧ ZSix.W g (i + r) ≠ 4
+'ZSix.PlusTwo.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.lead {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.PlusTwo S g a r b v) :
+  Oct.Lead a (13 * r + 2) v
+'ZSix.PlusTwo.lead' does not depend on any axioms
+ZSix.PlusTwo.loopA {S : Nat → Prop} {g : Nat → Nat} {a b r v i j : Nat} (D : ZSix.PlusTwo S g a r b v)
+  (l : 2 * (a + r) ≤ b) (hi : i < 2 * (a + r)) (hj : j < 2 * (a + r)) (e : j + a = i ∨ j + a = i + 2 * (a + r)) :
+  ZSix.Z g j + ZSix.X g i = 7
+'ZSix.PlusTwo.loopA' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.loopR {S : Nat → Prop} {g : Nat → Nat} {a b r v i j : Nat} (D : ZSix.PlusTwo S g a r b v)
+  (l : 2 * (a + r) ≤ b) (hi : i < 2 * (a + r)) (hj : j < 2 * (a + r)) (e : j + r = i ∨ j + r = i + 2 * (a + r)) :
+  ZSix.X g j = ZSix.Z g i
+'ZSix.PlusTwo.loopR' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.lowLow {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (i j : Nat)
+  (e : i + a + r = j ∨ i + b + r = j) (y : ZSix.Y g j = 3) : ZSix.Y g i ≠ 3
+'ZSix.PlusTwo.lowLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.matchLow {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < b)
+  (xx : ZSix.X g i = 3) (zz : ZSix.Z g i = 3) : ZSix.Y g i = 4
+'ZSix.PlusTwo.matchLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.mismatch {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < b)
+  (hx : ZSix.X g i = 3) (hz : ZSix.Z g i = 4) :
+  a + 2 * r ≤ i % (2 * (a + r)) ∧ Seven.phase a (i % (2 * (a + r)) - (a + r)) = 4
+'ZSix.PlusTwo.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.mustBreak {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v) :
+  ∃ i, 4 < ZSix.Z g i
+'ZSix.PlusTwo.mustBreak' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.one {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (ra : r ≤ a) :
+  b = a + r
+'ZSix.PlusTwo.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.parityY {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < b) :
+  ZSix.Y g i = 3 ↔ ZSix.X g i = 4 ∧ ZSix.Z g i = 4
+'ZSix.PlusTwo.parityY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.pinned {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4))
+  (ra : r ≤ a) : b % (2 * (a + r)) = a + r
+'ZSix.PlusTwo.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.place {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4))
+  (ra : r ≤ a) : a ≤ b % (2 * (a + r)) + r ∧ b % (2 * (a + r)) ≤ a + r
+'ZSix.PlusTwo.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.plateau {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (ra : r ≤ a)
+  (hi : i < b) (lo : a ≤ i) (lt : i < 2 * a + r) : ZSix.X g i = 4
+'ZSix.PlusTwo.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.pred {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (i j : Nat)
+  (e : i + a = j ∨ i + b = j) (y : ZSix.Y g j = 3) : ZSix.Z g i = 3 ↔ ZSix.Y g i ≠ 3
+'ZSix.PlusTwo.pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.ps {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.PlusTwo S g a r b v) :
+  Oct.Pieces S Delay.ten a (13 * r + 2) v
+'ZSix.PlusTwo.ps' does not depend on any axioms
+ZSix.PlusTwo.push {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (i j : Nat)
+  (e : i + b = j) (y : ZSix.Y g (j + r) = 4) (z : ZSix.Z g i = 3) : ZSix.Y g (i + r) = 3
+'ZSix.PlusTwo.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.reduceMod {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < b) :
+  ZSix.X g i = ZSix.X g (i % (2 * (a + r))) ∧ ZSix.Z g i = ZSix.Z g (i % (2 * (a + r)))
+'ZSix.PlusTwo.reduceMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.reverseXZ {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (l : a ≤ i)
+  (hi : i < b) : ZSix.X g i + ZSix.Z g (i - a) = 7
+'ZSix.PlusTwo.reverseXZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.ribbon {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4))
+  (ra : r ≤ a) : ∃ n, 2 * b + 2 * r < n ∧ ∀ (d : Nat), 1 ≤ d → d ≤ r → ZSix.Y g (n - d) = 4 ∧ ZSix.Y g (n - d - r) = 3
+'ZSix.PlusTwo.ribbon' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.same3 {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (ra : r ≤ a)
+  (n i : Nat) :
+  (ZSix.Z g (n * (b + a + 2 * r) + i) = 3 ↔ ZSix.Z g i = 3) ∧ (ZSix.Y g (n * (b + a + 2 * r) + i) = 3 ↔ ZSix.Y g i = 3)
+'ZSix.PlusTwo.same3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.seamA {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4))
+  (ra : r ≤ a) (hi : i < a) :
+  (ZSix.X g i = 3 → ZSix.Z g (i + (b + 2 * r)) ≠ 3) ∧ (ZSix.Y g i = 3 → ZSix.W g (i + (b + 2 * r)) ≠ 3)
+'ZSix.PlusTwo.seamA' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.seamB {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4))
+  (ra : r ≤ a) (hi : i < b) :
+  (ZSix.X g i = 3 → ZSix.Z g (i + (a + 2 * r)) ≠ 3) ∧ (ZSix.Y g i = 3 → ZSix.W g (i + (a + 2 * r)) ≠ 3)
+'ZSix.PlusTwo.seamB' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.seamR {S : Nat → Prop} {g : Nat → Nat} {a b r i : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4))
+  (ra : r ≤ a) (hi : i < r) :
+  (ZSix.Y g i = 3 → ZSix.X g (i + (b + a + r)) ≠ 3) ∧
+    (ZSix.Z g i = 3 → ZSix.Y g (i + (b + a + r)) ≠ 3) ∧ (ZSix.W g i = 3 → ZSix.Z g (i + (b + a + r)) ≠ 3)
+'ZSix.PlusTwo.seamR' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.setZ {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (j : Nat)
+  (_lo : b ≤ j) (t : ZSix.Z g (j - a) = 3) (u : ZSix.Z g (j - b) = 3) (v : ZSix.Y g j = 3) : ZSix.Z g (j + r) = 4
+'ZSix.PlusTwo.setZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.shifted {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v)
+  (hi : i + r < b) : ZSix.Z g (i + r) = ZSix.X g i
+'ZSix.PlusTwo.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.stage {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (ra : r ≤ a)
+  (t : Nat) (ht : t < a + 2 * r) :
+  (ZSix.X g (b + t) = 3 ↔ a + r ≤ t) ∧
+    (ZSix.Y g (b + t) = 3 ↔ ZSix.PlusTwo.widthLast a r b ≤ t ∧ t < a + r) ∧
+      (ZSix.Z g (b + t) = 3 ↔ t < ZSix.PlusTwo.widthLast a r b) ∧
+        (ZSix.W g (b + t) = 3 ↔ ZSix.PlusTwo.widthLast a r b + r ≤ t)
+'ZSix.PlusTwo.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.startHigh {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4))
+  (ra : r ≤ a) : ZSix.Y g a = 5
+'ZSix.PlusTwo.startHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.stripe {S : Nat → Prop} {g : Nat → Nat} {a b r c : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2))
+  (ra : r ≤ a) (cr : c < r) (eq : (b + c) % (2 * (a + r)) = 0) (i : Nat) :
+  (ZSix.X g i = 3 ↔ ZSix.Stripe.x a r i) ∧
+    (ZSix.Y g i = 3 ↔ ZSix.Stripe.y a r i) ∧
+      (ZSix.Z g i = 3 ↔ ZSix.Stripe.z a r i) ∧ (ZSix.W g i = 3 ↔ ZSix.Stripe.w a r i)
+'ZSix.PlusTwo.stripe' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.su {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v) : S (13 * r + 2)
+'ZSix.PlusTwo.su' does not depend on any axioms
+ZSix.PlusTwo.sv {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v) : S v
+'ZSix.PlusTwo.sv' does not depend on any axioms
+ZSix.PlusTwo.tag {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.PlusTwo S g a r b v) :
+  v = 13 * b - 4 ∨ v = 13 * b - 2
+'ZSix.PlusTwo.tag' does not depend on any axioms
+ZSix.PlusTwo.tail {S : Nat → Prop} {g : Nat → Nat} {a b r v : Nat} (D : ZSix.PlusTwo S g a r b v) (tag : v = 13 * b - 2)
+  (nb : ¬ZSix.Band g a b) : ∃ c, c < a ∧ c < r ∧ (b + c) % (2 * (a + r)) = 0
+'ZSix.PlusTwo.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.tall {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (i : Nat)
+  (_l : b ≤ i) (y : ZSix.Y g i = 3) (w : ZSix.Y g (i + r) = 4) : ZSix.Z g (i - b) = 3 ↔ ZSix.Z g (i - a) ≠ 3
+'ZSix.PlusTwo.tall' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.toField {S : Nat → Prop} {g : Nat → Nat} {a r b v : Nat} (self : ZSix.PlusTwo S g a r b v) : ZSix.Field S g
+'ZSix.PlusTwo.toField' does not depend on any axioms
+ZSix.PlusTwo.together {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < b)
+  (x : ZSix.X g i = 4) (z : ZSix.Z g i ≠ 3) : ZSix.Y g i = 3
+'ZSix.PlusTwo.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.twice {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v)
+  (hi : i + 2 * (a + r) < b) : ZSix.X g (i + 2 * (a + r)) = ZSix.X g i ∧ ZSix.Z g (i + 2 * (a + r)) = ZSix.Z g i
+'ZSix.PlusTwo.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.wZero {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2)) (i : Nat) :
+  ZSix.W g i = 3 ↔ ¬(ZSix.Z g i = 3 ∨ r ≤ i ∧ ZSix.Z g (i - r) = 3)
+'ZSix.PlusTwo.wZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.width {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (ra : r ≤ a)
+  (le : b - a ≤ r) :
+  ∃ P,
+    (∀ (d : Nat), 1 ≤ d → d + (b - a) ≤ r → (P d ↔ ¬P (d + (b - a)))) ∧
+      (∀ (d : Nat), 1 ≤ d → d ≤ b - a → P d) ∧ ∀ (d : Nat), d ≤ r → r < d + (b - a) → P d
+'ZSix.PlusTwo.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.xZero {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2)) (i : Nat) :
+  ZSix.X g i = 3 ↔ ¬(a ≤ i ∧ ZSix.Z g (i - a) = 3 ∨ b ≤ i ∧ ZSix.Y g (i - b) = 3)
+'ZSix.PlusTwo.xZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.xcap {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < b) :
+  ZSix.X g i = 3 ∨ ZSix.X g i = 4
+'ZSix.PlusTwo.xcap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.yZero {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2)) (i : Nat) :
+  ZSix.Y g i = 3 ↔
+    ¬(ZSix.X g i = 3 ∨ a ≤ i ∧ ZSix.W g (i - a) = 3 ∨ r ≤ i ∧ ZSix.X g (i - r) = 3 ∨ b ≤ i ∧ ZSix.Z g (i - b) = 3)
+'ZSix.PlusTwo.yZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.zZero {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2)) (i : Nat) :
+  ZSix.Z g i = 3 ↔ ¬(ZSix.Y g i = 3 ∨ r ≤ i ∧ ZSix.Y g (i - r) = 3 ∨ b ≤ i ∧ ZSix.W g (i - b) = 3)
+'ZSix.PlusTwo.zZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.PlusTwo.zcap {S : Nat → Prop} {g : Nat → Nat} {a b r v i : Nat} (D : ZSix.PlusTwo S g a r b v) (hi : i < b) :
+  ZSix.Z g i = 3 ∨ ZSix.Z g i = 4
+'ZSix.PlusTwo.zcap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Schedule.align {a r b : Nat} (pa : 0 < a) (pr : 0 < r) (rb : r < b)
+  (nw : ∀ (d : Nat), 2 ≤ d → d ≤ a → d ≤ r ∨ d = 2 → ¬ZSix.Schedule.w a r (b - d)) :
+  ZSix.Schedule.Fit a r b ∨ 2 ≤ r ∧ r < a ∧ b % (a + r + 1) = r - 1
+'ZSix.Schedule.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Schedule.early {L n : Nat} : L ≤ n ∨ n % L = n
+'ZSix.Schedule.early' depends on axioms: [propext, Quot.sound]
+ZSix.Schedule.extra {a r b i : Nat} (pa : 0 < a) (pr : 0 < r) (rb : r < b) (h : ZSix.Schedule.Fit a r b) (le : b ≤ i) :
+  (ZSix.Schedule.z a r i → ¬ZSix.Schedule.x a r (i - b)) ∧ (ZSix.Schedule.w a r i → ¬ZSix.Schedule.y a r (i - b))
+'ZSix.Schedule.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Schedule.move {i d L : Nat} (p : 0 < L) (h : d ≤ i) : (i - d) % L + d % L = i % L ∨ (i - d) % L + d % L = i % L + L
+'ZSix.Schedule.move' depends on axioms: [propext, Quot.sound]
+ZSix.Schedule.nextBlock {L n : Nat} : n < L ∨ L + L ≤ n ∨ n % L = n - L
+'ZSix.Schedule.nextBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Schedule.singleW {a r : Nat} (pa : 0 < a) (pr : 0 < r) (i : Nat) :
+  ZSix.Schedule.w a r i ↔ ¬(ZSix.Schedule.z a r i ∨ r ≤ i ∧ ZSix.Schedule.y a r (i - r))
+'ZSix.Schedule.singleW' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Schedule.singleX {a r : Nat} (pa : 0 < a) (pr : 0 < r) (i : Nat) :
+  ZSix.Schedule.x a r i ↔ ¬(a ≤ i ∧ ZSix.Schedule.z a r (i - a) ∨ 1 ≤ i ∧ ZSix.Schedule.y a r (i - 1))
+'ZSix.Schedule.singleX' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Schedule.singleY {a r : Nat} (pa : 0 < a) (pr : 0 < r) (i : Nat) :
+  ZSix.Schedule.y a r i ↔
+    ¬(ZSix.Schedule.x a r i ∨ a ≤ i ∧ ZSix.Schedule.w a r (i - a) ∨ 1 ≤ i ∧ ZSix.Schedule.z a r (i - 1))
+'ZSix.Schedule.singleY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Schedule.singleZ {a r : Nat} (pa : 0 < a) (pr : 0 < r) (i : Nat) :
+  ZSix.Schedule.z a r i ↔
+    ¬(ZSix.Schedule.y a r i ∨ 1 ≤ i ∧ ZSix.Schedule.w a r (i - 1) ∨ r ≤ i ∧ ZSix.Schedule.x a r (i - r))
+'ZSix.Schedule.singleZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Schedule.step {d L : Nat} (p : d < L) (i : Nat) : i < d ∨ (i - d) % L + d = i % L ∨ (i - d) % L + d = i % L + L
+'ZSix.Schedule.step' depends on axioms: [propext, Quot.sound]
+ZSix.Short.data {a r b : Nat} (pr : 2 ≤ r) (ra : r < a) (rb : r < b) (hr : b % (a + r + 1) = r - 1) (i : Nat) :
+  have c := i % (b + a + 1);
+  have m := ZSix.Short.pos a r b i;
+  have t := ZSix.Short.red a r b i;
+  a + r + 1 ≤ b + 1 - r ∧
+    c < b + a + 1 ∧
+      (c = i ∨ b + a + 1 ≤ i) ∧
+        m ≤ c ∧
+          (c = m ∨ a + r + 1 ≤ c) ∧
+            (c + r ≤ b ∧ t = 0 ∧ m ≤ a + r ∧ (c + a + 2 ≤ b + 1 - r ∨ c + a + r + 1 = b + 1 - r + m) ∨
+              b + 1 ≤ c + r ∧ t = 1 ∧ m < a + r ∧ c = b + 1 - r + m)
+'ZSix.Short.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Short.walk {x y d l : Nat} (e : x + d = y) (h : d < l) : x % l + d = y % l ∨ x % l + d = y % l + l
+'ZSix.Short.walk' depends on axioms: [propext, Quot.sound]
+ZSix.Stripe.model {a b r c : Nat} (pr : 0 < r) (ra : r ≤ a) (cr : c < r) (eq : (b + c) % (2 * (a + r)) = 0) (i : Nat) :
+  (ZSix.Stripe.x a r i ↔ ¬(a ≤ i ∧ ZSix.Stripe.z a r (i - a) ∨ b ≤ i ∧ ZSix.Stripe.y a r (i - b))) ∧
+    (ZSix.Stripe.y a r i ↔
+        ¬(ZSix.Stripe.x a r i ∨
+            a ≤ i ∧ ZSix.Stripe.w a r (i - a) ∨
+              r ≤ i ∧ ZSix.Stripe.x a r (i - r) ∨ b ≤ i ∧ ZSix.Stripe.z a r (i - b))) ∧
+      (ZSix.Stripe.z a r i ↔
+          ¬(ZSix.Stripe.y a r i ∨ r ≤ i ∧ ZSix.Stripe.y a r (i - r) ∨ b ≤ i ∧ ZSix.Stripe.w a r (i - b))) ∧
+        (ZSix.Stripe.w a r i ↔ ¬(ZSix.Stripe.z a r i ∨ r ≤ i ∧ ZSix.Stripe.z a r (i - r)))
+'ZSix.Stripe.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.Stripe.move {b c L : Nat} (pl : 0 < L) (cl : c < L) (eq : (b + c) % L = 0) (i : Nat) :
+  i < b ∨ (i - b) % L = i % L + c ∨ (i - b) % L + L = i % L + c
+'ZSix.Stripe.move' depends on axioms: [propext, Quot.sound]
+ZSix.TwoFour.closeChart {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b)
+  (C : ZSix.Chart a r b) (ra : r < a) : False
+'ZSix.TwoFour.closeChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.copy {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) :
+  ∃ n, a + b + 2 < n ∧ n % (a + r + 1) = 0 ∧ ∀ (i c : Nat), g (13 * (n + i) + c) = g (13 * i + c)
+'ZSix.TwoFour.copy' depends on axioms: [propext, Quot.sound]
+ZSix.TwoFour.fit {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) :
+  ZSix.Schedule.Fit a r b ∨ 2 ≤ r ∧ r < a ∧ b % (a + r + 1) = r - 1
+'ZSix.TwoFour.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.fu {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) : S (13 * r + 4)
+'ZSix.TwoFour.fu' does not depend on any axioms
+ZSix.TwoFour.fv {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) : S (13 * b + 4)
+'ZSix.TwoFour.fv' does not depend on any axioms
+ZSix.TwoFour.grid {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (C : ZSix.Chart a r b)
+  (ra : r < a) (i : Nat) :
+  (ZSix.X g i = 3 ↔ C.X3 i) ∧
+    (ZSix.Y g i = 3 ↔ C.Y3 i) ∧
+      (ZSix.Z g i = 3 ↔ C.Z3 i) ∧
+        (ZSix.W g i = 3 ↔ C.W3 i) ∧
+          (ZSix.X g i = 4 ↔ C.X4 i) ∧ (ZSix.Y g i = 4 ↔ C.Y4 i) ∧ (ZSix.Z g i = 4 ↔ C.Z4 i) ∧ (ZSix.W g i = 4 ↔ C.W4 i)
+'ZSix.TwoFour.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.ha {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (self : ZSix.TwoFour S g a r b) : Seven.Nine S a
+'ZSix.TwoFour.ha' does not depend on any axioms
+ZSix.TwoFour.highW {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (i : Nat) :
+  ZSix.W g i = 4 ↔
+    ZSix.W g i ≠ 3 ∧
+      ¬(ZSix.Z g i = 4 ∨ ZSix.seen (fun k => ZSix.Y g k = 4) i r ∨ ZSix.seen (fun k => ZSix.Y g k = 4) i b)
+'ZSix.TwoFour.highW' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.highX {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (i : Nat) :
+  ZSix.X g i = 4 ↔ ZSix.X g i ≠ 3 ∧ ¬(ZSix.seen (fun k => ZSix.Z g k = 4) i a ∨ ZSix.seen (fun k => ZSix.Y g k = 4) i 1)
+'ZSix.TwoFour.highX' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.highY {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (i : Nat) :
+  ZSix.Y g i = 4 ↔
+    ZSix.Y g i ≠ 3 ∧
+      ¬(ZSix.X g i = 4 ∨ ZSix.seen (fun k => ZSix.W g k = 4) i a ∨ ZSix.seen (fun k => ZSix.Z g k = 4) i 1)
+'ZSix.TwoFour.highY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.highZ {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (i : Nat) :
+  ZSix.Z g i = 4 ↔
+    ZSix.Z g i ≠ 3 ∧
+      ¬(ZSix.Y g i = 4 ∨
+          ZSix.seen (fun k => ZSix.W g k = 4) i 1 ∨
+            ZSix.seen (fun k => ZSix.X g k = 4) i r ∨ ZSix.seen (fun k => ZSix.X g k = 4) i b)
+'ZSix.TwoFour.highZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.hr {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (self : ZSix.TwoFour S g a r b) : 0 < r
+'ZSix.TwoFour.hr' does not depend on any axioms
+ZSix.TwoFour.noFit {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b)
+  (ok : ZSix.Schedule.Fit a r b) : r < a
+'ZSix.TwoFour.noFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.origin {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (i : Nat) (lt : i < r) :
+  ZSix.Z g i = 3
+'ZSix.TwoFour.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.ps {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (self : ZSix.TwoFour S g a r b) :
+  Oct.Pieces S Delay.eleven a (13 * r + 4) (13 * b + 4)
+'ZSix.TwoFour.ps' does not depend on any axioms
+ZSix.TwoFour.rb {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (self : ZSix.TwoFour S g a r b) : r < b
+'ZSix.TwoFour.rb' does not depend on any axioms
+ZSix.TwoFour.rowW {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (i : Nat) :
+  ZSix.W g i = 3 ↔ ¬(ZSix.Z g i = 3 ∨ ZSix.seen (fun k => ZSix.Y g k = 3) i r ∨ ZSix.seen (fun k => ZSix.Y g k = 3) i b)
+'ZSix.TwoFour.rowW' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.rowX {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (i : Nat) :
+  ZSix.X g i = 3 ↔ ¬(ZSix.seen (fun k => ZSix.Z g k = 3) i a ∨ ZSix.seen (fun k => ZSix.Y g k = 3) i 1)
+'ZSix.TwoFour.rowX' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.rowY {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (i : Nat) :
+  ZSix.Y g i = 3 ↔ ¬(ZSix.X g i = 3 ∨ ZSix.seen (fun k => ZSix.W g k = 3) i a ∨ ZSix.seen (fun k => ZSix.Z g k = 3) i 1)
+'ZSix.TwoFour.rowY' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.rowZ {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (i : Nat) :
+  ZSix.Z g i = 3 ↔
+    ¬(ZSix.Y g i = 3 ∨
+        ZSix.seen (fun k => ZSix.W g k = 3) i 1 ∨
+          ZSix.seen (fun k => ZSix.X g k = 3) i r ∨ ZSix.seen (fun k => ZSix.X g k = 3) i b)
+'ZSix.TwoFour.rowZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.short {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) : S (13 * 1 - 2)
+'ZSix.TwoFour.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.TwoFour.toField {S : Nat → Prop} {g : Nat → Nat} {a r b : Nat} (self : ZSix.TwoFour S g a r b) : ZSix.Field S g
+'ZSix.TwoFour.toField' does not depend on any axioms
+ZSix.TwoFour.vals {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) (i : Nat)
+  (ok : i < b ∨ ZSix.Schedule.Fit a r b) :
+  (ZSix.X g i = 3 ↔ ZSix.Schedule.x a r i) ∧
+    (ZSix.Y g i = 3 ↔ ZSix.Schedule.y a r i) ∧
+      (ZSix.Z g i = 3 ↔ ZSix.Schedule.z a r i) ∧ (ZSix.W g i = 3 ↔ ZSix.Schedule.w a r i)
+'ZSix.TwoFour.vals' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.beforeR {i r T : Nat} (pt : 0 < T) (rt : r < T) (u : r ≤ i % T) (lr : r ≤ i) : (i - r) % T = i % T - r
+'ZSix.beforeR' depends on axioms: [propext, Quot.sound]
+ZSix.betweenBits {a : Nat} (pa : 0 < a) {x y z : Nat} (xy : x ≤ y) (yz : y ≤ z) (le : z ≤ x + a)
+  (diff : Seven.phase a y ≠ Seven.phase a z) : Seven.phase a x = Seven.phase a y
+'ZSix.betweenBits' depends on axioms: [propext, Quot.sound]
+ZSix.contrast {a i j : Nat} (pa : 0 < a) (le : j ≤ i) (ne : Seven.phase a j ≠ Seven.phase a i) :
+  ∃ k, k < i - j ∧ i - j ≤ k + a ∧ Seven.phase a k = 3
+'ZSix.contrast' depends on axioms: [propext, Quot.sound]
+ZSix.cutFive {S : Nat → Prop} {g : Nat → Nat} {a b r p M : Nat} (D : ZSix.Mixed11 S g a r b)
+  (least : PureGame.Least g p) (ub : ∀ (s : Nat), S s → s ≤ M) (big : 3 * M < p) : ZSix.FiveLeft S g
+'ZSix.cutFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.cutOne {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4))
+  (no : ∀ (i j : Nat), ¬Aligned8.rule S i j) : ZSix.OneLeft S g
+'ZSix.cutOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.cutTwo {S : Nat → Prop} {g : Nat → Nat} {a b r p M : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2))
+  (least : PureGame.Least g p) (ub : ∀ (s : Nat), S s → s ≤ M) (big : 3 * M < p) : ZSix.TwoLeft S g
+'ZSix.cutTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.fieldOf {S : Nat → Prop} {g : Nat → Nat} {A : List Nat} {p : Nat} (hs : PureGame.Positive S)
+  (sg : PureGame.IsSG S g) (ch : A ∈ PureGame.Rigidity.choices7) (pr : PureGame.Rigidity.Prefix S A)
+  (sf : PureGame.Rigidity.Avoids S [0, 1, 6, 7, 12]) (pu : PureGame.Pure g p) : ZSix.Field S g
+'ZSix.fieldOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.firstCut {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 4)) (ra : r ≤ a) :
+  (∃ k, r = (b - a) * (2 * k + 1)) ∨ 3 * a + r ≤ b
+'ZSix.firstCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.fork {W : Nat → Prop} {c : Nat} {A B : ZSix.Kind} (h : ZSix.Trials W c fun S g => A S g ∨ B S g) :
+  ZSix.Trials W c A ∨ ZSix.Trials W c B
+'ZSix.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.fourOut {S : Nat → Prop} {g : Nat → Nat} {a b r v p M : Nat} (D : ZSix.Plus S g a r b v)
+  (least : PureGame.Least g p) (ub : ∀ (s : Nat), S s → s ≤ M) : p ≤ 3 * M
+'ZSix.fourOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.fourth {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Fourth S g a r b) :
+  PureGame.Pure g (13 * (a + r + b))
+'ZSix.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.gapEx {b : Nat} (hb : 0 < b) (e : 13 * b - 2 = 13 * b - 4) : False
+'ZSix.gapEx' depends on axioms: [propext, Quot.sound]
+ZSix.lowEq {x y u : Nat} (x0 : 3 ≤ x) (y0 : y = 3 ∨ y = 4) (op : u + y = 7) (ne : u ≠ x) (le : ¬y < x) : x = y
+'ZSix.lowEq' depends on axioms: [propext, Quot.sound]
+ZSix.main (W : Nat → Prop) (c : Nat) :
+  Delay.Hides W 8 c ↔
+    W = PureExp.profile ∧
+      0 < c ∧
+        PureGame.Pure W 13 ∧
+          PureGame.Least W 13 ∧
+            (ZSix.Trials W c ZSix.OneLeft ∨ ZSix.Trials W c ZSix.TwoLeft ∨ ZSix.Trials W c ZSix.FiveLeft)
+'ZSix.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.narrow {S : Nat → Prop} {g : Nat → Nat} {M p : Nat} (hs : PureGame.Positive S) (sg : PureGame.IsSG S g)
+  (win : PureGame.Pure (fun n => g n = 0) 13) (pu : PureGame.Pure g p) (least : PureGame.Least g p)
+  (ub : ∀ (s : Nat), S s → s ≤ M) (big : max 13 (3 * M) < p) (rem : Oct.Remains S)
+  (no : ∀ (i j : Nat), ¬Aligned8.rule S i j) : ZSix.OneLeft S g ∨ ZSix.TwoLeft S g ∨ ZSix.FiveLeft S g
+'ZSix.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.neAdd {x y : Nat} (op : x + y = 7) : x ≠ y
+'ZSix.neAdd' depends on axioms: [propext, Quot.sound]
+ZSix.oddWidth {d t : Nat} (hd : 0 < d) (dt : d ≤ t) (P : Nat → Prop)
+  (flip : ∀ (i : Nat), 1 ≤ i → i + d ≤ t → (P i ↔ ¬P (i + d))) (front : ∀ (i : Nat), 1 ≤ i → i ≤ d → P i)
+  (last : ∀ (i : Nat), i ≤ t → t < i + d → P i) : ∃ k, t = d * (2 * k + 1)
+'ZSix.oddWidth' depends on axioms: [propext, Quot.sound]
+ZSix.ordLeft {S : Nat → Prop} {g : Nat → Nat} {a u v p M : Nat} (F : ZSix.Field S g) (ha : Seven.Nine S a) (no4 : ¬S 4)
+  (wu : Oct.Wing u) (ps : Oct.Pieces S Delay.ten a u v) (bv : Oct.Back a v) (nv : ¬S 11)
+  (late : v % 13 = 11 → 13 * a - 2 < v) (lead : Oct.Lead a u v) (least : PureGame.Least g p)
+  (ub : ∀ (s : Nat), S s → s ≤ M) (big : 3 * M < p) (no : ∀ (i j : Nat), ¬Aligned8.rule S i j) :
+  ZSix.OneLeft S g ∨ ZSix.TwoLeft S g
+'ZSix.ordLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.residual {W : Nat → Prop} {c : Nat} (h : Delay.Hides W 8 c) :
+  W = PureExp.profile ∧ ZSix.Trials W c fun S g => ZSix.OneLeft S g ∨ ZSix.TwoLeft S g ∨ ZSix.FiveLeft S g
+'ZSix.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.second {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2))
+  (band : ZSix.Band g a b) : PureGame.Pure g (13 * (b + r))
+'ZSix.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.secondAll {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2)) (ra : r ≤ a) :
+  PureGame.Pure g (13 * (b + r))
+'ZSix.secondAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.secondCut {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.PlusTwo S g a r b (13 * b - 2)) (ra : r ≤ a)
+  (short : b ≤ 2 * a + r) : PureGame.Pure g (13 * (b + r))
+'ZSix.secondCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.sixth {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.TwoFour S g a r b) : False
+'ZSix.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.sumClose {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (F : ZSix.Field S g) {u v : Nat} (ha : Seven.Nine S a)
+  (ps : Oct.Pieces S Delay.ten a u v) (hu : 0 < u) (hv : 0 < v) (e : u + v = 13 * (b + r)) (hb : a < b)
+  (last : ∀ (i : Nat), b + r ≤ i + a → i < b + r → ZSix.Z g i ≠ 3 ∧ ZSix.W g i ≠ 4) : PureGame.Pure g (13 * (b + r))
+'ZSix.sumClose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.thin {S : Nat → Prop} {a u v : Nat} (ps : Oct.Pieces S Delay.ten a u v) (ha : 0 < a)
+  (bak : v % 13 = 9 ∨ v % 13 = 11) : Seven.Thin S
+'ZSix.thin' depends on axioms: [propext, Quot.sound]
+ZSix.third {S : Nat → Prop} {g : Nat → Nat} {a b r : Nat} (D : ZSix.Plus S g a r b (13 * b - 4)) :
+  PureGame.Pure g (13 * (b + r))
+'ZSix.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZSix.twoLow {x y : Nat} (h : x = 3 ∨ x = 4) (l : 3 ≤ y) (lt : y < x) : y = 3
+'ZSix.twoLow' depends on axioms: [propext, Quot.sound]

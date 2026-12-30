@@ -1,0 +1,33 @@
+{
+  "doi": "10.5281/zenodo.25748777",
+  "commit": "1b7e1bf17376248801230e0e3ff9d5749e647213",
+  "archive": "hidden-grundy-periods-20261229.zip",
+  "sha256": "60e6c966167d01b90426651da54c1c1a4ae5d07cf1e9a249cb2f3cb6e780a59b",
+  "md5": "313e62279042bf769eb63724a198ed78",
+  "matches": {
+    "PureGame/Basic.lean": "6066971c6bf95cd8dc249ab89a346611f382d0624ee2e77e6c28fd0dd7d7e5ca",
+    "PureGame/RigidityTree.lean": "6662761f3aec36a05f7b6c80e62449b7900a163062c16b286955f302694fc936",
+    "PureGame/Rigidity.lean": "81a9eb440dfee35294042924d34e80cea4f460c678b4f10cc1be0a17e8e61bf3",
+    "PureGame/Other.lean": "5c5b1a8ad3b018ab9291418cc79fb0e40c23afee2c89dcd892a7a5e793400e05",
+    "PureGame/Five.lean": "9fab44a54ccf7a1b8a8f4fc4b0dcf739cd06fe4694da85fea2107de8b038ef9e",
+    "Palette.lean": "c48d3c3809fffa72994f364df83870ab5b11beefb76677c4983f626916a570b2",
+    "Profiles.lean": "381986ccbd9d93e2c1d579a2525216ee1ae74adf78a8c26c9d3870d6dab79bd3",
+    "Height.lean": "7f5ab35ca7e9f39d25729ac8850c2a04199a884d1f7cb5e6d168e1f3b64f1e3b",
+    "Stretch.lean": "973545ab6fa90744533dcea75effbbc03c62af886446cb6fb619c3612d4cae9d",
+    "Local.lean": "b74c60323aeedbcdd38a473cdf51fbb1cfc9401eb03d0ce915c8344675a1aacb",
+    "Thirteen.lean": "14dcc4c13456065eaf22a56f89fbcadd1b9e66ca2dcacd7a2836ebe58815dde0",
+    "Spectrum.lean": "bb1e801485bca3ed03e8d9f60a84891275c8e0a6fbfcb4be73b30f600dfdce38",
+    "Six.lean": "c1533221100fe82ed273ae91dfdd964f0fe530f75f9b9cc0594f9c31c3792b4a",
+    "Growth.lean": "3e2489798e50e2f0566024f5b7eab5c81545b7443c52663147b7e87c904bf9f3",
+    "Reflect.lean": "a52d814f912ca48fb7f30298bd66e6d3ff0c1d3ce58b5a6447336b0bd5a41204",
+    "Exclusions.lean": "b076ebfebb36adef644a0cdca1ec580628a220ba46a9e02e80a65295c47b2613"
+  },
+  "adapted": {
+    "SevenFour.lean": "db501ed18429f58ac0cafb45574d536d19914778c9cb755fc693d35f3d01a6d7",
+    "Replay.lean": "3d3fcb1263c3e2daf4c25bf2bc8d765ee5b53d06251266f5fd1b8f96969714c0",
+    "verify.py": "3de0706abd308724b68e439acc02a435ff9058dbcdf3d0733be783b13fed427a",
+    "check_replay.py": "6a852f55b2add853003b7e5a5676fe450c307092bbe98506c322b5873173949a",
+    "Main.lean": "2e585f2c34a1fee110bc5b0aec0b6e8946dc5d285335f2df950a84abf69b269d"
+  },
+  "adapted_note": "Parent hashes only. Extracted the two Z4 proofs into CaseFour. Adapted the three audit programs. The archived Main.lean supplies count_upper as a cited prior result only."
+}

@@ -1,0 +1,322 @@
+{
+  "base": "CutTwo",
+  "base_objects": {
+    "PureGame.Basic": "36a8951ce1514faa995821b53553f129a48d84e5136918506ba04d050080459a",
+    "Stretch": "3fdd7bb26b86907df189ca57f195bfbc79d8b35434f5ac8dda0d785ebc698bb3",
+    "Local": "160e7df54fd166597c3f7e2e3e2a66cfbf263db15eff0e5f7cd430042b381468",
+    "PureGame.RigidityTree": "ed723e05177e3f366782152c0f8ed03769c2903684ea776bdd3366259a774509",
+    "PureGame.Rigidity": "5f8938086b89a73f93aa87d1603be702c845c1a80445a36e3cc1855f46a4fa26",
+    "Thirteen": "4e3be9f39d2ce115185c72da1e8af5ae1f9946dfe56ace0a24cf590addf1b924",
+    "Palette": "876feaf2d2960fe0c3ab2eecba67fc75682263cd08c036867e4ae9a79976f03a",
+    "PureGame.Five": "929c6c63c4552acce4afd18263b66f7c7947f600a1d480077bb413ab258e69eb",
+    "Profiles": "c8ac84b8bc6bee43a99b41045a67a972785826cb6b02554ca698ec3f1a1eee17",
+    "Height": "ee5ad192ae3af6c77294f5e5a1af871c89f6c1945bd464af3294e70246feb0e9",
+    "PureGame.Other": "a66a27e95a75f2e051fa861298a30c4f016cff6268b0cd832c61926c5323162d",
+    "Spectrum": "4b08bdc61912d782472b162d81343193731673df22ba457a38f6884d48c5ed83",
+    "Reflect": "f02be23c818dfbad6d0ae604d57d8ba367cd79a8f95d1dc917656e567f4323ef",
+    "Exclusions": "777db2d789a3f0c1f067c9eb8300684f5d21c7990b7898c660dbee139137051e",
+    "Six": "430e2b5044732cd2eb350ecb551fecbb4e3f6807b5b082041f0856c3f1cac362",
+    "Growth": "658da928b0566766ed959110f09cd1eb92dfb39d8947798b14aa9e26b3a77e46",
+    "Wall": "7a5ab4f8743eefc913761c0e0d8b221976d4f8ad8d92c3eef998c10e2c5d6e4f",
+    "Budget": "1a833b06f343cfa6de376d73239021af21fea74d37d4edda70c98dc3c0b45b63",
+    "First": "996812176ce8f670e42e543644c1b26895d260d588cb593b85f9551e7faf44db",
+    "Right": "d6af201c791b33fe60660b85c0ef6c8c759d4ed8557e373aad8c1447438d440a",
+    "Pin": "5883a44707d75c54670b9796d373f28b66b5be2b1e2e9eb46ba0acdce3870393",
+    "CaseFour": "f1854839190baf552e30701f2cadb201596d3676ca32ccccbb8310846a6a9067",
+    "Bound": "3ee105370f519519c4f36965b3e4c8ec84b15c725a87bed6d740f95073cc9355",
+    "Expand": "82a4c0be7d3455b75ebf60debfa6a08215a80c0adfb5c112b43a1e7aedde8426",
+    "Mixed": "c58b40802f21f67f94bccb814042a72613feccd5da3135d5ddae0568e71a737e",
+    "Arithmetic": "b180e1c40c97729fbaf24fbeb8980dd3474fbed7fee6548ed36be28600ff474b",
+    "Main": "2f98174dcc84c11b303b7934c9e71018ebe41534fc2ebd9717265192ac02bc51",
+    "TwinWall": "34cd7198c59397e0b980fad7a622992443444d08d82a8f9fb225c756456fb170",
+    "FourGrid": "7704a9e1043272a2738d12764f1bf6758c03920a20a54f5de3bd2685853a3d7e",
+    "Gap": "6a9f034aafb5c954906e537e7370ceec577c5befb63409ac1f71ffa2d455d6e8",
+    "Cross": "b6e6df2245522e26c692a76606c684e5a51cc39c8656afb3b4386c98379c1002",
+    "SeedLift": "ed68b92d6435cffd334aeda84cae6f9ede1bef8d41438138b60d5743c88279ba",
+    "Wings": "01b5afa76a2c1fed54a9621708b1316d4bd1dfc96652bdbe592dd01abe01d5cb",
+    "Priority": "e80c5e1a751237f39d4c64f06542235e3b363cd49c0329c61e04273d95781053",
+    "Multiple": "2c593869e3e3d58d9a3159245abcaf13f2216332f185643754481fdc05bc67ae",
+    "Result": "ada8ba2c8ba0a49ce4bf9baae301500b978a3a2e11ca326f82e9f8af110c04e0",
+    "Rotate": "eeb9f5e85b5c9303ea2c5e32d408cfcda0078326639ad8fa5d88ae38ebf987c9",
+    "AlignedExact": "46632bc62378f0f1204eaa8471fbb0fdf6581ef2c6ba061d11e596244cd31bb5",
+    "AlignedFamily": "b6adbfbf16a45dd87d85b9559671f2ec920c37de744d375f73b7343ebc6b582e",
+    "Rules": "9497d21dad425f18f10c34a480e323ccb9ed5114fcf659daf5a758961eb120ed",
+    "Template": "924d01702ae7c9f69dac58c1f6ef924dbd2b71a4053c460291f15ce0f19317a5",
+    "Ports": "bd3be604b12b6973413a14d1bc3c574992134bde402347209e6646527d1a60c2",
+    "BinaryCut": "3108ac2f71c3ab0d1e07f9fe27b7bb31b486af83f3b8351ef827e473a493b539",
+    "Counter.Digits": "fdf9ff192587143ed48aa2c4a0f60572bde7532fc90fdeb8874442ad18a717bc",
+    "Counter.Game": "2d2ed023107bfefea4b5f4119b148f4d97150a8217eb758f8a464828952ad82f",
+    "TwinLayout": "a436e647eb52e406c583b1c19e12f6bf1eb51717f4beaa5e7760d3f517847751",
+    "TwinRules": "9776cfdff75e210c5e9aeb392c5853efc452c30702419b1b050014c9f21c1dd6",
+    "Counter.Layout": "5a37fa3fc4f28cba8108c52baf71ea11f0b23eebaa30d666161a5a97a92dc216",
+    "Counter.Rules": "d50bac00969a54deea85db90d800eddf47c44ec2a4e65cc818b7ed4b8b79c9b8",
+    "Counter.Period": "dfac8d3dc323109bdc15642f418d31fe916e13a61da2e04dce9e64d43ab6265f",
+    "TwinPeriod": "fe6e65f536c7d8763ac2f90eb4da19e813eaa230ee48f819238b71de090859c7",
+    "Block": "6fd3de2c50447d45dcdaf1501431bc78fac6b66f5b0c9c63177934e9cc8c9d6d",
+    "Few": "f623dcc8cc3ff1d57542d645f8848bea2e5f1a5fee91e37e4ac70f7a880bc3ac",
+    "Solo": "27dbb95f37c9b422c6033822b73e23c39ff9281fb2763c6e71eba4aa56b281c5",
+    "Four": "43949f8924449e2719213a18aa075c9764106ae6e143a760297b296246a2e858",
+    "Sharp": "ee0f9ad41f60cb1c962352bea91c7f6730ea6904834c9fc150014ab3fbe19922",
+    "Transfer": "01eeceb797276944e43f1b5abb7d58b6b76236ebae4801f87fe60d8b769851a5",
+    "Families": "0bfdfa450b837c97c5f49d0b6ff6a708593658b0af491a1d474633a564564008",
+    "EightCheck": "d1db96fa98ca9945f22dfe0cc96d4229be23dfde3f6bf14a2b5cce1707b3258b",
+    "SixCore": "f03cacd1751ecef4438feacaab5e387c98b2c75807d2a5e3dd521651a77cd4b6",
+    "Rightward": "75b29a61e21ca8ea28c1f624562bd902be4d676ee44ceb881384d9e491878231",
+    "Front": "d2014f26f42e417300cb86e773f9d2c6e9e67f10776c256ad9fabc0d6ebd000b",
+    "Ribbon": "98c8b9f4f07a35dcfc0078b9d5c6cb70b6250e0dee509750478e7e71162f1a3d",
+    "Second": "314f47dc9b4c513f9bd93f695e270cbe76bc796a841897e319a89103c236fbfd",
+    "Windows": "a2e5bdd38e0c2d16de6a581dc39ee2342c689a01211e405b18b06d7ee3152c84",
+    "PlusFour": "9390886e2e705b7f533b352286874543e01141afce705571238307ce7215a7fb",
+    "FourthStart": "f63cb964f3c237df8f741a3423ab1991d250802302678ed9f9a0eab359740f20",
+    "FourthPhase": "26c43f02303073bc658e56941fe768cea83ed456f225ca1481178f4cf5801129",
+    "FourthGap": "12459b8ab96108b486315850704ac3e02644c411fcbadde68ac203aab50d9eec",
+    "FourthEnd": "f158cf163ee95087da6d8579d1ac3e2a5332b00537a43a2a8c38161d23ffacd1",
+    "SmallRows": "61c92e32e9f4233e31feaffc546a6807ca4c749f81e1ac7c8347e5c469e140cc",
+    "Schedule6": "87fef87d2c151c0976c1ad916e2e12741aece96ffdeed0c25f1c2c84dac44b3a",
+    "Sixth": "6f8fa3d3f177de7c614c3e6671828f4e827092a7669221743fc99f7b4393b32d",
+    "HighRows": "66b56d84d1d8b3788119585f2faec804c94447639016762d18ebc17689faf2da",
+    "Charts": "65f4d6e1519fcd1b9e27c69e311d93d1d43922e0e7baa8e4ba3fedaf928f0757",
+    "ChartStep": "9d1ee0905266f3520e877271da15422f458842915f78e039e8fdcb3c3ee82b4b",
+    "SixthEnd": "ce0bf7f5d4d57b6e9796577c83d831dbc35f690cdcd22e5450a413f7e600fae2",
+    "Mixed11": "dcef2dc55e05d16c5948540fed458ef5c0b37ab2844ffe2ca577eacf06375da4",
+    "Fifth": "feb2fee5c615be62c8126ba390c42e0503bf4e434d2a9d2332a28b6b1768aceb",
+    "Branches": "48ef8b53043651efdefb95d4f57da8bdf28d763d1facfc0b7ca422c179f81909",
+    "DelayFront": "df21a0d623b3a629bef8bd6cd5f2dc405ab63cf32dc27ea4787693550cfff390",
+    "PhasePair": "2b0130ecb81d747dab21154d5429fe9024c14a371911f68723049b75556fdc24",
+    "Stripe": "cacdf26d2f4f72b31e6165c11f2ec6d561e1df0afd3ff1280bd569f6f6a18c47",
+    "SecondEnd": "4c18cc08a08afca544276db5b6465af8bad769d79d4c1c7d64e379d543e0bad6",
+    "FirstStripe": "bbeadf9eda3883e2ffe6875bd986d67d46aace7edbc4ff18647bc0e6d4b6829a",
+    "LastStrip": "5c0414ff0e6da4c89183048e473e73112b267e803cc429192b9bfad55449f358",
+    "CarryOne": "1a1fbf8b2784f9e13f72e0bce0820e5523f57ed1caa6c5b92ae26e713b4c3f34",
+    "FirstEnd": "067356e8988756ef43fe1c754494748281eaf3edd5be23f212e2c6eba865b5b1",
+    "FifthFront": "fb9e8348320d774da5a18e2f58b3a433ab2c99b6ee1baea380d997c1c1774530",
+    "FifthEnd": "fe6660fabe347e0994eca9be7d66986d5d261e8c090e0555cd2d3b215dde7aa3",
+    "Coherent": "784e8a0147350737e6be2067991c2629502889b5a8978de1e8440d845beba214",
+    "LockBoth": "f04f1ed9b61d683716eda368b908e18037caf1728f7408970f43eea03c3903f5",
+    "ReduceSix": "1d2a28ccc82e5c33d1437ae9abf2df13dec6659d8f30f6e83cec9857b20dc74c",
+    "Joint": "e66a4d1ab5aea8cc5cdef1e960074a588bee6d315e94dcb6129343ffae3f0f66",
+    "StarPair": "8d7c69af4d68d0a69adb743a3d014b55007121c5fc716ab2617b5839915e5034",
+    "WindowTwo": "4dc587e6c444ba1e292353fc7e4fbbc89311e02a0a27c1c4d18c96fab1e6625d",
+    "StepData": "d9971da613946fdef295abaa0e19cda4265017f80bc74b03810a3e4d20c6dd4f",
+    "StepTwo": "6f1fd9e2640c96467d15004f3a73966ce1a306acd08cd478e52c400f141b058d",
+    "TraceTwo": "c8f7115cf68b12c9b73c3c5933a72693d6e1720b3ab072329acb744787478e0e",
+    "FirstMask": "b10c80fc44a67db94e31e9838a5701bf6041b816a981755da1b18b64d8e6b116",
+    "FirstGap": "4a26346f691d706aade8d45a2c7a0880acde2095d8765e440ae98d036fbf43b4",
+    "FirstTail": "f011f274d6437afc9c08d4b08a2a519f9c084b5767463afad335772214c11399",
+    "FirstRepeat": "8927401ccda5fe5ca91faee3916855d4d9cd1d079456c3937b0974fa59367527",
+    "FirstStop": "708be193e70401263681fc44de923a3daadff4e99749cd83e9e59b1bd46c5fe9",
+    "PeriodCert": "f155f6850190c6147874725e37e812ff2478b286c1af4116a599b35ea7e80968",
+    "CutTwo": "96490aa695539e8c753ebf0b5d1bcfc61afaf7263f971e2d2f7cdc9c80987899"
+  },
+  "extra": {
+    "FiveBounds": {
+      "sha": "b5f3572aeacf789bc65b30ee986db8c1d17e5f73b0e44b3f29ea56c60a7a4f9a",
+      "deps": [
+        "CutTwo"
+      ],
+      "external": []
+    },
+    "FiveLast": {
+      "sha": "ccdd9a9e91c83718641ef4fe955141580fcec4690b43d97c46eec45cfc7321ec",
+      "deps": [
+        "FiveBounds"
+      ],
+      "external": []
+    }
+  },
+  "objects": {
+    "FiveBounds": "273a67399c3ac37e9294165a2e5132f46e88531282b430ffa7b1f188f29c8427",
+    "FiveLast": "d66b9c66b1345c562f8f0b94de0487975d5a10428e921ad5e2e9c3be736acb3c"
+  },
+  "runs": [
+    {
+      "label": "FiveBounds",
+      "cmd": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FiveBounds.olean",
+        "FiveBounds.lean"
+      ],
+      "code": 0,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "FiveLast",
+      "cmd": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FiveLast.olean",
+        "FiveLast.lean"
+      ],
+      "code": 0,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "entries",
+      "cmd": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "EndCheck.lean"
+      ],
+      "code": 0,
+      "stdout": "f7f694aa271044a792b5f1a84bcaa61bdd2ab16bc7cbc88f6eb78317c95f50b5"
+    },
+    {
+      "label": "replay",
+      "cmd": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "--run",
+        "ExtraReplay.lean",
+        "FiveLast",
+        "FiveBounds",
+        "FiveLast"
+      ],
+      "code": 0,
+      "stdout": "be6aa897bd633f655ca1c780ad5d534767d33fd99e65363e1cc93123004eecd2"
+    }
+  ],
+  "driver": "d4b9511ed25518701de1faf7e6600864422028e51948506c93b7a9bf99cfabb6",
+  "axioms": {
+    "Residual.onlyFive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Residual.secondExact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Residual.test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Residual.lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Residual.Narrow.impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FirstMask.prior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FirstMask.locate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FirstMask.Long.repeatYZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FirstMask.Long.impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FirstMask.exactOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FirstMask.noOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1Cert.window": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1Cert.origin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1Cert.certify": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FifthMask.mark": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FifthMask.bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FifthMask.exactOf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FifthMask.shortSpec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FifthMask.longSpec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FifthMask.shortIff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FifthMask.block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FifthMask.gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FifthMask.cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FifthMask.main": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modified_replay": "a9bab32327a449ad59a852638be14729abbb2b52fb200823d6f397227b927f25",
+  "coverage": {
+    "modules": 2,
+    "physical": 70,
+    "unique": 70,
+    "theorems": 69,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "copies": 0,
+    "rechecked": 0,
+    "companions": 0
+  },
+  "status": "PASS"
+}

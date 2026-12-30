@@ -1,0 +1,770 @@
+{
+  "external": {
+    "Init.olean": "e619b6b24a1bf6a1b961271e047545ebe2c15a5e642f3c08033cb2f9a7accafd",
+    "Std.olean": "01fc63642199164e1130e6867823dffe0615999951681094917158c263a42c1e",
+    "Lean.olean": "43a7f55f4bec7d36995b192458dcec538d6cdb76dd915b3c39ebce74219dacf2",
+    "Lean/Replay.olean": "6684ade78c4b3446374ba853d754893e3097c6c3b1e66645ee81ee35b93b1761"
+  },
+  "start": "2026-12-29T15:02:26.027426+00:00",
+  "status": "PASS",
+  "commands": [
+    {
+      "name": "version",
+      "cmd": [
+        "lean.exe",
+        "--version"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 104,
+      "seconds": 0.109
+    },
+    {
+      "name": "PureGame.Basic",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Basic.olean",
+        "PureGame/Basic.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.422
+    },
+    {
+      "name": "PureGame.RigidityTree",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/RigidityTree.olean",
+        "PureGame/RigidityTree.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 33.625
+    },
+    {
+      "name": "PureGame.Rigidity",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Rigidity.olean",
+        "PureGame/Rigidity.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.969
+    },
+    {
+      "name": "PureGame.Other",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Other.olean",
+        "PureGame/Other.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.906
+    },
+    {
+      "name": "PureGame.Five",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "PureGame/Five.olean",
+        "PureGame/Five.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.656
+    },
+    {
+      "name": "Palette",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Palette.olean",
+        "Palette.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.719
+    },
+    {
+      "name": "Profiles",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Profiles.olean",
+        "Profiles.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.25
+    },
+    {
+      "name": "Height",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Height.olean",
+        "Height.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.156
+    },
+    {
+      "name": "Stretch",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Stretch.olean",
+        "Stretch.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.64
+    },
+    {
+      "name": "Local",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Local.olean",
+        "Local.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.797
+    },
+    {
+      "name": "Thirteen",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Thirteen.olean",
+        "Thirteen.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.422
+    },
+    {
+      "name": "Spectrum",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Spectrum.olean",
+        "Spectrum.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.89
+    },
+    {
+      "name": "Six",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Six.olean",
+        "Six.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.704
+    },
+    {
+      "name": "Growth",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Growth.olean",
+        "Growth.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.438
+    },
+    {
+      "name": "Reflect",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Reflect.olean",
+        "Reflect.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.328
+    },
+    {
+      "name": "Exclusions",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Exclusions.olean",
+        "Exclusions.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.906
+    },
+    {
+      "name": "Wall",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Wall.olean",
+        "Wall.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.156
+    },
+    {
+      "name": "Budget",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Budget.olean",
+        "Budget.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.797
+    },
+    {
+      "name": "First",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "First.olean",
+        "First.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.781
+    },
+    {
+      "name": "Right",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Right.olean",
+        "Right.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.125
+    },
+    {
+      "name": "Pin",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Pin.olean",
+        "Pin.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 36.125
+    },
+    {
+      "name": "CaseFour",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CaseFour.olean",
+        "CaseFour.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.938
+    },
+    {
+      "name": "Bound",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Bound.olean",
+        "Bound.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.89
+    },
+    {
+      "name": "Expand",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Expand.olean",
+        "Expand.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.735
+    },
+    {
+      "name": "Mixed",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Mixed.olean",
+        "Mixed.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.5
+    },
+    {
+      "name": "Arithmetic",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Arithmetic.olean",
+        "Arithmetic.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.125
+    },
+    {
+      "name": "Main",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Main.olean",
+        "Main.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.531
+    },
+    {
+      "name": "TwinWall",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "TwinWall.olean",
+        "TwinWall.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.812
+    },
+    {
+      "name": "FourGrid",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "FourGrid.olean",
+        "FourGrid.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 6.375
+    },
+    {
+      "name": "Gap",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Gap.olean",
+        "Gap.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.078
+    },
+    {
+      "name": "Cross",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Cross.olean",
+        "Cross.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 4.329
+    },
+    {
+      "name": "SeedLift",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "SeedLift.olean",
+        "SeedLift.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.906
+    },
+    {
+      "name": "Wings",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Wings.olean",
+        "Wings.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.969
+    },
+    {
+      "name": "Priority",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Priority.olean",
+        "Priority.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.406
+    },
+    {
+      "name": "Multiple",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Multiple.olean",
+        "Multiple.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.062
+    },
+    {
+      "name": "Result",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Result.olean",
+        "Result.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.328
+    },
+    {
+      "name": "audit",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "Audit.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 70327,
+      "seconds": 1.594
+    },
+    {
+      "name": "replay",
+      "cmd": [
+        "python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "check_replay.py",
+        "Result",
+        "PureGame.Basic",
+        "PureGame.RigidityTree",
+        "PureGame.Rigidity",
+        "PureGame.Other",
+        "PureGame.Five",
+        "Palette",
+        "Profiles",
+        "Height",
+        "Stretch",
+        "Local",
+        "Thirteen",
+        "Spectrum",
+        "Six",
+        "Growth",
+        "Reflect",
+        "Exclusions",
+        "Wall",
+        "Budget",
+        "First",
+        "Right",
+        "Pin",
+        "CaseFour",
+        "Bound",
+        "Expand",
+        "Mixed",
+        "Arithmetic",
+        "Main",
+        "TwinWall",
+        "FourGrid",
+        "Gap",
+        "Cross",
+        "SeedLift",
+        "Wings",
+        "Priority",
+        "Multiple",
+        "Result"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 325150,
+      "seconds": 74.203
+    },
+    {
+      "name": "fresh",
+      "cmd": [
+        "leanchecker.exe",
+        "--fresh",
+        "--verbose",
+        "Result"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 30,
+      "seconds": 132.625
+    }
+  ],
+  "inputs": {
+    "PureGame/Basic.lean": "6066971c6bf95cd8dc249ab89a346611f382d0624ee2e77e6c28fd0dd7d7e5ca",
+    "PureGame/RigidityTree.lean": "6662761f3aec36a05f7b6c80e62449b7900a163062c16b286955f302694fc936",
+    "PureGame/Rigidity.lean": "81a9eb440dfee35294042924d34e80cea4f460c678b4f10cc1be0a17e8e61bf3",
+    "PureGame/Other.lean": "5c5b1a8ad3b018ab9291418cc79fb0e40c23afee2c89dcd892a7a5e793400e05",
+    "PureGame/Five.lean": "9fab44a54ccf7a1b8a8f4fc4b0dcf739cd06fe4694da85fea2107de8b038ef9e",
+    "Palette.lean": "c48d3c3809fffa72994f364df83870ab5b11beefb76677c4983f626916a570b2",
+    "Profiles.lean": "381986ccbd9d93e2c1d579a2525216ee1ae74adf78a8c26c9d3870d6dab79bd3",
+    "Height.lean": "7f5ab35ca7e9f39d25729ac8850c2a04199a884d1f7cb5e6d168e1f3b64f1e3b",
+    "Stretch.lean": "973545ab6fa90744533dcea75effbbc03c62af886446cb6fb619c3612d4cae9d",
+    "Local.lean": "b74c60323aeedbcdd38a473cdf51fbb1cfc9401eb03d0ce915c8344675a1aacb",
+    "Thirteen.lean": "14dcc4c13456065eaf22a56f89fbcadd1b9e66ca2dcacd7a2836ebe58815dde0",
+    "Spectrum.lean": "bb1e801485bca3ed03e8d9f60a84891275c8e0a6fbfcb4be73b30f600dfdce38",
+    "Six.lean": "c1533221100fe82ed273ae91dfdd964f0fe530f75f9b9cc0594f9c31c3792b4a",
+    "Growth.lean": "3e2489798e50e2f0566024f5b7eab5c81545b7443c52663147b7e87c904bf9f3",
+    "Reflect.lean": "a52d814f912ca48fb7f30298bd66e6d3ff0c1d3ce58b5a6447336b0bd5a41204",
+    "Exclusions.lean": "b076ebfebb36adef644a0cdca1ec580628a220ba46a9e02e80a65295c47b2613",
+    "Wall.lean": "33091cec68a9159c3c35e0c16ee8e510390186fe91a3a719ab1532cb4a4bf783",
+    "Budget.lean": "63072598fcbb88208442e2a2f0aaa0181289381b4ed317702fb1969955684c6f",
+    "First.lean": "6b082aca9f98eebbdc1a0c9b4c7465871df144c6b365dcb019256f1f9dce67d9",
+    "Right.lean": "cd6029a1422acf626e0cf55d3a04de31f645c5a954f74688b4395c6fd412b51c",
+    "Pin.lean": "dd9657c2c32b85875697f9b4db830579b7f4c3485e9e2eaef2bc276ea87a37e0",
+    "CaseFour.lean": "5f79a81787511a53d973b8bef8fcd00c48236f3acdde73e3fa344d795292664b",
+    "Bound.lean": "c6e59f563beef2922cab671cf099251b28cd76d97662e2ce3f0c18f7534e9ee0",
+    "Expand.lean": "6d067f57229c24a3b85011914eb41a8c2ce88c14636d4a30cd89e6b036832e04",
+    "Mixed.lean": "d56785e427f98a5fb9801f25bf35cd4c61e6c3cfbe9351f3ad354aff0ebefa35",
+    "Arithmetic.lean": "b70a9b6b37d1c23edb7a5a005a35c8686eafbca18041f104f2562d999e0537ba",
+    "Main.lean": "46210f5f7bb623cb5d6bd2d288c6b04884e0600513a9c0421a0fd58d8b472c44",
+    "TwinWall.lean": "8b28c89993ca9b18ae0e080cffa1c4e5557b27c685837edb1aca13b6ee469820",
+    "FourGrid.lean": "2fb04ab7ab5c8983ff76d5227666d2531adb8cee393d8ce349f0818f8de20697",
+    "Gap.lean": "93e863f1d2394384d505074bb914fba44c474c043f01e350ddd69d3d20932f8e",
+    "Cross.lean": "aa354e07fc80d5204a800107395f59dc0f8fd76dc491486bfa096d828d8327f8",
+    "SeedLift.lean": "db5ea99a8cc02a8c6db55a6381bd03cbaa8c7f53bb99e5a7d4f2796bbae97507",
+    "Wings.lean": "d75bfd0975f4b90798e5f990c7a8cf1e09081a6c4fba9e5b10af70ecc100c9da",
+    "Priority.lean": "8f859e59270cd6ed02332753034d1a70e043b8227b8e0c26f786109333d27402",
+    "Multiple.lean": "f18bdc1c3bdf0142a3c22d3eff0e5c1403fc9aeb388c56902cbf1124250a6884",
+    "Result.lean": "325674a5e273c65e0733f35123cfcb2a8192241ae09c30cf3da3a25874cef150",
+    "Replay.lean": "07d0a4622afae2f1c5167c89739bf23a8c9c6bc219ed1827f57aa4f9e65f36cf",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "check_replay.py": "9156e94d75d3eaf595c5c374becfd0e13ee24d65398a479148de6730fe1c70f4",
+    "verify.py": "1c11034ddbfeb4be628eeaa05f586edd5ce15af96869742c516c108c1fd0d46c"
+  },
+  "order": [
+    "PureGame.Basic",
+    "PureGame.RigidityTree",
+    "PureGame.Rigidity",
+    "PureGame.Other",
+    "PureGame.Five",
+    "Palette",
+    "Profiles",
+    "Height",
+    "Stretch",
+    "Local",
+    "Thirteen",
+    "Spectrum",
+    "Six",
+    "Growth",
+    "Reflect",
+    "Exclusions",
+    "Wall",
+    "Budget",
+    "First",
+    "Right",
+    "Pin",
+    "CaseFour",
+    "Bound",
+    "Expand",
+    "Mixed",
+    "Arithmetic",
+    "Main",
+    "TwinWall",
+    "FourGrid",
+    "Gap",
+    "Cross",
+    "SeedLift",
+    "Wings",
+    "Priority",
+    "Multiple",
+    "Result"
+  ],
+  "python": "3.11.9",
+  "lean_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "checker_sha256": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853",
+  "objects": {
+    "PureGame.Basic": "36a8951ce1514faa995821b53553f129a48d84e5136918506ba04d050080459a",
+    "PureGame.RigidityTree": "ed723e05177e3f366782152c0f8ed03769c2903684ea776bdd3366259a774509",
+    "PureGame.Rigidity": "5f8938086b89a73f93aa87d1603be702c845c1a80445a36e3cc1855f46a4fa26",
+    "PureGame.Other": "a66a27e95a75f2e051fa861298a30c4f016cff6268b0cd832c61926c5323162d",
+    "PureGame.Five": "929c6c63c4552acce4afd18263b66f7c7947f600a1d480077bb413ab258e69eb",
+    "Palette": "876feaf2d2960fe0c3ab2eecba67fc75682263cd08c036867e4ae9a79976f03a",
+    "Profiles": "c8ac84b8bc6bee43a99b41045a67a972785826cb6b02554ca698ec3f1a1eee17",
+    "Height": "ee5ad192ae3af6c77294f5e5a1af871c89f6c1945bd464af3294e70246feb0e9",
+    "Stretch": "3fdd7bb26b86907df189ca57f195bfbc79d8b35434f5ac8dda0d785ebc698bb3",
+    "Local": "160e7df54fd166597c3f7e2e3e2a66cfbf263db15eff0e5f7cd430042b381468",
+    "Thirteen": "4e3be9f39d2ce115185c72da1e8af5ae1f9946dfe56ace0a24cf590addf1b924",
+    "Spectrum": "4b08bdc61912d782472b162d81343193731673df22ba457a38f6884d48c5ed83",
+    "Six": "430e2b5044732cd2eb350ecb551fecbb4e3f6807b5b082041f0856c3f1cac362",
+    "Growth": "658da928b0566766ed959110f09cd1eb92dfb39d8947798b14aa9e26b3a77e46",
+    "Reflect": "f02be23c818dfbad6d0ae604d57d8ba367cd79a8f95d1dc917656e567f4323ef",
+    "Exclusions": "777db2d789a3f0c1f067c9eb8300684f5d21c7990b7898c660dbee139137051e",
+    "Wall": "7a5ab4f8743eefc913761c0e0d8b221976d4f8ad8d92c3eef998c10e2c5d6e4f",
+    "Budget": "1a833b06f343cfa6de376d73239021af21fea74d37d4edda70c98dc3c0b45b63",
+    "First": "996812176ce8f670e42e543644c1b26895d260d588cb593b85f9551e7faf44db",
+    "Right": "d6af201c791b33fe60660b85c0ef6c8c759d4ed8557e373aad8c1447438d440a",
+    "Pin": "5883a44707d75c54670b9796d373f28b66b5be2b1e2e9eb46ba0acdce3870393",
+    "CaseFour": "f1854839190baf552e30701f2cadb201596d3676ca32ccccbb8310846a6a9067",
+    "Bound": "3ee105370f519519c4f36965b3e4c8ec84b15c725a87bed6d740f95073cc9355",
+    "Expand": "82a4c0be7d3455b75ebf60debfa6a08215a80c0adfb5c112b43a1e7aedde8426",
+    "Mixed": "c58b40802f21f67f94bccb814042a72613feccd5da3135d5ddae0568e71a737e",
+    "Arithmetic": "b180e1c40c97729fbaf24fbeb8980dd3474fbed7fee6548ed36be28600ff474b",
+    "Main": "2f98174dcc84c11b303b7934c9e71018ebe41534fc2ebd9717265192ac02bc51",
+    "TwinWall": "34cd7198c59397e0b980fad7a622992443444d08d82a8f9fb225c756456fb170",
+    "FourGrid": "7704a9e1043272a2738d12764f1bf6758c03920a20a54f5de3bd2685853a3d7e",
+    "Gap": "6a9f034aafb5c954906e537e7370ceec577c5befb63409ac1f71ffa2d455d6e8",
+    "Cross": "b6e6df2245522e26c692a76606c684e5a51cc39c8656afb3b4386c98379c1002",
+    "SeedLift": "ed68b92d6435cffd334aeda84cae6f9ede1bef8d41438138b60d5743c88279ba",
+    "Wings": "01b5afa76a2c1fed54a9621708b1316d4bd1dfc96652bdbe592dd01abe01d5cb",
+    "Priority": "e80c5e1a751237f39d4c64f06542235e3b363cd49c0329c61e04273d95781053",
+    "Multiple": "2c593869e3e3d58d9a3159245abcaf13f2216332f185643754481fdc05bc67ae",
+    "Result": "ada8ba2c8ba0a49ce4bf9baae301500b978a3a2e11ca326f82e9f8af110c04e0"
+  },
+  "public": 203,
+  "private": 10,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "summary": "REPLAY PASS modules=36 entries=1374 unique=1374 copies=0 public=203 private=10 theorem_slots=1251 generated_rec=0 axioms=Classical.choice,Quot.sound,propext",
+  "end": "2026-12-29T15:08:23.610239+00:00"
+}

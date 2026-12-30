@@ -1,0 +1,48 @@
+{
+  "collaboration": {
+    "final": "db5ea99a8cc02a8c6db55a6381bd03cbaa8c7f53bb99e5a7d4f2796bbae97507",
+    "original": "2986178ff7901a035a80a498ebaf1cac264e10e92d3512351296112a147d6dee"
+  },
+  "matches": {
+    "Arithmetic.lean": "b70a9b6b37d1c23edb7a5a005a35c8686eafbca18041f104f2562d999e0537ba",
+    "Bound.lean": "c6e59f563beef2922cab671cf099251b28cd76d97662e2ce3f0c18f7534e9ee0",
+    "Budget.lean": "63072598fcbb88208442e2a2f0aaa0181289381b4ed317702fb1969955684c6f",
+    "CaseFour.lean": "5f79a81787511a53d973b8bef8fcd00c48236f3acdde73e3fa344d795292664b",
+    "Exclusions.lean": "b076ebfebb36adef644a0cdca1ec580628a220ba46a9e02e80a65295c47b2613",
+    "Expand.lean": "6d067f57229c24a3b85011914eb41a8c2ce88c14636d4a30cd89e6b036832e04",
+    "First.lean": "6b082aca9f98eebbdc1a0c9b4c7465871df144c6b365dcb019256f1f9dce67d9",
+    "Growth.lean": "3e2489798e50e2f0566024f5b7eab5c81545b7443c52663147b7e87c904bf9f3",
+    "Height.lean": "7f5ab35ca7e9f39d25729ac8850c2a04199a884d1f7cb5e6d168e1f3b64f1e3b",
+    "Local.lean": "b74c60323aeedbcdd38a473cdf51fbb1cfc9401eb03d0ce915c8344675a1aacb",
+    "Main.lean": "46210f5f7bb623cb5d6bd2d288c6b04884e0600513a9c0421a0fd58d8b472c44",
+    "Mixed.lean": "d56785e427f98a5fb9801f25bf35cd4c61e6c3cfbe9351f3ad354aff0ebefa35",
+    "Palette.lean": "c48d3c3809fffa72994f364df83870ab5b11beefb76677c4983f626916a570b2",
+    "Pin.lean": "dd9657c2c32b85875697f9b4db830579b7f4c3485e9e2eaef2bc276ea87a37e0",
+    "Profiles.lean": "381986ccbd9d93e2c1d579a2525216ee1ae74adf78a8c26c9d3870d6dab79bd3",
+    "PureGame/Basic.lean": "6066971c6bf95cd8dc249ab89a346611f382d0624ee2e77e6c28fd0dd7d7e5ca",
+    "PureGame/Five.lean": "9fab44a54ccf7a1b8a8f4fc4b0dcf739cd06fe4694da85fea2107de8b038ef9e",
+    "PureGame/Other.lean": "5c5b1a8ad3b018ab9291418cc79fb0e40c23afee2c89dcd892a7a5e793400e05",
+    "PureGame/Rigidity.lean": "81a9eb440dfee35294042924d34e80cea4f460c678b4f10cc1be0a17e8e61bf3",
+    "PureGame/RigidityTree.lean": "6662761f3aec36a05f7b6c80e62449b7900a163062c16b286955f302694fc936",
+    "Reflect.lean": "a52d814f912ca48fb7f30298bd66e6d3ff0c1d3ce58b5a6447336b0bd5a41204",
+    "Replay.lean": "07d0a4622afae2f1c5167c89739bf23a8c9c6bc219ed1827f57aa4f9e65f36cf",
+    "Right.lean": "cd6029a1422acf626e0cf55d3a04de31f645c5a954f74688b4395c6fd412b51c",
+    "Six.lean": "c1533221100fe82ed273ae91dfdd964f0fe530f75f9b9cc0594f9c31c3792b4a",
+    "Spectrum.lean": "bb1e801485bca3ed03e8d9f60a84891275c8e0a6fbfcb4be73b30f600dfdce38",
+    "Stretch.lean": "973545ab6fa90744533dcea75effbbc03c62af886446cb6fb619c3612d4cae9d",
+    "Thirteen.lean": "14dcc4c13456065eaf22a56f89fbcadd1b9e66ca2dcacd7a2836ebe58815dde0",
+    "Wall.lean": "33091cec68a9159c3c35e0c16ee8e510390186fe91a3a719ab1532cb4a4bf783",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "references": {
+    "new-chat-14/outputs/三线研究结论.md": "2a087e34b92862d528ffa6a7649038cac3297197c8d6e584bf8c5632135c092d",
+    "new-chat-9/outputs/双库修订/A-R16-20261229-REV-HIDE/PurePeriods/Height/数学证明.md": "55307a20f21d9a5328af430d2fee0c15d3f03ee6cd1efa4814dfbd39ff0e4306",
+    "new-chat-9/outputs/双库修订/A-R16-20261229-REV-HIDE/引用更正.md": "8dae2caac45368bd6e6d96cd04390b40272f39f58554f4a1f1fd94d25d9739f6",
+    "r16-r35-height-five/outputs/数学证明.md": "600bea5a0f6f84ced19f299ebbd6852bf8511e9e8db7ab8b267add7de809154a",
+    "r16-r35-seven-z7/outputs/研究结论与证明.md": "34f8b69d3d3a247742c66fff750d63c7f56a597ba1dc9bbdd284aef6603543f9",
+    "t1-period-cost/outputs/工具与代价.md": "5189b527d4dfd3648ab5fc651bdb020a012c3dfed9aab0645e9570cc9bfd9302",
+    "t1-period-cost/outputs/研究结论与证明.md": "fe7e445ff2237573d470e31f4f21ceee0669aabdcaa0e14f81d0135ebf98549c",
+    "t1-single-delay-bounds/outputs/Lean/Eight.lean": "732b544f0f74e1e9eae10278967c9a93e42b3060b4900baa8047f6f828e1668d",
+    "t1-single-delay-bounds/outputs/数学证明.md": "76e211d3821d22f807b0fedbeea64ec2924a2154f951b56c3d5ed4ae45a08d7e"
+  }
+}
