@@ -1,3 +1,18 @@
+# Exponential Grundy periods with fixed outcomes
+
+These normal-play subtraction games keep the entire outcome sequence fixed as the largest move grows. The base construction has Grundy onset nine. Both follow-up studies require the Grundy period to hold from heap zero.
+
+**固定胜负序列下的指数级 Grundy 周期**　在单堆正常玩法中，随着最大步长增大，整条胜负序列保持不变。基础构造的 Grundy 周期从堆大小 9 开始，另两项研究均要求从堆大小 0 开始。
+
+| Study · 专题 | Scope · 适用范围 |
+| --- | --- |
+| [Onset at nine · 起点为 9](#base-results) | One family uses 38 fixed moves and one varying move. Its least eventual Grundy period starts at heap nine.<br>一个构造族用 38 个固定步长和一个可变步长，Grundy 最小最终周期从堆大小 9 开始。 |
+| [Move count · 步长数](MoveCounts/README.md) | For exponential growth from heap zero with fixed move count and a fixed outcome word of least period 13, the minimum over such words is in the range 8 to 39 inclusive. Whether eight moves suffice remains open.<br>固定步长个数和最小周期为 13 的胜负字，要求从零起有指数级 Grundy 周期。在这类胜负字中所需步长数的最小值为 8 至 39 之间的整数（含端点），八种步长是否足够仍未解决。 |
+| [Outcome period and value bound · 胜负周期与值上界](PurePeriods/README.md) | Under the report’s exponential growth condition with a fixed number of moves, the least achievable pure outcome period is 13. At 13 the optimal uniform upper bound on Grundy values is 5.<br>在报告规定的指数增长条件和固定步长个数下，最小可达纯胜负周期为 13。取该周期时，Grundy 值的最优统一上界为 5。 |
+
+<details>
+<summary>Study notes and verification · 研究说明与核验范围</summary>
+
 ## [How many moves can hide an exponential Grundy period behind a least outcome period of 13?](MoveCounts/README.md)
 
 最小纯胜负周期为 13 时，隐藏从堆零起成立的指数级 SG 周期需要至少 8 步，39 步足够
@@ -20,9 +35,11 @@ OpenAI Codex generated mathematical arguments, Lean code and documentation. Gemi
 
 [Report and source](PurePeriods/README.md) · [Previous snapshot](https://github.com/QingCaiA/hidden-grundy-periods/tree/5df2c31fda6caaaf17a025fba1388c12053f125d)
 
----
+</details>
 
-# 固定胜负字的指数级 Grundy 周期与最早起点
+## Base results
+
+**固定胜负字的指数级 Grundy 周期与最早起点**
 
 **Exponential Grundy periods behind a fixed outcome word**
 
