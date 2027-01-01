@@ -1,3 +1,15 @@
+# [A sharp eight-move Grundy period bound and a nine-move construction with fixed outcomes](EightMoveBound/README.md)
+
+固定最小纯胜负周期 13，隐藏纯指数级 SG 周期至少需要九步。附八步锐界与九步线性族。
+
+For ordinary subtraction games with pure outcome period 13 and a least eventual Grundy period p valid from zero, at most eight moves and largest move M ≥ 8 give p ≤ 3M − 1, attained infinitely often. This narrows the minimum move count for exponential growth to 9–39. A nine-move family has p/M tending to five. Nine-move exponential growth remains open.
+
+Research software and technical report. AI systems assisted with research, drafting and review. No claim of priority or human peer review is made.
+
+[Report, source and verification](EightMoveBound/README.md) · [Previous revision](https://github.com/QingCaiA/hidden-grundy-periods/tree/19103e793ea08dd613de869690c65a9bf4134e98)
+
+---
+
 # Exponential Grundy periods with fixed outcomes
 
 These normal-play subtraction games keep the entire outcome sequence fixed as the largest move grows. The base construction has Grundy onset nine. Both follow-up studies require the Grundy period to hold from heap zero.
