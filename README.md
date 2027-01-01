@@ -1,4 +1,20 @@
-# [A sharp eight-move Grundy period bound and a nine-move construction with fixed outcomes](EightMoveBound/README.md)
+# Grundy periods in subtraction games with fixed outcomes
+
+In normal play on one heap, the entire win/loss sequence can stay fixed while the Sprague–Grundy period grows exponentially with the largest move. The base construction has Grundy onset nine. For periods valid from heap zero and a fixed outcome word of least period 13, the minimum number of distinct moves across such families lies between **9 and 39**. Whether nine suffice is open.
+
+**固定胜负序列下的 Grundy 周期**　在单堆正常玩法中，整条胜负序列可以保持不变，而 Grundy 周期随最大步长指数增长。基础构造的周期起点是堆大小 9。若要求 Grundy 周期从零起成立，并固定一条最小纯周期为 13 的胜负序列，在所有这样的序列中，所需步长种数的最小值在 **9 到 39** 之间。九种步长能否实现指数增长仍未解决。
+
+| Study · 专题 | Scope · 适用范围 |
+| --- | --- |
+| [Onset at nine · 起点为 9](#base-results) | One family uses 38 fixed moves and one varying move. Its least eventual Grundy period starts at heap nine.<br>一个构造族用 38 个固定步长和一个可变步长，Grundy 最小最终周期从堆大小 9 开始。 |
+| [Move count · 步长数](MoveCounts/README.md) | With a fixed outcome word of least pure period 13, 39 moves suffice for exponential growth of a Grundy period valid from zero. The construction fixes 37 moves and varies two together.<br>固定最小纯周期为 13 的胜负字，已有 39 种步长的构造使从零起成立的 Grundy 周期指数增长。其中 37 种固定，两种一同变化。 |
+| [Eight-move bound · 八步锐界](EightMoveBound/README.md) | With at most eight moves, largest move M ≥ 8 and both periods valid from zero, outcome period 13 implies p ≤ 3M − 1 for the least eventual Grundy period p. Equality holds for infinitely many M. A nine-move family has p/M → 5.<br>胜负周期为 13 且两个周期都从零起成立时，至多八种步长、最大步长 M ≥ 8 给出最小最终 Grundy 周期 p ≤ 3M − 1。无穷多个 M 可取等。另有九步族满足 p/M → 5。 |
+| [Outcome period and value bound · 胜负周期与值上界](PurePeriods/README.md) | Under the report’s exponential growth condition with a fixed number of moves, the least achievable pure outcome period is 13. At 13 the optimal uniform upper bound on Grundy values is 5.<br>在报告规定的指数增长条件和固定步长个数下，最小可达纯胜负周期为 13。取该周期时，Grundy 值的最优统一上界为 5。 |
+
+<details>
+<summary>Study notes and verification · 研究说明与核验范围</summary>
+
+## [A sharp eight-move Grundy period bound and a nine-move construction with fixed outcomes](EightMoveBound/README.md)
 
 固定最小纯胜负周期 13，隐藏纯指数级 SG 周期至少需要九步。附八步锐界与九步线性族。
 
@@ -8,28 +24,11 @@ Research software and technical report. AI systems assisted with research, draft
 
 [Report, source and verification](EightMoveBound/README.md) · [Previous revision](https://github.com/QingCaiA/hidden-grundy-periods/tree/19103e793ea08dd613de869690c65a9bf4134e98)
 
----
+## [Earlier move-count bounds for outcome period 13](MoveCounts/README.md)
 
-# Exponential Grundy periods with fixed outcomes
+早期界为 8 至 39 种步长。后续的八步锐界将下界提高到 9。
 
-These normal-play subtraction games keep the entire outcome sequence fixed as the largest move grows. The base construction has Grundy onset nine. Both follow-up studies require the Grundy period to hold from heap zero.
-
-**固定胜负序列下的指数级 Grundy 周期**　在单堆正常玩法中，随着最大步长增大，整条胜负序列保持不变。基础构造的 Grundy 周期从堆大小 9 开始，另两项研究均要求从堆大小 0 开始。
-
-| Study · 专题 | Scope · 适用范围 |
-| --- | --- |
-| [Onset at nine · 起点为 9](#base-results) | One family uses 38 fixed moves and one varying move. Its least eventual Grundy period starts at heap nine.<br>一个构造族用 38 个固定步长和一个可变步长，Grundy 最小最终周期从堆大小 9 开始。 |
-| [Move count · 步长数](MoveCounts/README.md) | For exponential growth from heap zero with fixed move count and a fixed outcome word of least period 13, the minimum over such words is in the range 8 to 39 inclusive. Whether eight moves suffice remains open.<br>固定步长个数和最小周期为 13 的胜负字，要求从零起有指数级 Grundy 周期。在这类胜负字中所需步长数的最小值为 8 至 39 之间的整数（含端点），八种步长是否足够仍未解决。 |
-| [Outcome period and value bound · 胜负周期与值上界](PurePeriods/README.md) | Under the report’s exponential growth condition with a fixed number of moves, the least achievable pure outcome period is 13. At 13 the optimal uniform upper bound on Grundy values is 5.<br>在报告规定的指数增长条件和固定步长个数下，最小可达纯胜负周期为 13。取该周期时，Grundy 值的最优统一上界为 5。 |
-
-<details>
-<summary>Study notes and verification · 研究说明与核验范围</summary>
-
-## [How many moves can hide an exponential Grundy period behind a least outcome period of 13?](MoveCounts/README.md)
-
-最小纯胜负周期为 13 时，隐藏从堆零起成立的指数级 SG 周期需要至少 8 步，39 步足够
-
-For ordinary normal-play subtraction from one heap, fix the entire outcome word with least period 13. Require the least eventual Sprague–Grundy period p to hold from heap zero and to satisfy 2^M ≤ p^c along a family with unbounded largest move M and fixed positive integers c and k, where k is the number of distinct positive moves. With at most seven moves we prove p ≤ max(13, 2M + 8). For losing residues 0, 1 and 7 modulo 13 and c = 12194, a family with 37 fixed moves and two moves varying together has M = 12194n − 3417 and p = 12194n · 2^n for n ≥ 2. Minimizing k over fixed outcome words of least period 13 gives a range of 8 to 39 moves. The exact minimum and the eight-move case remain open.
+For ordinary normal-play subtraction from one heap, fix the entire outcome word with least period 13. Require the least eventual Sprague–Grundy period p to hold from heap zero and to satisfy 2^M ≤ p^c along a family with unbounded largest move M and fixed positive integers c and k, where k is the number of distinct positive moves. With at most seven moves we prove p ≤ max(13, 2M + 8). For losing residues 0, 1 and 7 modulo 13 and c = 12194, a family with 37 fixed moves and two moves varying together has M = 12194n − 3417 and p = 12194n · 2^n for n ≥ 2. This study gave the interval 8–39. The subsequent sharp bound for eight moves narrows it to 9–39. The exact minimum remains open.
 
 Research software and technical report. The verification notes specify the scope of formal proofs, finite checks and written arguments. AI systems assisted with research, drafting and review. This record makes no claim of priority or human peer review.
 
