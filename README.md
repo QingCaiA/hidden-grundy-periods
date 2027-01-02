@@ -1,5 +1,14 @@
 # Grundy periods in subtraction games with fixed outcomes
 
+**[Lean supplement · Nine-move subtraction games with 13-periodic outcomes: Lean bounds on Grundy periods](NineMoveBounds/README.md)**
+
+补齐两类败位结构下的尾周期界及九步指数限制。没有证明九步能实现指数增长。
+
+Lean supplement to the earlier eight-move bound and nine-move construction. For ordinary subtraction games with at most nine positive moves bounded by M, a 13-periodic outcome from zero and least eventual Grundy period p, we prove restrictions on positive integers c with 2^M at most p^c. At M at least 6852, c is at least two and c at most four requires precisely the losing residues 0,1,7 modulo 13. Existence of a nine-move exponential family remains open here.
+
+Research report and verification materials. AI systems assisted with research, writing and review. No claim of human peer review, end-to-end formalization or priority is made.
+
+
 In normal play on one heap, the entire win/loss sequence can stay fixed while the Sprague–Grundy period grows exponentially with the largest move. The base construction has Grundy onset nine. For periods valid from heap zero and a fixed outcome word of least period 13, the minimum number of distinct moves across such families lies between **9 and 39**. Whether nine suffice is open.
 
 **固定胜负序列下的 Grundy 周期**　在单堆正常玩法中，整条胜负序列可以保持不变，而 Grundy 周期随最大步长指数增长。基础构造的周期起点是堆大小 9。若要求 Grundy 周期从零起成立，并固定一条最小纯周期为 13 的胜负序列，在所有这样的序列中，所需步长种数的最小值在 **9 到 39** 之间。九种步长能否实现指数增长仍未解决。

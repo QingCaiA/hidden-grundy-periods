@@ -1,0 +1,111 @@
+PureGame.Basic
+Phase
+PureGame.RigidityTree
+PureGame.Rigidity
+Palette
+PureGame.Five
+Profiles
+SevenCount
+FourRoute
+FourWindow
+FourResult
+NineSides
+UniversalNine
+Replay PASS modules=13 entries=518 replayed=518
+PhaseCount.PairGame.fixed {S : Nat → Prop} {g : Nat → Nat} {n M : Nat} {front : Bool}
+  (D : PhaseCount.PairGame S g M front) (h : ¬PhaseCount.hot n) :
+  g n = PureGame.Rigidity.get PureGame.Rigidity.block4 (n % 13)
+'PhaseCount.PairGame.fixed' depends on axioms: [propext, Quot.sound]
+PhaseCount.PairGame.active {S : Nat → Prop} {g : Nat → Nat} {n M : Nat} {front : Bool}
+  (D : PhaseCount.PairGame S g M front) (h : PhaseCount.hot n) : PhaseCount.hue (g n)
+'PhaseCount.PairGame.active' depends on axioms: [propext, Quot.sound]
+PhaseCount.PairGame.route {S : Nat → Prop} {g : Nat → Nat} {n v M : Nat} {front : Bool}
+  (D : PhaseCount.PairGame S g M front) (h : PhaseCount.hot n) (c : PhaseCount.hue v) (lt : v < g n) :
+  ∃ s, S s ∧ s ≤ n ∧ PhaseCount.hot (n - s) ∧ g (n - s) = v
+'PhaseCount.PairGame.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.PairGame.crossing {S : Nat → Prop} {g : Nat → Nat} {n s M : Nat} {front : Bool}
+  (D : PhaseCount.PairGame S g M front) (t : S s) (l : s ≤ n) (h : PhaseCount.hot n) (k : PhaseCount.hot (n - s)) :
+  (PhaseCount.side front n → s % 13 = PhaseCount.dir front) ∧ (PhaseCount.side front n ∨ PhaseCount.side front (n - s))
+'PhaseCount.PairGame.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.PairGame.twoValues {S : Nat → Prop} {g : Nat → Nat} {n s M : Nat} {front : Bool}
+  (D : PhaseCount.PairGame S g M front) (h : PhaseCount.hot n) (r : PhaseCount.side front n) (big : 5 ≤ g n) (t : S s)
+  (l : s ≤ n) (k : PhaseCount.hot (n - s)) : g (n - s) = 2 ∨ g (n - s) = 4
+'PhaseCount.PairGame.twoValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.PairGame.cap {S : Nat → Prop} {g : Nat → Nat} {n M : Nat} {front : Bool}
+  (D : PhaseCount.PairGame S g M front) (h : PhaseCount.hot n) (r : PhaseCount.side front n) : g n ≤ 5
+'PhaseCount.PairGame.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.PairGame.nextNo {S : Nat → Prop} {g : Nat → Nat} {n m M : Nat} {front : Bool}
+  (D : PhaseCount.PairGame S g M front) (r : n % 13 = m % 13) (ready : M ≤ n ∧ M ≤ m)
+  (seen : ∀ (s : Nat), S s → PhaseCount.hot (m - s) → PhaseCount.trit (g (n - s)) = PhaseCount.trit (g (m - s))) :
+  ¬g n < g m
+'PhaseCount.PairGame.nextNo' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.digitRange {front : Bool} {z x : Nat} (h : PhaseCount.permitted front z x) :
+  PhaseCount.pairDigit z x < PhaseCount.base front
+'PhaseCount.digitRange' depends on axioms: [propext, Quot.sound]
+PhaseCount.digitUnique {front : Bool} {z x u y : Nat} (a : PhaseCount.permitted front z x)
+  (b : PhaseCount.permitted front u y) (e : PhaseCount.pairDigit z x = PhaseCount.pairDigit u y) : z = u ∧ x = y
+'PhaseCount.digitUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.rowValid {S : Nat → Prop} {g : Nat → Nat} {M : Nat} {front : Bool} (D : PhaseCount.PairGame S g M front)
+  (i : Nat) :
+  PhaseCount.permitted front (PhaseCount.trit (g (PhaseCount.start i))) (PhaseCount.trit (g (PhaseCount.start i + 6)))
+'PhaseCount.rowValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.recoverRow {S : Nat → Prop} {g : Nat → Nat} {M i j : Nat} {front : Bool}
+  (D : PhaseCount.PairGame S g M front) (e : PhaseCount.rowCode g i = PhaseCount.rowCode g j) (k : Nat) (lt : k < 13)
+  (active : PhaseCount.hot (PhaseCount.start i + k)) :
+  PhaseCount.trit (g (PhaseCount.start i + k)) = PhaseCount.trit (g (PhaseCount.start j + k))
+'PhaseCount.recoverRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.tailOfWords {S : Nat → Prop} {g : Nat → Nat} {M i j : Nat} {front : Bool}
+  (D : PhaseCount.PairGame S g M front) (lt : i < j)
+  (same : ∀ (k : Nat), k < (M + 12) / 13 → PhaseCount.rowCode g (i + k) = PhaseCount.rowCode g (j + k)) :
+  PureGame.Tail g (13 * j - 13 * i)
+'PhaseCount.tailOfWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.stateBound {S : Nat → Prop} {g : Nat → Nat} {M p : Nat} {front : Bool} (D : PhaseCount.PairGame S g M front)
+  (l : PureGame.Least g p) : p ≤ 13 * PhaseCount.base front ^ ((M + 12) / 13)
+'PhaseCount.stateBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.twoOfLags {S : Nat → Prop} {front : Bool} (h : PhaseCount.fewLags S front) :
+  PhaseCount.two S (PhaseCount.dir front)
+'PhaseCount.twoOfLags' depends on axioms: [propext, Quot.sound]
+PhaseCount.profile {S : Nat → Prop} {g : Nat → Nat} {M : Nat} {front : Bool} (sg : PureGame.IsSG S g)
+  (pos : ∀ (s : Nat), S s → 0 < s ∧ s ≤ M) (loss : PureGame.Rigidity.Losses g 4) (few : PhaseCount.fewLags S front)
+  (no : ¬PureGame.Pure g 13) : PhaseCount.PairGame S g M front
+'PhaseCount.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.fourBound {S : Nat → Prop} {g : Nat → Nat} {M p : Nat} {front : Bool} (sg : PureGame.IsSG S g)
+  (pos : ∀ (s : Nat), S s → 0 < s ∧ s ≤ M) (loss : PureGame.Rigidity.Losses g 4) (few : PhaseCount.fewLags S front)
+  (l : PureGame.Least g p) : p ≤ 13 * PhaseCount.base front ^ ((M + 12) / 13)
+'PhaseCount.fourBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.savings (L : Nat) : 7776 ^ L ≤ 2 ^ (207 * (L / 16) + 13 * (L % 16))
+'PhaseCount.savings' depends on axioms: [propext]
+PhaseCount.fourExponent {S : Nat → Prop} {g : Nat → Nat} {M p c : Nat} {front : Bool} (sg : PureGame.IsSG S g)
+  (pos : ∀ (s : Nat), S s → 0 < s ∧ s ≤ M) (loss : PureGame.Rigidity.Losses g 4) (few : PhaseCount.fewLags S front)
+  (l : PureGame.Least g p) (large : 6852 ≤ M) (exp : 2 ^ M ≤ p ^ c) : PhaseCount.lowerC front ≤ c
+'PhaseCount.fourExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.frontTwo {S : Nat → Prop} {g : Nat → Nat} {M p : Nat} (sg : PureGame.IsSG S g)
+  (pos : ∀ (s : Nat), S s → 0 < s ∧ s ≤ M) (loss : PureGame.Rigidity.Losses g 4)
+  (few : ∃ a b, ∀ (i : Nat), S (13 * i + 6) → i = a ∨ i = b) (l : PureGame.Least g p) :
+  p ≤ 13 * 6 ^ ((M + 12) / 13) ∧ ∀ (c : Nat), 6852 ≤ M → 2 ^ M ≤ p ^ c → 6 ≤ c
+'PhaseCount.frontTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.backTwo {S : Nat → Prop} {g : Nat → Nat} {M p : Nat} (sg : PureGame.IsSG S g)
+  (pos : ∀ (s : Nat), S s → 0 < s ∧ s ≤ M) (loss : PureGame.Rigidity.Losses g 4)
+  (few : ∃ a b, ∀ (i : Nat), 0 < i ∧ S (13 * i - 6) → i = a ∨ i = b) (l : PureGame.Least g p) :
+  p ≤ 13 * 7 ^ ((M + 12) / 13) ∧ ∀ (c : Nat), 6852 ≤ M → 2 ^ M ≤ p ^ c → 5 ≤ c
+'PhaseCount.backTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.scarce {X : List Nat} (short : ∀ (i : Nat), i ∈ [2, 5, 8, 11] → i ∈ X) (len : X.length ≤ 9) :
+  PhaseCount.fewLags (fun s => s ∈ X) true ∨ PhaseCount.fewLags (fun s => s ∈ X) false
+'PhaseCount.scarce' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.smallExponent {X : List Nat} {g : Nat → Nat} {p M c : Nat} (sg : PureGame.IsSG (fun s => s ∈ X) g)
+  (pos : ∀ (s : Nat), s ∈ X → 0 < s ∧ s ≤ M) (len : X.length ≤ 9) (hp : PureGame.Pure (fun n => g n = 0) 13)
+  (l : PureGame.Least g p) (large : 6852 ≤ M) (exp : 2 ^ M ≤ p ^ c) (small : c ≤ 5) :
+  PureGame.Rigidity.Losses g 7 ∨
+    PureGame.Rigidity.Losses g 4 ∧
+      c = 5 ∧ PhaseCount.fewLags (fun s => s ∈ X) false ∧ ¬PhaseCount.fewLags (fun s => s ∈ X) true
+'PhaseCount.smallExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseCount.exponentCut {X : List Nat} {g : Nat → Nat} {p M c : Nat} (sg : PureGame.IsSG (fun s => s ∈ X) g)
+  (pos : ∀ (s : Nat), s ∈ X → 0 < s ∧ s ≤ M) (len : X.length ≤ 9) (hp : PureGame.Pure (fun n => g n = 0) 13)
+  (l : PureGame.Least g p) (large : 6852 ≤ M) (hc : 0 < c) (exp : 2 ^ M ≤ p ^ c) :
+  2 ≤ c ∧
+    (c ≤ 4 → PureGame.Rigidity.Losses g 7) ∧
+      (PureGame.Rigidity.Losses g 4 →
+        5 ≤ c ∧ (c = 5 → PhaseCount.fewLags (fun s => s ∈ X) false ∧ ¬PhaseCount.fewLags (fun s => s ∈ X) true))
+'PhaseCount.exponentCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Official fresh replay passed. ['Classical.choice', 'Quot.sound', 'propext']
